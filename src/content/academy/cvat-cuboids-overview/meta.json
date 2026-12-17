@@ -1,0 +1,16 @@
+{
+  "title": "Cuboids in CVAT (Overview)",
+  "html_title": "Cuboids in CVAT (Overview) | CVAT Academy",
+  "meta_description": "Video intro to cuboids in CVAT: what they represent, how to create them, and tips for consistent 3D-style labeling.",
+  "slug": "cvat-cuboids-overview",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-cuboids-overview",
+  "lecture": 10,
+  "lecture_title": "Cuboids in CVAT",
+  "order": 24,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/K2SV5MVCuB0?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-cuboids-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

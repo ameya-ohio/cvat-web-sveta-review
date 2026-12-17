@@ -1,0 +1,27 @@
+{
+  "title": "CVAT Joins Google Summer of Code 2024!",
+  "html_title": "CVAT in GSoC 2024 | Project Overview | CVAT Blog",
+  "meta_description": "Explore CVAT's participation in Google Summer of Code 2024. Learn about development opportunities and community contributions.",
+  "slug": "cvat-joins-google-summer-of-code-2024",
+  "path": "/resources/blog/cvat-joins-google-summer-of-code-2024",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-joins-google-summer-of-code-2024",
+  "author": "CVAT Team",
+  "publish_date": "2024-02-22",
+  "modified_date": "2026-03-30",
+  "category": "Company News",
+  "hero_image": "/assets/blog/cvat-joins-google-summer-of-code-2024/header.webp",
+  "hero_image_alt": "CVAT Joins Google Summer of Code 2024!",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Company News",
+      "url": "https://www.cvat.ai/resources/blog-category/company-news"
+    },
+    {
+      "name": "CVAT Joins Google Summer of Code 2024!",
+      "url": "https://www.cvat.ai/resources/blog/cvat-joins-google-summer-of-code-2024"
+    }
+  ],
+  "source": "webflow-migration"
+}

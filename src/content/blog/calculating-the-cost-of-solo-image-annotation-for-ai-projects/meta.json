@@ -1,0 +1,27 @@
+{
+  "title": "Calculating the Cost of Image Annotation for AI Projects: Annotating Solo",
+  "html_title": "Calculating the Cost of Image Annotation for AI Projects | CVAT Blog",
+  "meta_description": "Calculate accurate costs for AI image annotation projects. Compare pricing models and optimize your annotation budget effectively.",
+  "slug": "calculating-the-cost-of-solo-image-annotation-for-ai-projects",
+  "path": "/resources/blog/calculating-the-cost-of-solo-image-annotation-for-ai-projects",
+  "canonical_url": "https://www.cvat.ai/resources/blog/calculating-the-cost-of-solo-image-annotation-for-ai-projects",
+  "author": "CVAT Team",
+  "publish_date": "2024-06-20",
+  "modified_date": "2026-03-30",
+  "category": "Annotation Economics",
+  "hero_image": "/assets/blog/calculating-the-cost-of-solo-image-annotation-for-ai-projects/header.webp",
+  "hero_image_alt": "Calculating the Cost of Image Annotation for AI Projects: Annotating Solo",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation Economics",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-economics"
+    },
+    {
+      "name": "Calculating the Cost of Image Annotation for AI Projects: Annotating Solo",
+      "url": "https://www.cvat.ai/resources/blog/calculating-the-cost-of-solo-image-annotation-for-ai-projects"
+    }
+  ],
+  "source": "webflow-migration"
+}

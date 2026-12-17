@@ -1,0 +1,17 @@
+{
+  "title": "CVAT Digest, June 2025: Online Status Page, SDK & CLI Upgrades, and Self-Hosted Performance Boosts",
+  "card_title": "CVAT Digest, June 2025: Online Status Page, SDK & CLI Upgrades, and Self-Hosted Performance Boosts",
+  "html_title": "What’s New in CVAT: June 2025 Product Updates & Fixes | CVAT Changelog",
+  "meta_description": "Real-time status monitoring, SDK improvements, enhanced CLI, user activity tracking, and UX fixes across all versions.",
+  "slug": "digest-june-2025",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/digest-june-2025",
+  "date": "2025-06-30",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/digest-june-2025/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/digest-june-2025/header.webp",
+  "source": "webflow-migration"
+}

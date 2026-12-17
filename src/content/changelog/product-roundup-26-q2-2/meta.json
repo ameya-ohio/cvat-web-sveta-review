@@ -1,0 +1,21 @@
+{
+  "title": "Product Roundup 26.Q2.2",
+  "card_title": "Product Roundup 26.Q2.2",
+  "html_title": "CVAT Digest, May 2026 | CVAT Changelog",
+  "meta_description": "Welcome to the May edition of the CVAT Digest. This month, we shipped two releases, v2.65.0 and v2.66.0, with updates across the annotation workspace, label and skeleton settings, data import and export, webhooks, and CLI.",
+  "slug": "product-roundup-26-q2-2",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q2-2",
+  "date": "2026-06-03",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/product-roundup-26-q2-2/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/product-roundup-26-q2-2/header.webp",
+  "source": "webflow-migration"
+}

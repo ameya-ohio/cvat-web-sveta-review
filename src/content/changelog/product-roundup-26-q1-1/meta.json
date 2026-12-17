@@ -1,0 +1,17 @@
+{
+  "title": "Product Roundup 26.Q1.1",
+  "card_title": "Product Roundup 26.Q1.1",
+  "html_title": "CVAT Product Updates, January 2026 | CVAT Changelog",
+  "meta_description": "Confusion matrix CSV for QA, more reliable uploads, faster YOLO Classification imports, stable 3D annotation downloads, and key security fixes including an OPA upgrade.",
+  "slug": "product-roundup-26-q1-1",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q1-1",
+  "date": "2026-01-30",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/product-roundup-26-q1-1/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/product-roundup-26-q1-1/header.webp",
+  "source": "webflow-migration"
+}

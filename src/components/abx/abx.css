@@ -1,0 +1,34 @@
+/* Tailored demo pages: screen elements fade in on mount; the hotspot pulses until clicked. */
+.abx-fade {
+  opacity: 0;
+  animation: abx-fade 420ms var(--ease-out-expo) forwards;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes abx-fade {
+  to { opacity: 1; }
+}
+
+.abx-hotspot::before,
+.abx-hotspot::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: var(--color-orange);
+}
+.abx-hotspot::before {
+  animation: abx-pulse 1.6s var(--ease-out-expo) infinite;
+}
+@keyframes abx-pulse {
+  from { transform: scale(1); opacity: 0.55; }
+  to { transform: scale(2.8); opacity: 0; }
+}
+
+.abx-tip {
+  transition: opacity 260ms var(--ease-out-expo), transform 260ms var(--ease-out-expo);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .abx-fade { animation: none; opacity: 1; }
+  .abx-hotspot::before { animation: none; opacity: 0; }
+}

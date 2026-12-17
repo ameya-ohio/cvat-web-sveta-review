@@ -1,0 +1,27 @@
+{
+  "title": "Tips on how to annotate overlapping objects with CVAT",
+  "html_title": "CVAT Overlapping Objects Guide | Expert Tips | CVAT Blog",
+  "meta_description": "Master techniques for annotating overlapping objects in CVAT. Learn professional approaches for complex scenarios.",
+  "slug": "tips-on-how-to-annotate-overlapping-objects-with-cvat",
+  "path": "/resources/blog/tips-on-how-to-annotate-overlapping-objects-with-cvat",
+  "canonical_url": "https://www.cvat.ai/resources/blog/tips-on-how-to-annotate-overlapping-objects-with-cvat",
+  "author": "CVAT Team",
+  "publish_date": "2024-02-06",
+  "modified_date": "2025-04-16",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/tips-on-how-to-annotate-overlapping-objects-with-cvat/header.jpg",
+  "hero_image_alt": "Tips on how to annotate overlapping objects with CVAT",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Tips on how to annotate overlapping objects with CVAT",
+      "url": "https://www.cvat.ai/resources/blog/tips-on-how-to-annotate-overlapping-objects-with-cvat"
+    }
+  ],
+  "source": "webflow-migration"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Audio Annotation Guide: An Overview of Tools, Types, and Use Cases",
+  "html_title": "Audio Annotation Guide: An Overview of Tools, Types, and Use Cases | CVAT Blog",
+  "meta_description": "2026 Audio annotation guide by CVAT.ai. Our helpful guide gives you an overview of tools, applications, data types, and use cases.",
+  "slug": "audio-annotation-guide",
+  "path": "/resources/blog/audio-annotation-guide",
+  "canonical_url": "https://www.cvat.ai/resources/blog/audio-annotation-guide",
+  "author": "CVAT Team",
+  "publish_date": "2026-02-23",
+  "modified_date": "2026-09-28",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/audio-annotation-guide/header.webp",
+  "hero_image_alt": "Audio Annotation Guide: An Overview of Tools, Types, and Use Cases",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "Audio Annotation Guide: An Overview of Tools, Types, and Use Cases",
+      "url": "https://www.cvat.ai/resources/blog/audio-annotation-guide"
+    }
+  ],
+  "source": "webflow-migration"
+}

@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.cvat.ai/academy/cvat-brush-tool-overview#lesson",
+      "name": "Brush (Mask) Tool in CVAT (Overview)",
+      "description": "Learn CVAT’s Brush tool for segmentation masks: core controls, workflow tips, and how to keep masks clean and accurate.",
+      "url": "https://www.cvat.ai/academy/cvat-brush-tool-overview",
+      "embedUrl": "https://www.youtube.com/embed/0mayWrDTR3w?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0mayWrDTR3w/hqdefault.jpg",
+      "isPartOf": {
+        "@type": "Course",
+        "name": "CVAT Academy",
+        "url": "https://www.cvat.ai/resources/academy",
+        "provider": {
+          "@id": "https://www.cvat.ai/#organization"
+        }
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Resources",
+          "item": "https://www.cvat.ai/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CVAT Academy",
+          "item": "https://www.cvat.ai/resources/academy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Brush (Mask) Tool in CVAT (Overview)",
+          "item": "https://www.cvat.ai/academy/cvat-brush-tool-overview"
+        }
+      ]
+    }
+  ]
+}

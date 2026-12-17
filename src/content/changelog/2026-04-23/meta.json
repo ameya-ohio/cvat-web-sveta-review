@@ -1,0 +1,21 @@
+{
+  "title": "Polygon Alignment Just Got Smarter: Snap Tools and Polygon Merge",
+  "card_title": "Polygon Alignment Just Got Smarter: Snap Tools and Polygon Merge",
+  "html_title": "Polygon Alignment Just Got Smarter: Snap Tools and Polygon Merge | CVAT Changelog",
+  "meta_description": "In our latest release, we've introduced two new snapping modes and extended the Join tool to support polygons, giving annotators a clean, efficient way to draw, align, and merge polygon shapes with accuracy.",
+  "slug": "2026-04-23",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/2026-04-23",
+  "date": "2026-04-23",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/2026-04-23/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/2026-04-23/header.webp",
+  "source": "webflow-migration"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Brush (Mask) Tool in CVAT (Practical Task)",
+  "html_title": "Brush (Mask) Tool in CVAT (Practical Task) | CVAT Academy",
+  "meta_description": "Follow a practical mask-labeling task in CVAT using the Brush tool. Improve speed while keeping pixel-level accuracy.",
+  "slug": "cvat-brush-tool-practical-task",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-brush-tool-practical-task",
+  "lecture": 7,
+  "lecture_title": "Brush Tool in CVAT",
+  "order": 15,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/i3hTDs_BtgM?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-brush-tool-practical-task/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/cvat-analytics-and-monitoring#article",
+      "headline": "CVAT Analytics and Monitoring: Make Your Annotation Team More Productive",
+      "description": "Master CVAT's analytics tools for monitoring annotation progress. Learn to track team performance and optimize workflow efficiency.",
+      "url": "https://www.cvat.ai/resources/changelog/cvat-analytics-and-monitoring",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/cvat-analytics-and-monitoring"
+      },
+      "datePublished": "2023-06-14",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CVAT Analytics and Monitoring: Make Your Annotation Team More Productive",
+          "item": "https://www.cvat.ai/resources/changelog/cvat-analytics-and-monitoring"
+        }
+      ]
+    }
+  ]
+}

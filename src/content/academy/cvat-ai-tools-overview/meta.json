@@ -1,0 +1,16 @@
+{
+  "title": "AI Tools in CVAT (Overview)",
+  "html_title": "AI Tools in CVAT (Overview) | CVAT Academy",
+  "meta_description": "Overview of AI Tools in CVAT: how assisted labeling works, where it helps most, and how to keep quality under control.",
+  "slug": "cvat-ai-tools-overview",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-ai-tools-overview",
+  "lecture": 13,
+  "lecture_title": "AI Tools in CVAT",
+  "order": 34,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/gT3R_K-Tkf4?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-ai-tools-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

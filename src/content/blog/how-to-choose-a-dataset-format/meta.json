@@ -1,0 +1,26 @@
+{
+  "title": "How to Choose the Right Dataset Format for Your ML Project",
+  "html_title": "How to Choose the Right Dataset Format for Your ML Project | CVAT Blog",
+  "meta_description": "Discover how to select the optimal dataset format for your ML project. Evaluate the technical trade-offs of COCO, YOLO, Pascal VOC, and specialized schemas.",
+  "slug": "how-to-choose-a-dataset-format",
+  "path": "/resources/blog/how-to-choose-a-dataset-format",
+  "canonical_url": "https://www.cvat.ai/resources/blog/how-to-choose-a-dataset-format",
+  "author": "CVAT Team",
+  "publish_date": "2026-05-15",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/how-to-choose-a-dataset-format/header.webp",
+  "hero_image_alt": "How to Choose the Right Dataset Format for Your ML Project",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "How to Choose the Right Dataset Format for Your ML Project",
+      "url": "https://www.cvat.ai/resources/blog/how-to-choose-a-dataset-format"
+    }
+  ],
+  "source": "webflow-migration"
+}

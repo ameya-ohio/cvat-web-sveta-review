@@ -1,0 +1,17 @@
+{
+  "title": "CVAT Digest, July 2025: CVAT Academy, SAM2 Tracking via AI Agents, and More",
+  "card_title": "CVAT Digest, July 2025: CVAT Academy, SAM2 Tracking via AI Agents, and More",
+  "html_title": "What’s New in CVAT: July 2025 Product Updates & Fixes | CVAT Changelog",
+  "meta_description": "Free CVAT Academy course, SAM2 object tracking, list view upgrades, quick edit, API changes & performance improvements.",
+  "slug": "digest-july-2025",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/digest-july-2025",
+  "date": "2025-08-01",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/digest-july-2025/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/digest-july-2025/header.webp",
+  "source": "webflow-migration"
+}

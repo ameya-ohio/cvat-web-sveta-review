@@ -1,0 +1,17 @@
+{
+  "title": "CVAT Digest, October 2025: Smarter Cloud Workflows and Token-Based Automation",
+  "card_title": "CVAT Digest, October 2025: Smarter Cloud Workflows and Token-Based Automation",
+  "html_title": "CVAT Digest, October 2025: Smarter Cloud Workflows and Token-Based Automation | CVAT Changelog",
+  "meta_description": "Discover what’s new in CVAT this month—from smarter cloud workflows and improved 3D dataset handling to API token authentication and new admin controls for large-scale annotation projects.",
+  "slug": "digest-oct-2025",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/digest-oct-2025",
+  "date": "2025-10-30",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/digest-oct-2025/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/digest-oct-2025/header.webp",
+  "source": "webflow-migration"
+}

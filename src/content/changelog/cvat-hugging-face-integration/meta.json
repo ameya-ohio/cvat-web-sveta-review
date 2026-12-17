@@ -1,0 +1,20 @@
+{
+  "title": "Unlock Swift Image and Video Annotation with CVAT.ai and Hugging Face Integration!",
+  "card_title": "Unlock Swift Image and Video Annotation with CVAT.ai and Hugging Face Integration!",
+  "html_title": "CVAT & Hugging Face Tutorial | Fast Annotation | CVAT Changelog",
+  "meta_description": "Accelerate annotation with CVAT's Hugging Face integration. Learn to use AI models for efficient data labeling.",
+  "slug": "cvat-hugging-face-integration",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/cvat-hugging-face-integration",
+  "date": "2023-09-27",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/cvat-hugging-face-integration/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/cvat-hugging-face-integration/header.webp",
+  "source": "webflow-migration"
+}

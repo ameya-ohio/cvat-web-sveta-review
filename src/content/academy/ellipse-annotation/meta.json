@@ -1,0 +1,15 @@
+{
+  "title": "Ellipse Tool in CVAT: Fast Annotation for Round Objects",
+  "html_title": "Ellipse Tool in CVAT: Annotate Round Objects | CVAT Academy",
+  "meta_description": "Use the Ellipse tool to label circular and oval objects precisely, reducing background noise vs boxes or rough polygons.",
+  "slug": "ellipse-annotation",
+  "canonical_url": "https://www.cvat.ai/academy/ellipse-annotation",
+  "lecture": 11,
+  "lecture_title": "Ellipse Tool in CVAT",
+  "order": 27,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/ellipse-annotation/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

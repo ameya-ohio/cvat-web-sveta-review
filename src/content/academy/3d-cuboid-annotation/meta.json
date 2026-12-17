@@ -1,0 +1,15 @@
+{
+  "title": "Cuboids in CVAT: 3D Bounding Boxes and Spatial Labeling",
+  "html_title": "Cuboid Tool: 3D Bounding Boxes in CVAT | CVAT Academy",
+  "meta_description": "Learn what cuboids are and how they represent objects as 3D bounding boxes for images or point clouds in CV workflows.",
+  "slug": "3d-cuboid-annotation",
+  "canonical_url": "https://www.cvat.ai/academy/3d-cuboid-annotation",
+  "lecture": 10,
+  "lecture_title": "Cuboids in CVAT",
+  "order": 23,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/3d-cuboid-annotation/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Annotation Quality Assurance: A Multi-Layered Approach to Reliable Labeled Data",
+  "html_title": "Annotation Quality Assurance: 5 Ways to Measure Your Labeled Data Quality | CVAT Blog",
+  "meta_description": "Annotation QA best practices for computer vision projects. Learn how different QA layers work together to ensure high-confidence, production-ready labeled data.",
+  "slug": "annotation-quality-assurance",
+  "path": "/resources/blog/annotation-quality-assurance",
+  "canonical_url": "https://www.cvat.ai/resources/blog/annotation-quality-assurance",
+  "author": "CVAT Team",
+  "publish_date": "2026-03-30",
+  "modified_date": "2026-03-31",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/annotation-quality-assurance/header.webp",
+  "hero_image_alt": "Annotation Quality Assurance: A Multi-Layered Approach to Reliable Labeled Data",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "Annotation Quality Assurance: A Multi-Layered Approach to Reliable Labeled Data",
+      "url": "https://www.cvat.ai/resources/blog/annotation-quality-assurance"
+    }
+  ],
+  "source": "webflow-migration"
+}

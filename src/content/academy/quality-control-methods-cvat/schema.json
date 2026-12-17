@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.cvat.ai/academy/quality-control-methods-cvat#lesson",
+      "name": "Quality Control Methods in CVAT",
+      "description": "Learn how quality control works in CVAT, including review processes and validation approaches to maintain reliable annotation results.",
+      "url": "https://www.cvat.ai/academy/quality-control-methods-cvat",
+      "embedUrl": "https://www.youtube.com/embed/JRsX4SL89tE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/JRsX4SL89tE/hqdefault.jpg",
+      "isPartOf": {
+        "@type": "Course",
+        "name": "CVAT Academy",
+        "url": "https://www.cvat.ai/resources/academy",
+        "provider": {
+          "@id": "https://www.cvat.ai/#organization"
+        }
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Resources",
+          "item": "https://www.cvat.ai/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CVAT Academy",
+          "item": "https://www.cvat.ai/resources/academy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Quality Control Methods in CVAT",
+          "item": "https://www.cvat.ai/academy/quality-control-methods-cvat"
+        }
+      ]
+    }
+  ]
+}

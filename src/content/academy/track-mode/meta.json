@@ -1,0 +1,15 @@
+{
+  "title": "Track Mode in CVAT: Video Annotation & Keyframes",
+  "html_title": "Track Mode in CVAT: Video Annotation & Keyframes | CVAT Academy",
+  "meta_description": "Speed up video labeling with Track Mode: set keyframes and let CVAT interpolate objects across frames for consistency.",
+  "slug": "track-mode",
+  "canonical_url": "https://www.cvat.ai/academy/track-mode",
+  "lecture": 12,
+  "lecture_title": "Track Mode in CVAT",
+  "order": 30,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/track-mode/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

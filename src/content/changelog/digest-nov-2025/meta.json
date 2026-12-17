@@ -1,0 +1,17 @@
+{
+  "title": "CVAT Digest, November 2025: Easier K8s Installs, Safer Access, Leaner Backups",
+  "card_title": "CVAT Digest, November 2025: Easier K8s Installs, Safer Access, Leaner Backups",
+  "html_title": "CVAT Digest, November 2025 | CVAT Changelog",
+  "meta_description": "Welcome to the November edition of the Computer Vision Annotation Tool Digest, your monthly roundup of updates across Community, Online, and Enterprise editions.",
+  "slug": "digest-nov-2025",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/digest-nov-2025",
+  "date": "2025-12-04",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/digest-nov-2025/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/digest-nov-2025/header.webp",
+  "source": "webflow-migration"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Brush Tool in CVAT for Pixel-Accurate Segmentation",
+  "html_title": "Brush (Mask) Tool in CVAT for Segmentation | CVAT Academy",
+  "meta_description": "Create pixel-accurate masks with the Brush tool in CVAT. Practical guidance for clean, efficient segmentation labeling.",
+  "slug": "brush-mask-annotation",
+  "canonical_url": "https://www.cvat.ai/academy/brush-mask-annotation",
+  "lecture": 7,
+  "lecture_title": "Brush Tool in CVAT",
+  "order": 13,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/brush-mask-annotation/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

@@ -1,0 +1,15 @@
+/* Annotations land one after another when their photo becomes the active one, then hold still. */
+.uc-traces polygon {
+  opacity: 0;
+}
+[data-on="true"] > .uc-traces polygon {
+  animation: uc-trace-in 520ms var(--ease-out-expo, cubic-bezier(0.16, 1, 0.3, 1)) forwards;
+  animation-delay: calc(300ms + var(--k, 0) * 110ms);
+}
+@keyframes uc-trace-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  [data-on="true"] > .uc-traces polygon { animation: none; opacity: 1; }
+}

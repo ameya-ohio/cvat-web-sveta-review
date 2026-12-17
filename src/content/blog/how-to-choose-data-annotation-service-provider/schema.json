@@ -1,0 +1,72 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/blog/how-to-choose-data-annotation-service-provider#article",
+      "headline": "How to Choose a Data Annotation Service Provider (and Not Regret It)",
+      "description": "Choosing the right data annotation service can make or break your AI project. Learn what to consider for a successful and secure partnership.",
+      "url": "https://www.cvat.ai/resources/blog/how-to-choose-data-annotation-service-provider",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/blog/how-to-choose-data-annotation-service-provider"
+      },
+      "datePublished": "2026-04-29",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.cvat.ai/assets/blog/how-to-choose-data-annotation-service-provider/header.webp",
+        "width": 1158,
+        "height": 654
+      },
+      "articleSection": "Annotation Economics",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.cvat.ai/#organization",
+      "name": "CVAT.ai",
+      "url": "https://www.cvat.ai",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.prod.website-files.com/62bebfb83044de7f13ae257e/62da63fa754c76da0eb091f5_Icon%20-%20Arrow%20Bright.png",
+        "width": 256,
+        "height": 256
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/cvat-ai/",
+        "https://github.com/cvat-ai/cvat",
+        "https://www.youtube.com/channel/UCV3qghS05GjAI714ID97IuA",
+        "https://www.facebook.com/cvat.corp/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.cvat.ai/resources/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "How to Choose a Data Annotation Service Provider (and Not Regret It)",
+          "item": "https://www.cvat.ai/resources/blog/how-to-choose-data-annotation-service-provider"
+        }
+      ]
+    }
+  ]
+}

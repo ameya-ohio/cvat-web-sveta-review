@@ -1,0 +1,21 @@
+{
+  "title": "Product Roundup 26.Q2.3",
+  "card_title": "Product Roundup 26.Q2.3",
+  "html_title": "CVAT Digest, June 2026 | CVAT Changelog",
+  "meta_description": "Welcome to the June edition of the CVAT Digest. This month, we shipped three releases, v2.67.0, v2.68.0, and v2.69.0, with updates across native function agents, webhooks, dataset import, SDK behavior, organization permissions, and self-hosted deployment.",
+  "slug": "product-roundup-26-q2-3",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q2-3",
+  "date": "2026-06-30",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/product-roundup-26-q2-3/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/product-roundup-26-q2-3/header.webp",
+  "source": "webflow-migration"
+}

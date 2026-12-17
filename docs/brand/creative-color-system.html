@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CVAT Creative Colour System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    /* Neutrals: the site's existing foundation */
+    --ink: #161616;
+    --ink-2: #1a1a1a;
+    --paper: #f3f3f3;
+    --sand: #f5f4f1;
+    --stone: #e4e4df;
+    --white: #ffffff;
+
+    /* Ember: the signature. Cream to saffron to orange (from the CVAT strip) */
+    --ember-50: #f4e4c4;
+    --ember-100: #f6d491;
+    --ember-200: #f8bd5c;
+    --ember-300: #f9a03c;
+    --ember-400: #f5792c;
+    --ember-500: #ff7300;
+    --ember-600: #e65a0a;
+    --ember-700: #cb5501;
+
+    /* Peach: soft warm field (from the CVAT x Azure card) down to terracotta */
+    --peach-50: #fbe7d8;
+    --peach-100: #f8c9a6;
+    --peach-200: #f9b98d;
+    --peach-300: #f8a86d;
+    --peach-400: #f68b5b;
+    --peach-500: #e07a4e;
+    --peach-600: #c17956;
+    --peach-700: #8f4e33;
+
+    /* Ocean: the cool counterweight (from the reef frame) */
+    --ocean-50: #e3e9f4;
+    --ocean-100: #bac7dd;
+    --ocean-200: #798ebf;
+    --ocean-300: #2248bd;
+    --ocean-400: #1838ab;
+    --ocean-500: #143099;
+    --ocean-600: #10267e;
+    --ocean-700: #0b1a57;
+
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: #fafaf8; color: var(--ink); font-family: Sora, system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 72px 24px 120px; }
+  h1 { font-size: clamp(36px, 5vw, 60px); font-weight: 400; letter-spacing: -0.05em; line-height: 1; }
+  h2 { font-size: 30px; font-weight: 400; letter-spacing: -0.04em; margin-top: 96px; }
+  .lede { margin-top: 20px; max-width: 640px; font-size: 17px; line-height: 1.5; color: rgba(22,22,22,.65); }
+  .note { margin-top: 12px; max-width: 680px; font-size: 15px; line-height: 1.55; color: rgba(22,22,22,.6); }
+  .mono { font-family: "Geist Mono", ui-monospace, monospace; }
+
+  /* ---------- swatches ---------- */
+  .family { margin-top: 36px; }
+  .family-head { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+  .family-head b { font-size: 19px; font-weight: 500; letter-spacing: -0.02em; }
+  .family-head span { font-size: 14px; color: rgba(22,22,22,.55); }
+  .ramp { margin-top: 12px; display: grid; grid-template-columns: repeat(8, minmax(0, 1fr)); border-radius: 14px; overflow: hidden; }
+  .ramp div { aspect-ratio: 1 / 1.15; padding: 10px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 11px; }
+  .ramp .d { color: rgba(255,255,255,.85); }
+  .ramp .l { color: rgba(22,22,22,.7); }
+  .neutrals { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+  @media (max-width: 640px) { .ramp { grid-template-columns: repeat(4, minmax(0, 1fr)); } .neutrals { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+
+  /* ---------- grain ---------- */
+  .grain { position: relative; isolation: isolate; overflow: hidden; }
+  .grain::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none; z-index: 2;
+    /* sparse specks: high-contrast alpha keeps only the strongest noise, so it's speckled, not a uniform haze */
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="300" height="300"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.62" numOctaves="2" seed="7" stitchTiles="stitch"/><feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 2.6 -1.35"/></filter><rect width="300" height="300" filter="url(%23n)"/></svg>');
+    background-size: 300px 300px;
+    opacity: var(--grain, .16);
+    mix-blend-mode: var(--blend, multiply);
+    /* uneven: the grain gathers in parts of the frame and thins out in the highlights */
+    -webkit-mask-image: radial-gradient(65% 75% at var(--gx,78%) var(--gy,85%), #000 0%, rgba(0,0,0,.35) 55%, rgba(0,0,0,.12) 100%), radial-gradient(45% 55% at 10% 15%, rgba(0,0,0,.6) 0%, transparent 70%);
+    mask-image: radial-gradient(65% 75% at var(--gx,78%) var(--gy,85%), #000 0%, rgba(0,0,0,.35) 55%, rgba(0,0,0,.12) 100%), radial-gradient(45% 55% at 10% 15%, rgba(0,0,0,.6) 0%, transparent 70%);
+  }
+
+  /* ---------- painted gradients: long washes of one family, edges dragged by noise, then softened ---------- */
+  .paint { position: relative; isolation: isolate; overflow: hidden; }
+  .paint > svg.wash { position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+  .stage > .card { z-index: 3; }
+
+  .grid { margin-top: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  .grid.gen { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  @media (max-width: 960px) { .grid.gen { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { .grid.gen { grid-template-columns: 1fr; } }
+  @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
+  .tile { border-radius: 16px; aspect-ratio: 16 / 10; }
+  .cap { margin-top: 10px; display: flex; justify-content: space-between; gap: 12px; font-size: 14px; }
+  .cap b { font-weight: 500; }
+  .cap span { color: rgba(22,22,22,.55); text-align: right; }
+
+  /* mock UI card floating on a gradient, the way they're used */
+  .stage { display: grid; place-items: center; }
+  .card { position: relative; z-index: 3; width: min(78%, 420px); background: rgba(255,255,255,.72); border: 1px solid rgba(255,255,255,.7); border-radius: 12px; padding: 6px; box-shadow: 0 24px 60px -30px rgba(0,0,0,.35); backdrop-filter: blur(8px); }
+  .card .in { background: #fff; border-radius: 8px; padding: 14px 16px; font-size: 13px; line-height: 1.55; color: rgba(22,22,22,.75); }
+  .card .top { padding: 8px 10px 10px; font-size: 13px; color: rgba(22,22,22,.8); }
+
+  /* ---------- texture comparison ---------- */
+  .tex { margin-top: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 760px) { .tex { grid-template-columns: 1fr; } }
+  
+  /* ---------- rules ---------- */
+  .rules { margin-top: 28px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+  @media (max-width: 760px) { .rules { grid-template-columns: 1fr; } }
+  .rule { background: var(--sand); border-radius: 16px; padding: 22px 24px; }
+  .rule b { display: block; font-size: 17px; font-weight: 500; letter-spacing: -0.02em; }
+  .rule p { margin-top: 8px; font-size: 14.5px; line-height: 1.55; color: rgba(22,22,22,.62); }
+  .dont { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 28px; }
+  @media (max-width: 760px) { .dont { grid-template-columns: 1fr; } }
+  .bad { background: radial-gradient(50% 60% at 20% 30%, #ffb27c, transparent 70%), radial-gradient(50% 60% at 80% 70%, #a990ee, transparent 70%), radial-gradient(40% 50% at 60% 20%, #86b2ee, transparent 70%), #f3ece4; }
+  pre { margin-top: 20px; background: var(--ink); color: rgba(255,255,255,.85); border-radius: 14px; padding: 20px 22px; font-size: 12.5px; line-height: 1.7; overflow-x: auto; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>CVAT creative colour system</h1>
+  <p class="lede">For backgrounds, gradients and brand moments. The site's black, white and greys stay the foundation; three families sit on top, painted into soft, varied fields with a light grain.</p>
+
+  <!-- ===================== COLOR ===================== -->
+  <h2>1 · Colour</h2>
+  <p class="note">Every value below was sampled from your references (CVAT strip, CVAT × Azure card, reef frame) and then tuned into even ramps. 50 is lightest, 700 deepest.</p>
+
+  <div class="family">
+    <div class="family-head"><b>Neutrals</b><span>Foundation. Unchanged from the site.</span></div>
+    <div class="ramp neutrals mono">
+      <div class="d" style="background:#161616">ink<br>#161616</div>
+      <div class="d" style="background:#1a1a1a">ink-2<br>#1a1a1a</div>
+      <div class="l" style="background:#e4e4df">stone<br>#e4e4df</div>
+      <div class="l" style="background:#f3f3f3">paper<br>#f3f3f3</div>
+      <div class="l" style="background:#f5f4f1">sand<br>#f5f4f1</div>
+      <div class="l" style="background:#fff;box-shadow:inset 0 0 0 1px #eee">white<br>#ffffff</div>
+    </div>
+  </div>
+
+  <div class="family">
+    <div class="family-head"><b>Ember</b><span>The signature. Cream → saffron → CVAT orange. From the logo strip.</span></div>
+    <div class="ramp mono">
+      <div class="l" style="background:#f4e4c4">50<br>#f4e4c4</div>
+      <div class="l" style="background:#f6d491">100<br>#f6d491</div>
+      <div class="l" style="background:#f8bd5c">200<br>#f8bd5c</div>
+      <div class="l" style="background:#f9a03c">300<br>#f9a03c</div>
+      <div class="l" style="background:#f5792c">400<br>#f5792c</div>
+      <div class="d" style="background:#ff7300">500<br>#ff7300</div>
+      <div class="d" style="background:#e65a0a">600<br>#e65a0a</div>
+      <div class="d" style="background:#cb5501">700<br>#cb5501</div>
+    </div>
+  </div>
+
+  <div class="family">
+    <div class="family-head"><b>Peach</b><span>The soft warm field, down to terracotta. From the CVAT × Azure card.</span></div>
+    <div class="ramp mono">
+      <div class="l" style="background:#fbe7d8">50<br>#fbe7d8</div>
+      <div class="l" style="background:#f8c9a6">100<br>#f8c9a6</div>
+      <div class="l" style="background:#f9b98d">200<br>#f9b98d</div>
+      <div class="l" style="background:#f8a86d">300<br>#f8a86d</div>
+      <div class="l" style="background:#f68b5b">400<br>#f68b5b</div>
+      <div class="d" style="background:#e07a4e">500<br>#e07a4e</div>
+      <div class="d" style="background:#c17956">600<br>#c17956</div>
+      <div class="d" style="background:#8f4e33">700<br>#8f4e33</div>
+    </div>
+  </div>
+
+  <div class="family">
+    <div class="family-head"><b>Ocean</b><span>The cool counterweight. From the reef frame.</span></div>
+    <div class="ramp mono">
+      <div class="l" style="background:#e3e9f4">50<br>#e3e9f4</div>
+      <div class="l" style="background:#bac7dd">100<br>#bac7dd</div>
+      <div class="d" style="background:#798ebf">200<br>#798ebf</div>
+      <div class="d" style="background:#2248bd">300<br>#2248bd</div>
+      <div class="d" style="background:#1838ab">400<br>#1838ab</div>
+      <div class="d" style="background:#143099">500<br>#143099</div>
+      <div class="d" style="background:#10267e">600<br>#10267e</div>
+      <div class="d" style="background:#0b1a57">700<br>#0b1a57</div>
+    </div>
+  </div>
+
+  <div class="family">
+    <div class="family-head"><b>Bridges</b><span>Dusty mid-tones, only for passing between Peach and Ocean.</span></div>
+    <div class="ramp mono" style="grid-template-columns: repeat(3, minmax(0, 1fr))">
+      <div class="l" style="background:#c99a8e;aspect-ratio:auto;height:96px">rose<br>#c99a8e</div>
+      <div class="d" style="background:#a88aa3;aspect-ratio:auto;height:96px">mauve<br>#a88aa3</div>
+      <div class="d" style="background:#8a8db7;aspect-ratio:auto;height:96px">dusk<br>#8a8db7</div>
+    </div>
+  </div>
+
+  <!-- ===================== GRADIENTS ===================== -->
+  <h2>2 · Gradients</h2>
+  <p class="note">A seeded generator, not fixed recipes. Each piece draws a composition (sweep, fold or haze), a direction, a palette pairing, which side goes deep, and a grain level from its seed. One family dominates; at most one neighbour joins, always through blended mid-tones. Light arrives as planes and sweeps, never from a centre.</p>
+  <div style="margin-top:20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+    <button id="shuffle" type="button" style="font:inherit;font-size:14px;border:0;border-radius:999px;background:var(--ink);color:#fff;padding:9px 18px;cursor:pointer">Shuffle seeds</button>
+    <span style="font-size:13px;color:rgba(22,22,22,.55)">Same seed, same image: any piece can be reproduced exactly.</span>
+  </div>
+  <div class="grid gen" id="gen"></div>
+
+  <h2 style="font-size:22px;margin-top:64px">Avoid</h2>
+  <div class="grid">
+    <div>
+      <div class="tile bad grain" style="display:grid;place-items:center"><div style="position:relative;z-index:3;background:#fff;border-radius:999px;padding:8px 14px;font-size:13px">Not this</div></div>
+      <div class="cap"><b>Separate blobs of unrelated hues</b><span>orange, violet and blue orbs on off-white</span></div>
+    </div>
+    <div>
+      <div class="tile grain" style="background:radial-gradient(40% 55% at 35% 40%, #f4e4c4 0%, #f8bd5c 35%, #f5792c 70%, #e65a0a 100%);display:grid;place-items:center"><div style="position:relative;z-index:3;background:#fff;border-radius:999px;padding:8px 14px;font-size:13px">Not this</div></div>
+      <div class="cap"><b>Circular blooms</b><span>a visible light source radiating from a centre</span></div>
+    </div>
+  </div>
+
+  <!-- ===================== TEXTURE ===================== -->
+  <h2>3 · Texture</h2>
+  <p class="note">One texture: grain, on every gradient. Sparse, quiet and uneven, so it reads like film rather than a filter. Pixel or quantised gradients are not part of the system.</p>
+
+  <div class="tex">
+    <div>
+      <div class="tile paint" data-gen="7" data-grain="0"></div>
+      <div class="cap"><b>No texture</b><span>Reads digital and flat. Don't ship.</span></div>
+    </div>
+    <div>
+      <div class="tile grain paint" data-gen="7"></div>
+      <div class="cap"><b>Grain</b><span>Sparse specks, uneven across the frame. A dial per piece: 6–22% on light, a softer screen on dark.</span></div>
+    </div>
+  </div>
+
+  <!-- ===================== RULES ===================== -->
+  <h2>Rules</h2>
+  <div class="rules">
+    <div class="rule"><b>One family leads</b><p>Ember, Peach or Ocean dominates (60–70%). At most one neighbour joins, through blended mid-tones: Ember ↔ Peach, Peach ↔ Ocean via the bridges, Ocean ↔ Ink.</p></div>
+    <div class="rule"><b>Painted, never projected</b><p>No circular blooms and no visible light origin. Light arrives as broad, irregular washes that run off the frame, like paint, not a spotlight.</p></div>
+    <div class="rule"><b>Varied by design</b><p>Composition, direction, depth and grain change per piece. The set should feel like a family, never like copies.</p></div>
+    <div class="rule"><b>Product UI stays white</b><p>Gradients are the stage, not the content. Mockups sit on top as white or frosted cards.</p></div>
+    <div class="rule"><b>No red</b><p>There is no red in the creative palette. Ember 700 is the warmest, deepest value.</p></div>
+    <div class="rule"><b>Ember leads</b><p>Ember and Peach for most brand moments; Ocean for contrast and technical stories. Roughly 70 / 30.</p></div>
+  </div>
+
+  <h2>Tokens</h2>
+  <pre class="mono">--ember-50 #f4e4c4  --ember-100 #f6d491  --ember-200 #f8bd5c  --ember-300 #f9a03c
+--ember-400 #f5792c --ember-500 #ff7300  --ember-600 #e65a0a  --ember-700 #cb5501
+--peach-50 #fbe7d8  --peach-100 #f8c9a6  --peach-200 #f9b98d  --peach-300 #f8a86d
+--peach-400 #f68b5b --peach-500 #e07a4e  --peach-600 #c17956  --peach-700 #8f4e33
+--ocean-50 #e3e9f4  --ocean-100 #bac7dd  --ocean-200 #798ebf  --ocean-300 #2248bd
+--ocean-400 #1838ab --ocean-500 #143099  --ocean-600 #10267e  --ocean-700 #0b1a57</pre>
+</div>
+
+
+<script>
+  /* CVAT gradient generator. Everything comes from the seed, so a piece can always be reproduced.
+     Ramps run from one side of the frame to the other; bands are soft, curved strokes laid along the
+     ramp, so neighbouring colours blend through each other instead of sitting as separate blobs. */
+  const PALETTES = {
+    "Ember": { ramp: ["#f4e4c4", "#f6d491", "#f8bd5c", "#f9a03c", "#f5792c", "#e65a0a"], dark: false },
+    "Ember → Peach": { ramp: ["#f6d491", "#f8bd5c", "#f9a03c", "#f8a86d", "#f68b5b", "#e07a4e"], dark: false },
+    "Peach": { ramp: ["#fbe7d8", "#f8c9a6", "#f9b98d", "#f8a86d", "#f68b5b", "#e07a4e"], dark: false },
+    "Terracotta": { ramp: ["#f8c9a6", "#f9b98d", "#e07a4e", "#c17956", "#a35e41", "#8f4e33"], dark: false },
+    "Peach → Ocean": { ramp: ["#f8a86d", "#f68b5b", "#c99a8e", "#a88aa3", "#8a8db7", "#2248bd"], dark: false },
+    "Ocean → Peach": { ramp: ["#143099", "#2248bd", "#8a8db7", "#a88aa3", "#c99a8e", "#f68b5b"], dark: true },
+    "Ocean": { ramp: ["#bac7dd", "#798ebf", "#2248bd", "#1838ab", "#10267e", "#0b1a57"], dark: true },
+    "Ocean Mist": { ramp: ["#ffffff", "#e3e9f4", "#bac7dd", "#a3b2d2", "#798ebf", "#5d73ad"], dark: false },
+    "Ocean → Ink": { ramp: ["#798ebf", "#2248bd", "#143099", "#0b1a57", "#111522", "#161616"], dark: true },
+    "Ink": { ramp: ["#3a3836", "#2b2a29", "#222120", "#1a1a1a", "#141414", "#0d0d0d"], dark: true },
+  };
+  // Ember and Peach lead, roughly 70 / 30 against the cool and dark sets.
+  const WEIGHTED = ["Ember", "Ember", "Ember → Peach", "Ember → Peach", "Peach", "Peach", "Terracotta", "Peach → Ocean", "Ocean → Peach", "Ocean", "Ocean Mist", "Ocean → Ink", "Ink"];
+  const COMPS = ["sweep", "sweep", "fold", "haze"]; // streak is banned
+
+  function rng(seed) {
+    let a = seed >>> 0;
+    return () => { a = (a + 0x6d2b79f5) | 0; let t = Math.imul(a ^ (a >>> 15), 1 | a); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+  }
+
+  const shade = (hex, k) => "#" + [1, 3, 5].map((i) => Math.round(parseInt(hex.slice(i, i + 2), 16) * k).toString(16).padStart(2, "0")).join("");
+  let uid = 0;
+  function paint(el, seed, opt = {}) {
+    const r = rng(seed);
+    const name = opt.palette || WEIGHTED[Math.floor(r() * WEIGHTED.length)];
+    const pal = PALETTES[name];
+    const comp = opt.comp || COMPS[Math.floor(r() * COMPS.length)];
+    const flip = r() < 0.5;
+    const ramp = flip ? [...pal.ramp].reverse() : pal.ramp;
+    const angle = Math.round(-55 + r() * 110 + (r() < 0.25 ? 90 : 0));
+    const grain = opt.grain ?? +(0.06 + r() * 0.16).toFixed(2);
+    const id = "g" + uid++;
+    const n = ramp.length;
+
+    // base: a linear ramp with uneven stops (no centre anywhere)
+    let stops = "", t = 0;
+    ramp.forEach((c, i) => { stops += `<stop offset="${Math.min(1, t).toFixed(3)}" stop-color="${c}"/>`; t += (1 / (n - 1)) * (0.6 + r() * 0.8); });
+
+    // bands: curved strokes across the frame, coloured from the ramp near where they sit
+    const cfg = {
+      sweep: { count: [3, 5], width: [16, 30], curve: 22, blur: "5", disp: 18, op: [0.6, 0.95] },
+      fold: { count: [2, 4], width: [22, 40], curve: 55, blur: "6", disp: 24, op: [0.65, 0.95] },
+      haze: { count: [3, 4], width: [34, 60], curve: 30, blur: "9", disp: 30, op: [0.5, 0.8] },
+    }[comp];
+    const count = cfg.count[0] + Math.floor(r() * (cfg.count[1] - cfg.count[0] + 1));
+    let bands = "";
+    for (let k = 0; k < count; k++) {
+      const pos = (k + 0.3 + r() * 0.4) / count;              // where across the ramp it sits
+      const y = -20 + pos * 140;
+      const ci = Math.max(0, Math.min(n - 1, Math.round(pos * (n - 1) + (r() - 0.5) * 2)));
+      const w = cfg.width[0] + r() * (cfg.width[1] - cfg.width[0]);
+      const a = (r() - 0.5) * 2 * cfg.curve, b = (r() - 0.5) * 2 * cfg.curve;
+      const op = cfg.op[0] + r() * (cfg.op[1] - cfg.op[0]);
+      bands += `<path d="M -60 ${y.toFixed(1)} C 10 ${(y + a).toFixed(1)}, 90 ${(y + b).toFixed(1)}, 160 ${(y + (a - b) / 2).toFixed(1)}" stroke="${ramp[ci]}" stroke-width="${w.toFixed(1)}" stroke-linecap="round" fill="none" opacity="${op.toFixed(2)}"/>`;
+    }
+
+    // depth: one deeper wash pushed into the dark end, slightly darker than the ramp's last value
+    const deep = shade(ramp[n - 1], pal.dark ? 0.75 : 0.82);
+    bands += `<path d="M -60 ${(105 + r() * 25).toFixed(1)} C 10 ${(95 + r() * 30).toFixed(1)}, 90 ${(100 + r() * 30).toFixed(1)}, 160 ${(110 + r() * 25).toFixed(1)}" stroke="${deep}" stroke-width="${(30 + r() * 25).toFixed(1)}" stroke-linecap="round" fill="none" opacity="${(0.55 + r() * 0.35).toFixed(2)}"/>`;
+    el.querySelector("svg.wash")?.remove();
+    el.insertAdjacentHTML("afterbegin", `<svg class="wash" viewBox="0 0 100 62.5" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="${id}l" x1="0" y1="0" x2="0" y2="1">${stops}</linearGradient>
+        <filter id="${id}f" x="-50%" y="-50%" width="200%" height="200%" color-interpolation-filters="sRGB">
+          <feTurbulence type="fractalNoise" baseFrequency="${(0.02 + r() * 0.03).toFixed(3)}" numOctaves="2" seed="${seed % 997}" result="t"/>
+          <feDisplacementMap in="SourceGraphic" in2="t" scale="${cfg.disp}" xChannelSelector="R" yChannelSelector="G" result="d"/>
+          <feGaussianBlur in="d" stdDeviation="${cfg.blur}"/>
+        </filter>
+      </defs>
+      <g transform="rotate(${angle} 50 31.25)">
+        <rect x="-80" y="-80" width="260" height="222" fill="url(#${id}l)"/>
+        <g filter="url(#${id}f)">${bands}</g>
+      </g></svg>`);
+    el.classList.toggle("grain", grain > 0);
+    el.style.setProperty("--grain", pal.dark ? (grain * 0.55).toFixed(3) : grain);
+    el.style.setProperty("--blend", pal.dark ? "screen" : "multiply");
+    el.style.setProperty("--gx", Math.round(r() * 100) + "%");
+    el.style.setProperty("--gy", Math.round(r() * 100) + "%");
+    return { name, comp, angle, grain };
+  }
+
+  function renderSet(base) {
+    const host = document.getElementById("gen");
+    host.innerHTML = "";
+    for (let i = 0; i < 12; i++) {
+      const seed = base + i * 7919;
+      const box = document.createElement("div");
+      box.innerHTML = `<div class="tile paint"></div><div class="cap"><b></b><span></span></div>`;
+      host.appendChild(box);
+      const info = paint(box.querySelector(".tile"), seed);
+      box.querySelector("b").textContent = info.name;
+      box.querySelector("span").textContent = `${info.comp} · seed ${seed}`;
+    }
+  }
+
+  document.querySelectorAll("[data-gen]").forEach((el) => paint(el, Number(el.dataset.gen), { palette: "Ember", comp: "sweep", grain: el.dataset.grain === "0" ? 0 : 0.16 }));
+  let base = 20261023;
+  renderSet(base);
+  document.getElementById("shuffle").addEventListener("click", () => { base = Math.floor(Math.random() * 1e8); renderSet(base); });
+</script>
+</body>
+</html>

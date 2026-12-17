@@ -1,0 +1,20 @@
+{
+  "title": "CVAT Integrates Ultralytics YOLO Models, Unlocking Scalable Auto-Annotation for ML Teams",
+  "card_title": "CVAT Integrates Ultralytics YOLO Models, Unlocking Scalable Auto-Annotation for ML Teams",
+  "html_title": "CVAT integrates Ultralytics YOLO models, unlocking scalable auto-annotation for ML teams | CVAT Changelog",
+  "meta_description": "We're excited to announce our new integration with Ultralytics YOLO via the CVAT AI annotation agent. With this new integration, you can use native Ultralytics models (YOLOv5, YOLOv8, YOLO11) and third-party YOLO models with Ultralytics compatibility (YOLOv7, YOLOv10, etc.) for automatic image or video annotation.",
+  "slug": "ultralytics-yolo-agentic-labeling",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/ultralytics-yolo-agentic-labeling",
+  "date": "2025-10-23",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/ultralytics-yolo-agentic-labeling/header.webp",
+  "hero_width": 1364,
+  "hero_height": 790,
+  "thumbnail": "/assets/changelog/ultralytics-yolo-agentic-labeling/header.webp",
+  "source": "webflow-migration"
+}

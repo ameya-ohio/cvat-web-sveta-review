@@ -1,0 +1,21 @@
+{
+  "title": "New Integration: Backblaze + CVAT for Effortless Dataset Storage",
+  "card_title": "New Integration: Backblaze + CVAT for Effortless Dataset Storage",
+  "html_title": "New Integration: Backblaze + CVAT for Effortless Dataset Storage | CVAT Changelog",
+  "meta_description": "Today we’re introducing a new cloud storage option in CVAT: Backblaze B2, Backblaze’s S3‑compatible object storage service. This integration allows you to connect your annotation projects directly to Backblaze buckets, enabling scalable, cost-effective dataset storage within your existing ML pipelines.",
+  "slug": "backblaze",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/backblaze",
+  "date": "2026-05-19",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/backblaze/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/backblaze/header.webp",
+  "source": "webflow-migration"
+}

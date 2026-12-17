@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LearningResource",
+      "@id": "https://www.cvat.ai/academy/auto-annotation-tools#lesson",
+      "name": "AI Tools in CVAT: Assisted and Automatic Annotation",
+      "description": "Overview of CVAT AI Tools for semi-automatic and automatic labeling directly in the editor to annotate faster and better.",
+      "url": "https://www.cvat.ai/academy/auto-annotation-tools",
+      "learningResourceType": "Article",
+      "educationalLevel": "Beginner",
+      "isPartOf": {
+        "@type": "Course",
+        "name": "CVAT Academy",
+        "url": "https://www.cvat.ai/resources/academy",
+        "provider": {
+          "@id": "https://www.cvat.ai/#organization"
+        }
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Resources",
+          "item": "https://www.cvat.ai/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CVAT Academy",
+          "item": "https://www.cvat.ai/resources/academy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "AI Tools in CVAT: Assisted and Automatic Annotation",
+          "item": "https://www.cvat.ai/academy/auto-annotation-tools"
+        }
+      ]
+    }
+  ]
+}

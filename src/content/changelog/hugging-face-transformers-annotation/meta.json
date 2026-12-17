@@ -1,0 +1,20 @@
+{
+  "title": "CVAT Integrates Hugging Face Transformers Model Library for Automatic Image and Video Annotation",
+  "card_title": "CVAT Integrates Hugging Face Transformers Model Library for Automatic Image and Video Annotation",
+  "html_title": "CVAT Integrates Hugging Face Transformers Model Library for Automated Image and Video Annotation | CVAT Changelog",
+  "meta_description": "We’re excited to announce another special addition to our automatic and model-assisted labeling suite: Hugging Face Transformers. Leverage one of the most popular computer vision model libraries to expedite your dataset annotation workflow.",
+  "slug": "hugging-face-transformers-annotation",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/hugging-face-transformers-annotation",
+  "date": "2026-01-12",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/hugging-face-transformers-annotation/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/hugging-face-transformers-annotation/header.webp",
+  "source": "webflow-migration"
+}

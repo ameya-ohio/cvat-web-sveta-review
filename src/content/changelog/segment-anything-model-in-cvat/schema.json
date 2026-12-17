@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/segment-anything-model-in-cvat#article",
+      "headline": "Meta's Segment Anything Model is now available in CVAT Community",
+      "description": "Master Meta's Segment Anything Model in CVAT. Learn to use SAM for efficient and accurate image segmentation.",
+      "url": "https://www.cvat.ai/resources/changelog/segment-anything-model-in-cvat",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/segment-anything-model-in-cvat"
+      },
+      "datePublished": "2023-04-12",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/segment-anything-model-in-cvat/header.webp",
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Meta's Segment Anything Model is now available in CVAT Community",
+          "item": "https://www.cvat.ai/resources/changelog/segment-anything-model-in-cvat"
+        }
+      ]
+    }
+  ]
+}

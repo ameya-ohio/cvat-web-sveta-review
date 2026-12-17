@@ -1,0 +1,15 @@
+{
+  "title": "Attributes in CVAT: Metadata That Improves Your Dataset",
+  "html_title": "Attributes in CVAT: Add Object Properties | CVAT Academy",
+  "meta_description": "Use attributes to enrich labels with properties like color, type, condition, or action—so models learn more than classes.",
+  "slug": "label-attributes",
+  "canonical_url": "https://www.cvat.ai/academy/label-attributes",
+  "lecture": 9,
+  "lecture_title": "Tags & Attributes in CVAT",
+  "order": 19,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/label-attributes/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

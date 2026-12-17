@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/built-in-data-annotation-instructions-in-cvat#article",
+      "headline": "Built-in data annotation instructions in CVAT",
+      "description": "Create effective annotation instructions in CVAT. Learn to set up clear guidelines for consistent team labeling and quality standards.",
+      "url": "https://www.cvat.ai/resources/changelog/built-in-data-annotation-instructions-in-cvat",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/built-in-data-annotation-instructions-in-cvat"
+      },
+      "datePublished": "2023-07-05",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Built-in data annotation instructions in CVAT",
+          "item": "https://www.cvat.ai/resources/changelog/built-in-data-annotation-instructions-in-cvat"
+        }
+      ]
+    }
+  ]
+}

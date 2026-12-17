@@ -1,0 +1,19 @@
+{
+  "title": "Announcing Annual Plans for CVAT Online",
+  "card_title": "Announcing Annual Plans for CVAT Online",
+  "html_title": "CVAT Annual Plans Guide | CVAT Changelog",
+  "meta_description": "Explore CVAT.ai's new annual subscription plans. Learn about long-term pricing benefits and enhanced features for regular users.",
+  "slug": "cvat-annual-plans",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/cvat-annual-plans",
+  "date": "2024-04-18",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online"
+  ],
+  "hero_image": "/assets/changelog/cvat-annual-plans/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/cvat-annual-plans/header.webp",
+  "source": "webflow-migration"
+}

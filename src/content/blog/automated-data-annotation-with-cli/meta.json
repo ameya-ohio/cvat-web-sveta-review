@@ -1,0 +1,27 @@
+{
+  "title": "An Introduction to Automated Data Annotation with CVAT CLI",
+  "html_title": "CVAT CLI Tutorial | Automated Annotation Guide | CVAT Blog",
+  "meta_description": "Master CVAT's CLI for automated data annotation. Learn essential command-line tools and techniques for efficient batch processing workflows.",
+  "slug": "automated-data-annotation-with-cli",
+  "path": "/resources/blog/automated-data-annotation-with-cli",
+  "canonical_url": "https://www.cvat.ai/resources/blog/automated-data-annotation-with-cli",
+  "author": "CVAT Team",
+  "publish_date": "2023-10-05",
+  "modified_date": "2026-04-10",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/automated-data-annotation-with-cli/header.webp",
+  "hero_image_alt": "An Introduction to Automated Data Annotation with CVAT CLI",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "An Introduction to Automated Data Annotation with CVAT CLI",
+      "url": "https://www.cvat.ai/resources/blog/automated-data-annotation-with-cli"
+    }
+  ],
+  "source": "webflow-migration"
+}

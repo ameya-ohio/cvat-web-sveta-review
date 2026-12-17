@@ -1,0 +1,27 @@
+{
+  "title": "How to Write Annotation Guidelines That Actually Work in Production",
+  "html_title": "How to Write Annotation Guidelines That Actually Work in Production | CVAT Blog",
+  "meta_description": "Most annotation guidelines fail in production, not because of bad annotators, but because of vague specs. Here’s how to write guidelines that actually hold up at scale.",
+  "slug": "how-to-create-data-annotation-guidelines",
+  "path": "/resources/blog/how-to-create-data-annotation-guidelines",
+  "canonical_url": "https://www.cvat.ai/resources/blog/how-to-create-data-annotation-guidelines",
+  "author": "CVAT Team",
+  "publish_date": "2026-06-08",
+  "modified_date": "2026-06-30",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/how-to-create-data-annotation-guidelines/header.webp",
+  "hero_image_alt": "How to Write Annotation Guidelines That Actually Work in Production",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "How to Write Annotation Guidelines That Actually Work in Production",
+      "url": "https://www.cvat.ai/resources/blog/how-to-create-data-annotation-guidelines"
+    }
+  ],
+  "source": "webflow-migration"
+}

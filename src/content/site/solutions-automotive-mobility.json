@@ -1,0 +1,1349 @@
+{
+  "path": "/solutions/automotive-mobility",
+  "html_title": "Data Annotation for Automotive & Mobility | CVAT",
+  "meta_description": "Build model-ready datasets for autonomous driving, ADAS, and in-cabin systems from multi-camera video and LiDAR with CVAT Platform or Labeling Services.",
+  "canonical_url": "https://www.cvat.ai/solutions/automotive-mobility",
+  "og_image": "/assets/pages/solutions-automotive-mobility/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "AUTOMOTIVE & MOBILITY AI"
+        },
+        {
+          "t": "h",
+          "level": 1,
+          "text": "CVAT Data Annotation Solutions for Automotive & Mobility"
+        },
+        {
+          "t": "p",
+          "md": "Turn multi-camera video, LiDAR point clouds, and radar capture into model-ready datasets for autonomous driving, ADAS, driver monitoring, and in-cabin perception."
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Try CVAT Online",
+              "href": "https://app.cvat.ai/auth/register"
+            },
+            {
+              "label": "Talk to sales",
+              "href": "/sales"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "md": "Need to keep your data in your own infrastructure? [Explore CVAT Enterprise](/enterprise)"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/solutions-auto.webp",
+          "alt": "",
+          "icon": false,
+          "w": 1501,
+          "h": 1111
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-fernride-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/vimaan-1.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-kombai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/gendo-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-epam-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-purdue-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-vivint-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-diligent-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-dragonflyai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-arboair-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-mir-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-tbmaestro-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-tecnalia-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/logo-uicmed-home.svg",
+              "alt": "",
+              "icon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "APPLICATIONS"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Build high-quality training data for automotive AI tasks"
+        },
+        {
+          "t": "p",
+          "md": "Label road agents in 2D and 3D, segment lanes and drivable surface, identify traffic signs and signals, and monitor driver and occupant state across camera, LiDAR, and radar capture."
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/solutions-auto-adas.webp",
+                "alt": "",
+                "icon": false,
+                "w": 680,
+                "h": 615
+              },
+              {
+                "t": "p",
+                "md": "**Autonomous driving perception**"
+              },
+              {
+                "t": "p",
+                "md": "Label vehicles, pedestrians, cyclists, and other road agents across camera and LiDAR frames for detection, tracking, and motion prediction."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/solutions-auto-3d.webp",
+                "alt": "",
+                "icon": false,
+                "w": 680,
+                "h": 615
+              },
+              {
+                "t": "p",
+                "md": "**3D object detection and sensor fusion**"
+              },
+              {
+                "t": "p",
+                "md": "Annotate cuboids directly in point clouds and align them with synchronized camera views to train multi-sensor perception models."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/solutions-auto-lanes.webp",
+                "alt": "",
+                "icon": false,
+                "w": 680,
+                "h": 615
+              },
+              {
+                "t": "p",
+                "md": "**Lane, road, and drivable surface segmentation**"
+              },
+              {
+                "t": "p",
+                "md": "Trace roads, railways, power lines, pipelines, and other assets for mapping, inspection, and maintenance workflows."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/solutions-auto-signs.webp",
+                "alt": "",
+                "icon": false,
+                "w": 680,
+                "h": 615
+              },
+              {
+                "t": "p",
+                "md": "**Traffic sign and signal recognition**"
+              },
+              {
+                "t": "p",
+                "md": "Detect and classify signs, signals, and road markings, capturing occlusion, damage, and validity as structured attributes."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/solutions-auto-driver.webp",
+                "alt": "",
+                "icon": false,
+                "w": 680,
+                "h": 615
+              },
+              {
+                "t": "p",
+                "md": "**Driver and in-cabin monitoring**"
+              },
+              {
+                "t": "p",
+                "md": "Label gaze direction, head pose, body keypoints, and occupant state for driver attention, drowsiness, and occupancy systems."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/solutions-auto-edge.webp",
+                "alt": "",
+                "icon": false,
+                "w": 680,
+                "h": 615
+              },
+              {
+                "t": "p",
+                "md": "**Edge case mining and ADAS validation**"
+              },
+              {
+                "t": "p",
+                "md": "Annotate rare scenarios, adverse weather, and near-miss events to close the gaps that dominate perception failure rates."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "gray",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "1. Import data from local files and cloud storage",
+              "a": "![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nUpload local datasets and existing annotations\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nConnect Amazon S3, Azure Blob Storage, Google Cloud Storage, and other storages\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nUse S3-compatible buckets or self-hosted storage\n\n![](/assets/pages/solutions-automotive-mobility/import-data-from-local-or-cloud-storage.webp)"
+            },
+            {
+              "q": "2. Manage projects, tasks, jobs, and team access",
+              "a": "![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nOrganize annotation work into projects, tasks, and jobs\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nAssign annotators, reviewers, and project contributors\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nManage roles, permissions, stages, statuses, and task ownership\n\n![](/assets/pages/solutions-automotive-mobility/2-project-management-collaboration.webp)"
+            },
+            {
+              "q": "3. Label data with manual and automated tools",
+              "a": "![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nCreate boxes, polygons, masks, skeletons, tags, and tracks\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nSpeed up labeling with SAM 2, SAM 3, Ultralytics, Hugging Face models, or custom models\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nSupport detection, segmentation, tracking, pose estimation, and other CV workflows\n\n![](/assets/pages/solutions-automotive-mobility/3-manual-automated-annotation-1.webp)"
+            },
+            {
+              "q": "4. Validate annotations and control quality",
+              "a": "![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nReview jobs through validation and acceptance stages\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nMeasure quality with ground truth, honeypots, and consensus workflows\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nResolve issues and keep quality decisions traceable\n\n![](/assets/pages/solutions-automotive-mobility/4-built-in-quality-control.webp)"
+            },
+            {
+              "q": "5. Monitor task progress and team workload",
+              "a": "![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nTrack progress across projects, tasks, and jobs\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nMonitor team workload and completion status\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nIdentify bottlenecks and measure annotation and validation throughput\n\n![](/assets/pages/solutions-automotive-mobility/5-analytics-reporting.webp)"
+            },
+            {
+              "q": "6. Export datasets and integrate CVAT workflows",
+              "a": "![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nExport data in 20+ formats, including COCO, YOLO, KITTI, Cityscapes, and Pascal VOC\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nAutomate import, task management, and export through API, SDK, and CLI\n\n![](/assets/pages/solutions-automotive-mobility/rectangle-454.svg)\n\nBuild custom integrations around CVAT data labeling and ML workflows\n\n![](/assets/pages/solutions-automotive-mobility/6-flexible-export-integration.webp)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "CVAT LABELING SERVICES"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Have CVAT deliver your automotive training dataset"
+        },
+        {
+          "t": "p",
+          "md": "Provide your drive data, object taxonomy, annotation guidelines, and quality requirements. Our project managers, annotators, and validators handle setup, labeling, review, and final delivery."
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Get a quote",
+              "href": "/sales#services"
+            },
+            {
+              "label": "Learn more",
+              "href": "/annotation-services"
+            }
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/managed-service-map-homepage.webp",
+          "alt": "",
+          "icon": false,
+          "w": 1814,
+          "h": 1070
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/frame-815.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "300+ dedicated annotators across 12 time zones"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/frame-815-2.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Real-time progress dashboards and delivery tracking"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/frame-815-1.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Scales from 1,000 to 100M+ labels without you hiring a single person"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/frame-815-3.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Multi-stage QA with rework guarantees and accuracy benchmarks"
+        }
+      ]
+    },
+    {
+      "tone": "gray",
+      "blocks": [
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/solutions-auto-whycvat.webp",
+          "alt": "",
+          "icon": false,
+          "w": 1035,
+          "h": 860
+        },
+        {
+          "t": "eyebrow",
+          "text": "WHY CVAT"
+        },
+        {
+          "t": "p",
+          "md": "Why choose CVAT for **automotive** data annotation?"
+        },
+        {
+          "t": "p",
+          "md": "Keep labels consistent across sensors, control where drive data is processed, and scale when perception workloads spike.",
+          "lead": false
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "p",
+                "md": "**Consistent object identity across sensors**"
+              },
+              {
+                "t": "p",
+                "md": "Align 3D cuboids in LiDAR point clouds with synchronized camera views, then maintain object identity across drive sequences with track mode and keyframe interpolation."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "**Keep drive data where your compliance team needs it**"
+              },
+              {
+                "t": "p",
+                "md": "Use CVAT Online, deploy Enterprise in your infrastructure, or build on Community to meet data-residency, OEM confidentiality, and pre-release vehicle requirements."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "**Burst capacity for edge-case backlogs**"
+              },
+              {
+                "t": "p",
+                "md": "Add CVAT Labeling Services for re-collections, new edge-case classes, or sudden backlogs without moving the project to a separate annotation system."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "Research Use Cases"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "See how CVAT powers research in automotive"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "eyebrow",
+                "text": "Road scene understanding"
+              },
+              {
+                "t": "p",
+                "md": "DAVE: Diverse Atomic Visual Elements Dataset with High Representation of Vulnerable Road Users in Complex and Unpredictable Environments",
+                "lead": false
+              },
+              {
+                "t": "p",
+                "md": "Researchers from the University of Maryland, College Park, the University of Virginia, and Boston University used CVAT to annotate road users, actions, and maneuvers in complex driving scenes."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://arxiv.org/html/2412.20042v1",
+                "blocks": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/solutions-automotive-mobility/group-12142.svg",
+                    "alt": "",
+                    "icon": false
+                  },
+                  {
+                    "t": "p",
+                    "md": "Read on"
+                  },
+                  {
+                    "t": "p",
+                    "md": "arXiv"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "eyebrow",
+                "text": "Pedestrian and cyclist tracking"
+              },
+              {
+                "t": "p",
+                "md": "WiDEVIEW: An UltraWideBand and Vision Dataset for Deciphering Pedestrian-Vehicle Interactions",
+                "lead": false
+              },
+              {
+                "t": "p",
+                "md": "Researchers from Texas A&M University and Hyundai Motor Company used CVAT to annotate and interpolate pedestrian and cyclist tracks around an autonomous shuttle."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://arxiv.org/html/2309.16057",
+                "blocks": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/solutions-automotive-mobility/group-12142.svg",
+                    "alt": "",
+                    "icon": false
+                  },
+                  {
+                    "t": "p",
+                    "md": "Read on"
+                  },
+                  {
+                    "t": "p",
+                    "md": "arXiv"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "eyebrow",
+                "text": "Driver monitoring"
+              },
+              {
+                "t": "p",
+                "md": "Deep Insight: A Cloud Based Big Data Analytics Platform For Naturalistic Driving Studies — Data Management, Analytics, and Automated Annotations"
+              },
+              {
+                "t": "p",
+                "md": "Researchers from Iowa State University, the University of Nebraska Medical Center, and Syracuse University integrated CVAT into a driving research workflow to review and verify driver head-pose annotations."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://www.jstage.jst.go.jp/article/jsaeijae/14/3/14_20234415/_article",
+                "blocks": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/solutions-automotive-mobility/faviconv2-1.svg",
+                    "alt": "",
+                    "icon": false
+                  },
+                  {
+                    "t": "p",
+                    "md": "Read on"
+                  },
+                  {
+                    "t": "p",
+                    "md": "J-STAGE"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "eyebrow",
+                "text": "Lane detection"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "A Hybrid Lane Detection Model for Wild Road Conditions"
+              },
+              {
+                "t": "p",
+                "md": "Researchers from the Indian Institute of Science and the Indian Institute of Information Technology, Kalyani, used CVAT to annotate lane markings for a dataset of challenging Indian road scenes."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://doi.org/10.1109/TAI.2022.3212347",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "Read on"
+                  },
+                  {
+                    "t": "p",
+                    "md": "IEEE Xplore"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "eyebrow",
+                "text": "Road scene understanding"
+              },
+              {
+                "t": "p",
+                "md": "DAVE: Diverse Atomic Visual Elements Dataset with High Representation of Vulnerable Road Users in Complex and Unpredictable Environments",
+                "lead": false
+              },
+              {
+                "t": "p",
+                "md": "Researchers from the University of Maryland, College Park, the University of Virginia, and Boston University used CVAT to annotate road users, actions, and maneuvers in complex driving scenes."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://arxiv.org/html/2412.20042v1",
+                "blocks": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/solutions-automotive-mobility/group-12142.svg",
+                    "alt": "",
+                    "icon": false
+                  },
+                  {
+                    "t": "p",
+                    "md": "Read on"
+                  },
+                  {
+                    "t": "p",
+                    "md": "arXiv"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "eyebrow",
+                "text": "Pedestrian and cyclist tracking"
+              },
+              {
+                "t": "p",
+                "md": "WiDEVIEW: An UltraWideBand and Vision Dataset for Deciphering Pedestrian-Vehicle Interactions",
+                "lead": false
+              },
+              {
+                "t": "p",
+                "md": "Researchers from Texas A&M University and Hyundai Motor Company used CVAT to annotate and interpolate pedestrian and cyclist tracks around an autonomous shuttle."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://arxiv.org/html/2309.16057",
+                "blocks": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/solutions-automotive-mobility/group-12142.svg",
+                    "alt": "",
+                    "icon": false
+                  },
+                  {
+                    "t": "p",
+                    "md": "Read on"
+                  },
+                  {
+                    "t": "p",
+                    "md": "arXiv"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "eyebrow",
+                "text": "Driver monitoring"
+              },
+              {
+                "t": "p",
+                "md": "Deep Insight: A Cloud Based Big Data Analytics Platform For Naturalistic Driving Studies — Data Management, Analytics, and Automated Annotations"
+              },
+              {
+                "t": "p",
+                "md": "Researchers from Iowa State University, the University of Nebraska Medical Center, and Syracuse University integrated CVAT into a driving research workflow to review and verify driver head-pose annotations."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://www.jstage.jst.go.jp/article/jsaeijae/14/3/14_20234415/_article",
+                "blocks": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/solutions-automotive-mobility/faviconv2-1.svg",
+                    "alt": "",
+                    "icon": false
+                  },
+                  {
+                    "t": "p",
+                    "md": "Read on"
+                  },
+                  {
+                    "t": "p",
+                    "md": "J-STAGE"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "eyebrow",
+                "text": "Lane detection"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "A Hybrid Lane Detection Model for Wild Road Conditions"
+              },
+              {
+                "t": "p",
+                "md": "Researchers from the Indian Institute of Science and the Indian Institute of Information Technology, Kalyani, used CVAT to annotate lane markings for a dataset of challenging Indian road scenes."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://doi.org/10.1109/TAI.2022.3212347",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "Read on"
+                  },
+                  {
+                    "t": "p",
+                    "md": "IEEE Xplore"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "t": "eyebrow",
+          "text": "CUSTOMER REVIEWS"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Why AI teams choose CVAT for labeling their data"
+        },
+        {
+          "t": "linkblock",
+          "href": "https://www.g2.com/products/cvat/reviews?utm_source=rewards-medal",
+          "blocks": [
+            {
+              "t": "img",
+              "src": "/assets/pages/solutions-automotive-mobility/frame-12412.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "p",
+              "md": "4.5/5"
+            }
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "md",
+                "md": "CVAT helped me build an AI-powered inventory counting solution for warehouse operations. The annotation workflow was efficient, and it made it much easier to create high-quality training data for accurate object detection and counting."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/sukanya-suman-kalyan-deloitte.webp",
+                "alt": "",
+                "icon": false,
+                "w": 400,
+                "h": 400
+              },
+              {
+                "t": "p",
+                "md": "Sukanya Suman Kalyan"
+              },
+              {
+                "t": "md",
+                "md": "Azure Data Engineer"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/logo-deloitte.webp",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 42
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "We selected CVAT after evaluating several options and determined it was the best fit for our instance segmentation workflows. Features such as automatic bordering and bitmap visualization help us improve annotation quality while maintaining high productivity."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/jorge-purdue.webp",
+                "alt": "",
+                "icon": false,
+                "w": 800,
+                "h": 800
+              },
+              {
+                "t": "p",
+                "md": "Jorge Rojas"
+              },
+              {
+                "t": "md",
+                "md": "Ph.D. Candidate & Research Assistant"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/logo-purdue.webp",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 38
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "SIYTE is an AI-powered intelligence platform connecting cameras, sensors and systems with CVAT playing an instrumental role in supporting our data annotation and model training function. CVAT is a reliable and easy to use tool that genuinely supports how our teams build and refine computer vision models."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/jamie-gale.webp",
+                "alt": "",
+                "icon": false,
+                "w": 400,
+                "h": 400
+              },
+              {
+                "t": "p",
+                "md": "Jamie Gale"
+              },
+              {
+                "t": "md",
+                "md": "Chief Technology Officer"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/siyte-logo-teal-1.png",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 44
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "At Dragonfly AI we help brands measure creative effectiveness of marketing materials e.g. packaging, advertisements etc. using patented AI. CVAT helps us efficiently track attention-critical areas in video ads and feed structured annotation data into our proprietary attention measurement algorithm. The platform is straightforward, reliable, and fits naturally into our workflow."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/will-champion-dragonflyai.webp",
+                "alt": "",
+                "icon": false,
+                "w": 400,
+                "h": 400
+              },
+              {
+                "t": "p",
+                "md": "Will Champion"
+              },
+              {
+                "t": "md",
+                "md": "Customer Success Executive"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/logo-dragonflyai-1.webp",
+                "alt": "",
+                "icon": false,
+                "w": 280,
+                "h": 60
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "We began our AI journey with CVAT because, at the time, it was the only solution truly bridging the gap between raw data capture and practical model training workflows. Years later, it continues to be a foundational part of our pipeline thanks to its robustness, flexibility, and deep alignment with real-world computer vision development needs."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/maikel-akl.webp",
+                "alt": "",
+                "icon": false,
+                "w": 800,
+                "h": 800
+              },
+              {
+                "t": "p",
+                "md": "Maikel Boerebach"
+              },
+              {
+                "t": "md",
+                "md": "Business Development Manager"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/logo-akl.webp",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 52
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "We chose CVAT for its strong balance of capability and cost control. It allows us to build and manage our annotation workflows without unnecessary overhead."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/craig-illuminex-ai.webp",
+                "alt": "",
+                "icon": false,
+                "w": 800,
+                "h": 800
+              },
+              {
+                "t": "p",
+                "md": "Craig Metcalfe"
+              },
+              {
+                "t": "md",
+                "md": "COO/CPO"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/solutions-automotive-mobility/logo-illuminex-ai.webp",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 48
+              }
+            ]
+          ]
+        },
+        {
+          "t": "linkblock",
+          "href": "?2368863f_page=2",
+          "blocks": [
+            {
+              "t": "p",
+              "md": "Show more"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "gray",
+      "blocks": [
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/case-study-younalize.webp",
+          "alt": "",
+          "icon": false,
+          "w": 1158,
+          "h": 654
+        },
+        {
+          "t": "eyebrow",
+          "text": "CASE STUDY"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/twemoji-flag-netherlands.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "NETHERLANDS"
+        },
+        {
+          "t": "p",
+          "md": "*“The biggest win for us is the model-assisted annotation loop. We run YOLO and SAM2 pre-annotation directly through CVAT Online, so the work is mostly verifying and correcting rather than labeling from scratch. For a small operation producing the computer-vision training data behind our product, that's the difference between a dataset taking weeks versus days.”*"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/fabian-younalize.webp",
+          "alt": "",
+          "icon": false,
+          "w": 280,
+          "h": 280
+        },
+        {
+          "t": "p",
+          "md": "Fabian van Schevikhoven"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Co-founder, Younalize"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/solutions-automotive-mobility/logo-younalize.webp",
+          "alt": "",
+          "icon": false,
+          "w": 210,
+          "h": 50
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Read case study",
+              "href": "https://www.cvat.ai/case-study/younalize"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "gray",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "What types of automotive data can I annotate in CVAT?",
+              "a": "CVAT can be used with multi-camera video, image sequences, and LiDAR point cloud data in supported formats. Teams commonly use it to build training data for autonomous driving perception, ADAS, traffic scene understanding, and in-cabin monitoring."
+            },
+            {
+              "q": "Can objects be tracked across a long drive sequence?",
+              "a": "Yes. Track mode propagates an object across frames and interpolates between keyframes, maintaining a consistent identity for the full sequence. This matters for tracking and motion prediction datasets, where identity switches are a common source of label error."
+            },
+            {
+              "q": "Which annotation types are used for road scenes?",
+              "a": "Road agents are usually boxes in 2D and cuboids in 3D. Lane markings and road boundaries are polylines; drivable surface and free space are polygons or masks. In-cabin work leans on skeletons and points for head pose and body keypoints. Occlusion, truncation, and object state are recorded as attributes rather than as separate classes, which keeps the class list small enough to train on."
+            },
+            {
+              "q": "Can we pre-label drive data with our existing perception model?",
+              "a": "Yes. Import predictions from your current stack or connect a compatible custom model, then have annotators confirm, correct, or reject. Labeling the difference between your model and ground truth is usually faster than labeling from scratch, and the disagreements are the part of the dataset with real training signal."
+            },
+            {
+              "q": "Can CVAT read drive data directly from our cloud storage?",
+              "a": "CVAT supports connected cloud storage including Amazon S3, Azure Blob Storage, Google Cloud Storage, and Backblaze B2, so sequences offloaded from a collection fleet can be annotated where they land instead of being staged a second time."
+            },
+            {
+              "q": "How do you stop identity switches in tracking datasets?",
+              "a": "Track mode makes identity a property of the track rather than something re-asserted frame by frame, which removes most switches at the source. Review stages and ground-truth jobs then catch the ones that remain — they cluster around occlusion and re-entry, so those segments are worth reviewing first."
+            },
+            {
+              "q": "Can annotation be triggered automatically from our edge-case mining pipeline?",
+              "a": "Yes. The REST API, Python SDK, and CLI let you create tasks, assign work, monitor status, and pull completed annotations programmatically, so mined scenarios can queue for labeling without anyone opening the interface."
+            },
+            {
+              "q": "Can CVAT Labeling Services absorb a spike in labeling volume?",
+              "a": "Yes. The service covers setup, workforce allocation, annotation, review, quality control, and delivery against your taxonomy and acceptance criteria — which suits perception programmes where a re-collection or a new edge-case class adds months of work at short notice."
+            },
+            {
+              "q": "Can drive data stay inside our own infrastructure?",
+              "a": "Yes. CVAT Labeling Services can handle project setup, workforce allocation, annotation, review, quality control, and final delivery against your taxonomy, guidelines, and acceptance criteria. This works for one-time mapping backlogs, seasonal surveys, and recurring regional or global monitoring programs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Build your next"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "automotive dataset"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "with CVAT"
+        },
+        {
+          "t": "p",
+          "md": "Manage annotation with your own team or have CVAT deliver a validated dataset for your model.",
+          "lead": true
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Try CVAT Online",
+              "href": "https://app.cvat.ai/auth/register"
+            },
+            {
+              "label": "Talk to sales",
+              "href": "/sales"
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Free plan available • No credit card required • GDPR & CCPA compliant"
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "OTHER SOLUTIONS"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Explore other CVAT solutions"
+        },
+        {
+          "t": "p",
+          "md": "From aerial imagery analysis and infrastructure inspection to insurance damage assessment, thousands of ML teams trust CVAT for labeling and managing their training data."
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "linkblock",
+                "href": "/solutions/geospatial-remote-sensing",
+                "blocks": [
+                  {
+                    "t": "h",
+                    "level": 3,
+                    "text": "Geospatial & Remote Sensing"
+                  },
+                  {
+                    "t": "p",
+                    "md": "Geospatial analytics companies and urban planning teams use CVAT to annotate aerial imagery, such as outlining buildings, roads, and land use zones for mapping and planning applications."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "linkblock",
+                "href": "/solutions/infrastructure-ai",
+                "blocks": [
+                  {
+                    "t": "h",
+                    "level": 3,
+                    "text": "Infrastructure & Utilities"
+                  },
+                  {
+                    "t": "p",
+                    "md": "Energy companies and infrastructure inspection teams use CVAT to annotate drone and camera footage, such as identifying defects on solar panels, power lines, or oil and gas pipelines."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "linkblock",
+                "href": "/solutions/transportation-logistics",
+                "blocks": [
+                  {
+                    "t": "h",
+                    "level": 3,
+                    "text": "Transportation & Logistics"
+                  },
+                  {
+                    "t": "p",
+                    "md": "Logistics companies and warehouse automation teams use CVAT to annotate imagery from robots and cameras, such as identifying packages, reading labels, or detecting obstacles on warehouse floors."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Autonomous Vehicles"
+              },
+              {
+                "t": "p",
+                "md": "AV companies, drone manufacturers, and robotics teams use CVAT to label camera and LiDAR data, such as marking cars, pedestrians, road signs, and lane boundaries to train self-driving and autonomous flight models."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Robotics"
+              },
+              {
+                "t": "p",
+                "md": "Robotics companies and research teams use CVAT to annotate imagery and sensor data, such as labeling objects a robot needs to grasp, navigate around, or interact with in real-world environments."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Military & Defense"
+              },
+              {
+                "t": "p",
+                "md": "Defense contractors and government agencies use CVAT to annotate satellite and drone imagery, such as identifying vehicles, structures, and terrain features in surveillance zones."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Manufacturing"
+              },
+              {
+                "t": "p",
+                "md": "Quality control and industrial automation teams use CVAT to annotate factory footage and imagery, such as marking surface defects on products or identifying misaligned parts on assembly lines."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Healthcare & Medical"
+              },
+              {
+                "t": "p",
+                "md": "Medical AI startups and hospital research teams use CVAT to segment anatomical structures, annotate tumors in radiology scans, label facial landmarks for diagnostic and clinical research models."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Retail & Ecommerce"
+              },
+              {
+                "t": "p",
+                "md": "Retail tech teams and ecommerce platforms use CVAT to annotate in-store and product imagery, such as labeling items on shelves or tagging visual attributes for catalog search."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Surveillance & Security"
+              },
+              {
+                "t": "p",
+                "md": "Security software companies and smart city teams use CVAT to annotate camera footage, such as marking people, vehicles, and suspicious activity across public and private spaces."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Smart Cities"
+              },
+              {
+                "t": "p",
+                "md": "City governments and urban technology companies use CVAT to annotate footage from public infrastructure, such as identifying vehicles and pedestrians at intersections or monitoring the usage of public spaces."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Agriculture"
+              },
+              {
+                "t": "p",
+                "md": "Agtech companies and research institutions use CVAT to label field and drone imagery, such as identifying diseased leaves, counting fruit, or mapping crop coverage across large areas."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Construction"
+              },
+              {
+                "t": "p",
+                "md": "Construction companies and site safety teams use CVAT to annotate drone and camera footage, such as detecting equipment, monitoring worker safety compliance, or tracking site progress over time."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Sports & Media"
+              },
+              {
+                "t": "p",
+                "md": "Sports analytics companies and broadcast technology teams use CVAT to annotate video footage, such as tracking players and balls across frames or identifying key moments in a match."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Environmental Monitoring"
+              },
+              {
+                "t": "p",
+                "md": "Environmental organizations and research teams use CVAT to annotate imagery across land, air, and water, such as tracking wildlife populations, detecting invasive species, or monitoring coral reef health."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Research & Academia"
+              },
+              {
+                "t": "p",
+                "md": "University labs and research institutions use CVAT to annotate data for a wide range of computer vision research, such as labeling microscopy images or building custom datasets for novel scientific questions."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Didn’t find your use case?"
+              },
+              {
+                "t": "p",
+                "md": "Contact us to discuss your project."
+              },
+              {
+                "t": "link",
+                "label": "Contact us",
+                "href": "/sales"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

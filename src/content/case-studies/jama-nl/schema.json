@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.cvat.ai/case-study/jama-nl#article",
+      "headline": "Jama automates waste contamination detection on collection vehicles with CVAT Online",
+      "description": "Learn how Jama uses CVAT Online to annotate six years of waste collection footage, accelerate instance segmentation with SAM 2, and deploy AI models directly to smart cameras on the collection fleet.",
+      "url": "https://www.cvat.ai/case-study/jama-nl",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/case-study/jama-nl"
+      },
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/case-studies/jama-nl/header.webp",
+      "about": {
+        "@type": "Organization",
+        "name": "Jama B.V.",
+        "url": "https://www.jama.nl"
+      },
+      "articleSection": "Case Studies",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case Studies",
+          "item": "https://www.cvat.ai/resources/case-studies"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Jama B.V.",
+          "item": "https://www.cvat.ai/case-study/jama-nl"
+        }
+      ]
+    }
+  ]
+}

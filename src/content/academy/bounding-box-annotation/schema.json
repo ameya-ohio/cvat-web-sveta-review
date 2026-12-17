@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LearningResource",
+      "@id": "https://www.cvat.ai/academy/bounding-box-annotation#lesson",
+      "name": "Bounding Box Annotation in CVAT: Basics & Tips",
+      "description": "Learn how bounding boxes work, when to use them, and how to place tight, consistent boxes for object detection datasets.",
+      "url": "https://www.cvat.ai/academy/bounding-box-annotation",
+      "learningResourceType": "Article",
+      "educationalLevel": "Beginner",
+      "isPartOf": {
+        "@type": "Course",
+        "name": "CVAT Academy",
+        "url": "https://www.cvat.ai/resources/academy",
+        "provider": {
+          "@id": "https://www.cvat.ai/#organization"
+        }
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Resources",
+          "item": "https://www.cvat.ai/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CVAT Academy",
+          "item": "https://www.cvat.ai/resources/academy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Bounding Box Annotation in CVAT: Basics & Tips",
+          "item": "https://www.cvat.ai/academy/bounding-box-annotation"
+        }
+      ]
+    }
+  ]
+}

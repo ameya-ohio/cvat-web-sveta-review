@@ -1,0 +1,20 @@
+{
+  "title": "Meta's SAM 2 is Now Available in CVAT Online for Image Segmentation",
+  "card_title": "Meta's SAM 2 is Now Available in CVAT Online for Image Segmentation",
+  "html_title": "Meta's SAM 2 is Now Available in CVAT Online for Image Segmentation | CVAT Changelog",
+  "meta_description": "CVAT now supports Meta’s Segment Anything Model v2, offering faster and more precise image segmentation for your AI projects.",
+  "slug": "sam2-image-segmentation",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/sam2-image-segmentation",
+  "date": "2024-08-15",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/sam2-image-segmentation/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/sam2-image-segmentation/header.webp",
+  "source": "webflow-migration"
+}

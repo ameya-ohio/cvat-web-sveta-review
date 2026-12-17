@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.cvat.ai/academy/cvat-cuboids-practical-task-1#lesson",
+      "name": "Cuboids in CVAT (Practical Task #1)",
+      "description": "First cuboids exercise in CVAT. Practice building accurate cuboids and handling perspective and alignment edge cases.",
+      "url": "https://www.cvat.ai/academy/cvat-cuboids-practical-task-1",
+      "embedUrl": "https://www.youtube.com/embed/1FufWL-ql0E?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+      "thumbnailUrl": "https://i.ytimg.com/vi/1FufWL-ql0E/hqdefault.jpg",
+      "isPartOf": {
+        "@type": "Course",
+        "name": "CVAT Academy",
+        "url": "https://www.cvat.ai/resources/academy",
+        "provider": {
+          "@id": "https://www.cvat.ai/#organization"
+        }
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Resources",
+          "item": "https://www.cvat.ai/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CVAT Academy",
+          "item": "https://www.cvat.ai/resources/academy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Cuboids in CVAT (Practical Task #1)",
+          "item": "https://www.cvat.ai/academy/cvat-cuboids-practical-task-1"
+        }
+      ]
+    }
+  ]
+}

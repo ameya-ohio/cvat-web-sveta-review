@@ -1,0 +1,90 @@
+{
+  "path": "/media-kit",
+  "html_title": "CVAT Media Kit: Download Logos, Icons & Guidelines | CVAT",
+  "meta_description": "Download CVAT’s media kit for official logos, icons, and branding guidelines.",
+  "canonical_url": "https://www.cvat.ai/media-kit",
+  "og_image": "/assets/pages/media-kit/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 1,
+          "text": "Welcome to"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "our Media kit"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Download our logo and icon in SVG/PNG format."
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Download All",
+              "href": "https://drive.google.com/file/d/1aozRszvj9r56f_tVCw6NWQC4lFnTpfZZ/view"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "p",
+          "md": "About"
+        },
+        {
+          "t": "p",
+          "md": "Logo is minimal so you can use it on any background."
+        },
+        {
+          "t": "md",
+          "md": "But is good to use black or white for this, or use some of our bright colors."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/media-kit/download-icon.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/media-kit/logo.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "LOGO"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/media-kit/download-icon.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/media-kit/icon.png",
+          "alt": "",
+          "icon": false,
+          "w": 370,
+          "h": 370
+        },
+        {
+          "t": "p",
+          "md": "ICON"
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

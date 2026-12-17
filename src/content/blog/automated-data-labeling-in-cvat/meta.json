@@ -1,0 +1,27 @@
+{
+  "title": "Four Ways to Automate Your Labeling Process in CVAT",
+  "html_title": "Automated Data Labeling: Auto Annotation in CVAT | CVAT Blog",
+  "meta_description": "Explore four ways to automate your data labeling with CVAT: Nuclio, third-party models, CLI scripts, and AI agents—each built for different teams and workflows.",
+  "slug": "automated-data-labeling-in-cvat",
+  "path": "/resources/blog/automated-data-labeling-in-cvat",
+  "canonical_url": "https://www.cvat.ai/resources/blog/automated-data-labeling-in-cvat",
+  "author": "CVAT Team",
+  "publish_date": "2025-06-10",
+  "modified_date": "2026-03-30",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/automated-data-labeling-in-cvat/header.webp",
+  "hero_image_alt": "Four Ways to Automate Your Labeling Process in CVAT",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Four Ways to Automate Your Labeling Process in CVAT",
+      "url": "https://www.cvat.ai/resources/blog/automated-data-labeling-in-cvat"
+    }
+  ],
+  "source": "webflow-migration"
+}

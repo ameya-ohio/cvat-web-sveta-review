@@ -1,0 +1,38 @@
+{
+  "path": "/press",
+  "html_title": "CVAT in the News | CVAT",
+  "meta_description": "Discover CVAT's latest press releases, media coverage, and updates. Learn how we're shaping the future of data annotation.",
+  "canonical_url": "https://www.cvat.ai/press",
+  "og_image": "/assets/pages/press/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 1,
+          "text": "Press"
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 2,
+          "text": "CVAT in the media"
+        },
+        {
+          "t": "p",
+          "md": "No items found."
+        },
+        {
+          "t": "p",
+          "md": "No items found."
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

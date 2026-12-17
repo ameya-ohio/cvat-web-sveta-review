@@ -1,0 +1,16 @@
+{
+  "title": "Bounding Box Annotation in CVAT (Overview)",
+  "html_title": "Bounding Box Annotation in CVAT (Overview) | CVAT Academy",
+  "meta_description": "Watch how to use bounding boxes in CVAT: key controls, best practices, and tips for clean, consistent object detection labels.",
+  "slug": "bounding-box-overview",
+  "canonical_url": "https://www.cvat.ai/academy/bounding-box-overview",
+  "lecture": 5,
+  "lecture_title": "Bounding Boxes in CVAT",
+  "order": 8,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/TDae8RkGbKk?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/bounding-box-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

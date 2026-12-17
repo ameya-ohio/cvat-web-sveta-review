@@ -1,0 +1,48 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/cvat-open-policy-agent#article",
+      "headline": "Control User Access and Permissions in CVAT with Open Policy Agent 🔒",
+      "description": "Learn to manage user permissions in CVAT. Comprehensive guide to security settings and role-based access control.",
+      "url": "https://www.cvat.ai/resources/changelog/cvat-open-policy-agent",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/cvat-open-policy-agent"
+      },
+      "datePublished": "2022-08-11",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Control User Access and Permissions in CVAT with Open Policy Agent 🔒",
+          "item": "https://www.cvat.ai/resources/changelog/cvat-open-policy-agent"
+        }
+      ]
+    }
+  ]
+}

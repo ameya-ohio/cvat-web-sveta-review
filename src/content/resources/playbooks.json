@@ -1,0 +1,20 @@
+{
+  "title": "Playbooks",
+  "html_title": "Data Annotation Downloadable Guides and Playbooks | CVAT",
+  "meta_description": "Explore our practical guides and tips to improve your data annotation process.",
+  "items": [
+    {
+      "slug": "labeling-specs-guide",
+      "title": "Data Labeling Specifications Template",
+      "category": "Templates",
+      "thumbnail": "/assets/playbooks/image-14.webp",
+      "download_page": "/resources/labeling-specs-guide/download",
+      "download_title": "Download CVAT Labeling Specs",
+      "download_html_title": "Download Data Labeling Specifications | CVAT Resources",
+      "download_meta_description": "",
+      "download_intro": [],
+      "thankyou_html_title": "Data Labeling Specifications - Thank You | CVAT Resources",
+      "file": "/assets/playbooks/cvat-data-labeling-specs-guidetemplate.pdf"
+    }
+  ]
+}

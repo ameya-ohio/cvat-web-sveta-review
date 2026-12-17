@@ -1,0 +1,26 @@
+{
+  "title": "Consensus in Data Labeling: Benefits, Tradeoffs, and Common Mistakes",
+  "html_title": "Consensus in Data Labeling: Benefits, Tradeoffs, and Common Mistakes | CVAT Blog",
+  "meta_description": "This article covers what consensus actually does, where it pays off, where it quietly wastes money, and the mistakes that show up again and again in real pipelines, with input from a core CVAT developer on what teams get wrong.",
+  "slug": "consensus-in-data-labeling",
+  "path": "/resources/blog/consensus-in-data-labeling",
+  "canonical_url": "https://www.cvat.ai/resources/blog/consensus-in-data-labeling",
+  "author": "CVAT Team",
+  "publish_date": "2026-06-22",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/consensus-in-data-labeling/header.webp",
+  "hero_image_alt": "Consensus in Data Labeling: Benefits, Tradeoffs, and Common Mistakes",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "Consensus in Data Labeling: Benefits, Tradeoffs, and Common Mistakes",
+      "url": "https://www.cvat.ai/resources/blog/consensus-in-data-labeling"
+    }
+  ],
+  "source": "webflow-migration"
+}

@@ -1,0 +1,221 @@
+{
+  "path": "/contact",
+  "html_title": "Contact Us | CVAT",
+  "meta_description": "Get in touch with our sales and support teams for demos, labeling service trial or product questions.",
+  "canonical_url": "https://www.cvat.ai/contact",
+  "og_image": "/assets/pages/contact/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 1,
+          "text": "How can we help?"
+        },
+        {
+          "t": "p",
+          "md": "Get in touch with our sales and support teams for demos, labeling service trial, or product questions.",
+          "lead": true
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/contact/capa-1-1.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Sales"
+              },
+              {
+                "t": "p",
+                "md": "Talk to our sales team about CVAT for enterprises, labeling services, and pricing."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Contact sales",
+                    "href": "/sales"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/contact/faq.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "General Inquiries"
+              },
+              {
+                "t": "p",
+                "md": "For press, partnerships, and other queries, contact us using the form below."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Get in touch",
+                    "href": "/general"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/contact/capa-1-2.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Product Support"
+              },
+              {
+                "t": "p",
+                "md": "Have a question, issue, or feedback?  \nSubmit a ticket to our support team."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Contact support",
+                    "href": "/support"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/contact/frame.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Resources"
+              },
+              {
+                "t": "p",
+                "md": "Explore product updates, company news, guides, and tutorials."
+              },
+              {
+                "t": "linkblock",
+                "href": "/resources",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "Explore"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Discord Community"
+              },
+              {
+                "t": "p",
+                "md": "Get your questions answered in our Discord community."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://discord.gg/fNR3eXfk6C",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "Join"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/contact/capa-1-3.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Documentation"
+              },
+              {
+                "t": "p",
+                "md": "Get an overview of CVAT's features, integrations, and how to use them."
+              },
+              {
+                "t": "linkblock",
+                "href": "https://docs.cvat.ai/docs/",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "Read docs"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Get Started Today"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Build, scale, and deliver high-quality training data for your AI models with CVAT."
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Try CVAT Online",
+              "href": "https://app.cvat.ai/auth/register"
+            },
+            {
+              "label": "Talk to sales",
+              "href": "/sales"
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Free plan available • No credit card required • GDPR & CCPA compliant"
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

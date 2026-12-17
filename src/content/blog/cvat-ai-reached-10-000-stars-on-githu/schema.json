@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/blog/cvat-ai-reached-10-000-stars-on-githu#article",
+      "headline": "CVAT reached 10,000 Stars on GitHub. Yahoo!",
+      "description": "Celebrate CVAT.ai's GitHub success with 10,000 stars. Explore our open-source journey and community contributions to computer vision.",
+      "url": "https://www.cvat.ai/resources/blog/cvat-ai-reached-10-000-stars-on-githu",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/blog/cvat-ai-reached-10-000-stars-on-githu"
+      },
+      "datePublished": "2023-09-05",
+      "dateModified": "2026-04-09",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.cvat.ai/assets/blog/cvat-ai-reached-10-000-stars-on-githu/header.webp",
+        "width": 1158,
+        "height": 654
+      },
+      "articleSection": "Company News",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.cvat.ai/#organization",
+      "name": "CVAT.ai",
+      "url": "https://www.cvat.ai",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.prod.website-files.com/62bebfb83044de7f13ae257e/62da63fa754c76da0eb091f5_Icon%20-%20Arrow%20Bright.png",
+        "width": 256,
+        "height": 256
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/cvat-ai/",
+        "https://github.com/cvat-ai/cvat",
+        "https://www.youtube.com/channel/UCV3qghS05GjAI714ID97IuA",
+        "https://www.facebook.com/cvat.corp/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.cvat.ai/resources/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CVAT reached 10,000 Stars on GitHub. Yahoo!",
+          "item": "https://www.cvat.ai/resources/blog/cvat-ai-reached-10-000-stars-on-githu"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/2026-07-28#article",
+      "headline": "Run Auto-Labeling Only Where You Need It with Region of Interest",
+      "description": "Region of Interest lets you define a specific rectangular area of an image where a model should be applied. Instead of running automatic annotation on the entire frame, you can select only the area you want the model to process. CVAT will then apply the selected detector or interactor inside that region.",
+      "url": "https://www.cvat.ai/resources/changelog/2026-07-28",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/2026-07-28"
+      },
+      "datePublished": "2026-07-28",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/2026-07-28/header.webp",
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Run Auto-Labeling Only Where You Need It with Region of Interest",
+          "item": "https://www.cvat.ai/resources/changelog/2026-07-28"
+        }
+      ]
+    }
+  ]
+}

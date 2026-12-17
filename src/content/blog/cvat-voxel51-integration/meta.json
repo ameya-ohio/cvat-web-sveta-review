@@ -1,0 +1,27 @@
+{
+  "title": "Optimize Your Data Annotation and Analysis Workflow with CVAT.ai and Voxel51 integration",
+  "html_title": "CVAT & Voxel51 Guide | Integration Tutorial | CVAT Blog",
+  "meta_description": "Enhance your workflow with CVAT and Voxel51 integration. Learn data management and analysis optimization techniques.",
+  "slug": "cvat-voxel51-integration",
+  "path": "/resources/blog/cvat-voxel51-integration",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-voxel51-integration",
+  "author": "CVAT Team",
+  "publish_date": "2023-11-09",
+  "modified_date": "2026-04-10",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/cvat-voxel51-integration/header.webp",
+  "hero_image_alt": "Optimize Your Data Annotation and Analysis Workflow with CVAT.ai and Voxel51 integration",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Optimize Your Data Annotation and Analysis Workflow with CVAT.ai and Voxel51 integration",
+      "url": "https://www.cvat.ai/resources/blog/cvat-voxel51-integration"
+    }
+  ],
+  "source": "webflow-migration"
+}

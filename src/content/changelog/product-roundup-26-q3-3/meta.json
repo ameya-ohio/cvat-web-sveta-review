@@ -1,0 +1,21 @@
+{
+  "title": "Product Roundup 26.Q3.3",
+  "card_title": "Product Roundup 26.Q3.3",
+  "html_title": "CVAT Digest, September 2026 | CVAT Changelog",
+  "meta_description": "September CVAT updates include audio annotation support, faster rotated-shape drawing, server-level webhooks, improved CVAT Online network performance, and automatic backing cloud storage for eligible new video tasks.",
+  "slug": "product-roundup-26-q3-3",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-3",
+  "date": "2026-09-30",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/product-roundup-26-q3-3/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/product-roundup-26-q3-3/header.webp",
+  "source": "webflow-migration"
+}

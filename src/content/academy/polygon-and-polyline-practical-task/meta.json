@@ -1,0 +1,16 @@
+{
+  "title": "Polygons & Polylines in CVAT (Practical Task)",
+  "html_title": "Polygons & Polylines in CVAT (Practical Task) | CVAT Academy",
+  "meta_description": "Practice polygon and polyline annotation in CVAT with a guided task focused on accuracy, clean shapes, and efficiency.",
+  "slug": "polygon-and-polyline-practical-task",
+  "canonical_url": "https://www.cvat.ai/academy/polygon-and-polyline-practical-task",
+  "lecture": 6,
+  "lecture_title": "Polygons & Polylines in CVAT",
+  "order": 12,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/HkLekQDhZo8?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/polygon-and-polyline-practical-task/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

@@ -1,0 +1,17 @@
+{
+  "title": "CVAT Digest, August 2025: One-Step Account Cleanup, Smarter Labels, and More",
+  "card_title": "CVAT Digest, August 2025: One-Step Account Cleanup, Smarter Labels, and More",
+  "html_title": "CVAT Digest, August 2025: Admin Off-Boarding CLI, Better Reviews, and More | CVAT Changelog",
+  "meta_description": "What's new in CVAT v2.43.0: stronger label checks, admin delete-user command, fixed off-screen dialogs, accurate job meta, and steadier preview requests.",
+  "slug": "digest-aug-2025",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/digest-aug-2025",
+  "date": "2025-09-01",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/digest-aug-2025/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/digest-aug-2025/header.webp",
+  "source": "webflow-migration"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Segment Anything Model 3 in CVAT, Part 1: Image Segmentation Support",
+  "card_title": "Segment Anything Model 3 in CVAT, Part 1: Image Segmentation Support",
+  "html_title": "Segment Anything Model 3 in CVAT, Part 1: Image Segmentation Support | CVAT Changelog",
+  "meta_description": "We’re excited to announce the integration of Meta’s new Segment Anything Model 3 (SAM 3) for images and videos segmentation in CVAT.",
+  "slug": "sam-3-image-segmentation",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/sam-3-image-segmentation",
+  "date": "2026-01-05",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/sam-3-image-segmentation/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/sam-3-image-segmentation/header.webp",
+  "source": "webflow-migration"
+}

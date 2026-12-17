@@ -1,0 +1,17 @@
+{
+  "title": "Product Roundup 26.Q1.3",
+  "card_title": "Product Roundup 26.Q1.3",
+  "html_title": "CVAT Changelog, March 2026 | CVAT Changelog",
+  "meta_description": "Snap-to-point and polygon join tools to make shape editing easier, label-based text prompts for SAM 3 to speed up segmentation of repeating objects, and a set of practical updates across storage, exports, and infrastructure.",
+  "slug": "product-roundup-26-q1-3",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q1-3",
+  "date": "2026-04-01",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/product-roundup-26-q1-3/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/product-roundup-26-q1-3/header.webp",
+  "source": "webflow-migration"
+}

@@ -1,0 +1,27 @@
+{
+  "title": "Google Summer of Code 2024: Congratulations to Our Selected Contributors!",
+  "html_title": "CVAT GSoC 2024 | Project Updates | CVAT Blog",
+  "meta_description": "Meet CVAT's selected contributors for Google Summer of Code 2024. Explore upcoming development projects and innovations.",
+  "slug": "google-summer-of-code-2024",
+  "path": "/resources/blog/google-summer-of-code-2024",
+  "canonical_url": "https://www.cvat.ai/resources/blog/google-summer-of-code-2024",
+  "author": "CVAT Team",
+  "publish_date": "2024-05-01",
+  "modified_date": "2025-08-25",
+  "category": "Company News",
+  "hero_image": "/assets/blog/google-summer-of-code-2024/header.webp",
+  "hero_image_alt": "Google Summer of Code 2024: Congratulations to Our Selected Contributors!",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Company News",
+      "url": "https://www.cvat.ai/resources/blog-category/company-news"
+    },
+    {
+      "name": "Google Summer of Code 2024: Congratulations to Our Selected Contributors!",
+      "url": "https://www.cvat.ai/resources/blog/google-summer-of-code-2024"
+    }
+  ],
+  "source": "webflow-migration"
+}

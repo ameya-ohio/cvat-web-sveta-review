@@ -1,0 +1,27 @@
+{
+  "title": "How to Ensure Quality in Image Annotation with CVAT.ai",
+  "html_title": "Image Annotation QA Guide | CVAT Tips | CVAT Blog",
+  "meta_description": "Learn quality assurance best practices for image annotation. Master techniques for consistent and accurate labeling.",
+  "slug": "how-to-ensure-quality-in-image-annotation-with-cvat-ai",
+  "path": "/resources/blog/how-to-ensure-quality-in-image-annotation-with-cvat-ai",
+  "canonical_url": "https://www.cvat.ai/resources/blog/how-to-ensure-quality-in-image-annotation-with-cvat-ai",
+  "author": "CVAT Team",
+  "publish_date": "2023-09-14",
+  "modified_date": "2025-04-16",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/how-to-ensure-quality-in-image-annotation-with-cvat-ai/header.jpg",
+  "hero_image_alt": "How to Ensure Quality in Image Annotation with CVAT.ai",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "How to Ensure Quality in Image Annotation with CVAT.ai",
+      "url": "https://www.cvat.ai/resources/blog/how-to-ensure-quality-in-image-annotation-with-cvat-ai"
+    }
+  ],
+  "source": "webflow-migration"
+}

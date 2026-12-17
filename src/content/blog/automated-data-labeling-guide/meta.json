@@ -1,0 +1,27 @@
+{
+  "title": "Automated Data Labeling: What It Is and When to Use It",
+  "html_title": "Automated Data Labeling: What It Is and When to Use It | CVAT Blog",
+  "meta_description": "Manual labeling slows down ML pipelines. This guide breaks down four ways to automate annotation in CVAT so you can label faster without sacrificing quality.",
+  "slug": "automated-data-labeling-guide",
+  "path": "/resources/blog/automated-data-labeling-guide",
+  "canonical_url": "https://www.cvat.ai/resources/blog/automated-data-labeling-guide",
+  "author": "CVAT Team",
+  "publish_date": "2026-05-08",
+  "modified_date": "2026-05-13",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/automated-data-labeling-guide/header.webp",
+  "hero_image_alt": "Automated Data Labeling: What It Is and When to Use It",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "Automated Data Labeling: What It Is and When to Use It",
+      "url": "https://www.cvat.ai/resources/blog/automated-data-labeling-guide"
+    }
+  ],
+  "source": "webflow-migration"
+}

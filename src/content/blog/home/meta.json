@@ -1,0 +1,27 @@
+{
+  "title": "CVAT has a new home",
+  "html_title": "CVAT has a new home | CVAT Blog",
+  "meta_description": "Discover CVAT's new platform improvements and features. Learn about our enhanced user experience and capabilities.",
+  "slug": "home",
+  "path": "/resources/blog/home",
+  "canonical_url": "https://www.cvat.ai/resources/blog/home",
+  "author": "CVAT Team",
+  "publish_date": "2022-08-11",
+  "modified_date": "2026-04-10",
+  "category": "Company News",
+  "hero_image": "/assets/blog/home/header.png",
+  "hero_image_alt": "CVAT has a new home",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Company News",
+      "url": "https://www.cvat.ai/resources/blog-category/company-news"
+    },
+    {
+      "name": "CVAT has a new home",
+      "url": "https://www.cvat.ai/resources/blog/home"
+    }
+  ],
+  "source": "webflow-migration"
+}

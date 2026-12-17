@@ -1,0 +1,920 @@
+{
+  "path": "/about",
+  "html_title": "About CVAT: Leading Open-Source Data Annotation Platform | CVAT",
+  "meta_description": "CVAT is the leading platform for annotating visual data. It enables AI teams to turn raw, unstructured images, video, and 3D data into high-quality training datasets for computer vision and visual AI applications, from autonomous driving to robotics and beyond.",
+  "canonical_url": "https://www.cvat.ai/about",
+  "og_image": "/assets/pages/about/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 1,
+          "text": "CVAT Helps Companies Build Future-Proof Vision & Audio AI Models"
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "We’re Hiring!",
+              "href": "/careers"
+            }
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/about/aboput-us-hero.webp",
+          "alt": "",
+          "icon": false,
+          "w": 1410,
+          "h": 1052
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-fernride-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/vimaan-1.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-kombai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/gendo-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-epam-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-purdue-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-vivint-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-diligent-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-dragonflyai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-arboair-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-mir-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-tbmaestro-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-tecnalia-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/about/logo-uicmed-home.svg",
+              "alt": "",
+              "icon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "p",
+          "md": "Built by Computer Vision Engineers and Open Source Contributors"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "p",
+                "md": "CVAT began as an internal tool at Intel in 2017 to help computer vision engineers efficiently label training data. At the time, annotation was a bottleneck, and the available tools were closed, limited, or not scalable. The team built CVAT on top of VATIC, an open-source video annotation tool from Irvine, California, to automate and accelerate labeling for Intel’s internal projects."
+              },
+              {
+                "t": "p",
+                "md": "2017"
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "In 2018, they later released the project as open source on GitHub, calling it CVAT (Computer Vision Annotation Tool), and it quickly grew into one of the most widely adopted annotation tools worldwide, helping both researchers and companies prepare datasets for autonomous driving, robotics, and other computer vision domains."
+              },
+              {
+                "t": "p",
+                "md": "2018"
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "In 2022, CVAT spun out into an independent company, CVAT.ai. The mission remained the same: to transform raw, unstructured visual data into high-quality datasets that enable AI to solve real human problems and drive digital transformation."
+              },
+              {
+                "t": "p",
+                "md": "2022"
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "Today, CVAT powers annotation workflows for hundreds of thousands of teams worldwide. It has been downloaded millions of times, forked thousands of times, and contributed to by a global open-source community."
+              },
+              {
+                "t": "p",
+                "md": "Now"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "p",
+          "md": "Our Mission"
+        },
+        {
+          "t": "p",
+          "md": "High-quality labeled data is the heartbeat of every AI system. Our mission is to make that foundation better, faster, and more collaborative by transforming raw and unstructured visual and audio data into high-quality datasets that enable AI to solve real human problems and drive digital transformation."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/about/our-mission.svg",
+          "alt": "",
+          "icon": false
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "p",
+          "md": "Our Values"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Customer Focus"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/about/customer-focus.webp",
+                "alt": "",
+                "icon": false,
+                "w": 374,
+                "h": 374
+              },
+              {
+                "t": "p",
+                "md": "We listen carefully and act quickly. Our goal is to provide an excellent experience for our customers through clear communication, reliable delivery, and innovation."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Results"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/about/results.webp",
+                "alt": "",
+                "icon": false,
+                "w": 441,
+                "h": 374
+              },
+              {
+                "t": "p",
+                "md": "We set ambitious goals and take responsibility for achieving them. We solve problems, focus on outcomes, and strive for perfect execution in everything we do."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Innovation"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/about/innovation.webp",
+                "alt": "",
+                "icon": false,
+                "w": 329,
+                "h": 374
+              },
+              {
+                "t": "p",
+                "md": "We embrace curiosity and informed risk-taking. Every idea matters, and every success or mistake helps us move forward and create something better."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Discipline"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/about/discipline.webp",
+                "alt": "",
+                "icon": false,
+                "w": 386,
+                "h": 375
+              },
+              {
+                "t": "p",
+                "md": "We keep our word and take pride in doing things right. Integrity, attention to detail, and safety guide every project we plan and execute."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Quality"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/about/quality.webp",
+                "alt": "",
+                "icon": false,
+                "w": 395,
+                "h": 376
+              },
+              {
+                "t": "p",
+                "md": "We aim for excellence, not just in what we build, but in how we build it. We learn, adapt, and continuously improve to deliver products that stand the test of time."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Environment & Culture"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/about/environment-culture.webp",
+                "alt": "",
+                "icon": false,
+                "w": 398,
+                "h": 374
+              },
+              {
+                "t": "p",
+                "md": "We value diversity, openness, and teamwork. We respect each other, celebrate our achievements, and share knowledge so that we can grow together."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "gray",
+      "blocks": [
+        {
+          "t": "p",
+          "md": "Meet the team"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/nikita-manovich.jpg",
+                "alt": "",
+                "icon": false,
+                "w": 600,
+                "h": 600
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Nikita Manovich"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Co-founder & CEO"
+              },
+              {
+                "t": "p",
+                "md": "Nikita is the original architect and lead developer of CVAT. He built the core engineering team from the ground up and fostered a global open-source community around the project. Today, he leads the company’s vision and execution as CEO."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/boris-sekachev.jpg",
+                "alt": "",
+                "icon": false,
+                "w": 600,
+                "h": 600
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Boris Sekachev"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Co-founder & CTO"
+              },
+              {
+                "t": "p",
+                "md": "Boris was the lead frontend developer for CVAT during its time at Intel. As the primary contributor to the platform, he brings a strong product vision shaped by a deep belief in Data-Centric AI. He now oversees CVAT’s product and technical strategy as CTO."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/andrey-zhavoronkov.jpg",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Andrey Zhavoronkov"
+              },
+              {
+                "t": "p",
+                "md": "DevOps & Backend Engineer"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/maxim-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Maxim Zhiltsov"
+              },
+              {
+                "t": "p",
+                "md": "Backend Engineer"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/roman-donchenko.jpg",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Roman Donchenko"
+              },
+              {
+                "t": "p",
+                "md": "DevOps & Backend Engineer"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/sveta-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Sveta Golubeva"
+              },
+              {
+                "t": "p",
+                "md": "Content Marketing Manager"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/kirill-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Kirill Lakhov"
+              },
+              {
+                "t": "p",
+                "md": "Frontend Developer"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/artem-cvat-new.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Artem Filippov"
+              },
+              {
+                "t": "p",
+                "md": "Project Manager, Labeling Services"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/ksenia-kochneva.jpg",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Ksenia Kochneva"
+              },
+              {
+                "t": "p",
+                "md": "Legal Counsel"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/ekaterina-denisova.jpg",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Ekaterina Denisova"
+              },
+              {
+                "t": "p",
+                "md": "Executive Assistant"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/kais-mter.jpg",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Kais Mter"
+              },
+              {
+                "t": "p",
+                "md": "Project Manager, Labeling Services"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/peter-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Peter Iosipov"
+              },
+              {
+                "t": "p",
+                "md": "DevOps Engineer"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/gregory-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Grigoriy Svechnikov"
+              },
+              {
+                "t": "p",
+                "md": "Senior Backend Engineer"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/ivan-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Ivan Kuroedov"
+              },
+              {
+                "t": "p",
+                "md": "Project Manager, Labeling Services"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/alexei-sosov.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Alexey Sosov"
+              },
+              {
+                "t": "p",
+                "md": "Backend Developer"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/alexey-zinovyev-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Alexey Zinovyev"
+              },
+              {
+                "t": "p",
+                "md": "Frontend Engineer"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/gleb-potapov-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Gleb Potapov"
+              },
+              {
+                "t": "p",
+                "md": "Frontend Engineer"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/yulia-budnikava-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Yulia Budnikava"
+              },
+              {
+                "t": "p",
+                "md": "HR Specialist"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/andrei-evtikheev-cvat.webp",
+                "alt": "",
+                "icon": false,
+                "w": 120,
+                "h": 120
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Andrei Evtikheev"
+              },
+              {
+                "t": "p",
+                "md": "Software Engineer in Test"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/github-icon.png",
+                "alt": "",
+                "icon": false,
+                "w": 240,
+                "h": 240
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Global Community"
+              },
+              {
+                "t": "p",
+                "md": "300+ contributors  \non GitHub"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "p",
+          "md": "ADDRESS"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/about/23195072-usa-flag-on-white-background-in-flat-style-1.jpg",
+          "alt": "",
+          "icon": false,
+          "w": 44,
+          "h": 23
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "US OFFICE"
+        },
+        {
+          "t": "link",
+          "label": "2810 N Church St Suite 88367 Wilmington, DE 19802",
+          "href": "https://www.google.com/maps?cid=7838201893104240516"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/about/23195072-usa-flag-on-white-background-in-flat-style-1.jpg",
+          "alt": "",
+          "icon": false,
+          "w": 44,
+          "h": 23
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Registered Agent & PO Box"
+        },
+        {
+          "t": "link",
+          "label": "16192 Coastal Highway, Lewes, DE 19958, County of Sussex",
+          "href": "https://www.google.com/maps?cid=7781446226892216569"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/about/eu-flag.png",
+          "alt": "",
+          "icon": false,
+          "w": 88,
+          "h": 58
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "EU OFFICE"
+        },
+        {
+          "t": "link",
+          "label": "Evagora Pallikaridi 20, Office 301, Paphos 8010, Cyprus",
+          "href": "https://www.google.com/maps/place/Evagora+Pallikaridi+20-301,+Pafos+8010,+Cyprus/@34.7786248,32.4243546,134m/data=!3m1!1e3!4m5!3m4!1s0x14e706600289657f:0xcfa93f0ede9d57cb!8m2!3d34.7785369!4d32.4246194?entry=ttu&g_ep=EgoyMDI2MDkwNi4wIKXMDSoASAFQAw%3D%3D"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/careers-icon.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Careers"
+              },
+              {
+                "t": "p",
+                "md": "Want to join us? View CVAT current job postings."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Explore",
+                    "href": "/careers"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/faq.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Sales"
+              },
+              {
+                "t": "p",
+                "md": "Get in touch with our sales team for demos or product questions."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Get in touch",
+                    "href": "/sales"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/about/resources-icon.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Resources"
+              },
+              {
+                "t": "p",
+                "md": "Explore product updates, company news, video tutorials."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Read more",
+                    "href": "/resources"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Get Started Today"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Build, scale, and deliver high-quality training data for your AI models with CVAT."
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Try CVAT Online",
+              "href": "https://app.cvat.ai/auth/register"
+            },
+            {
+              "label": "Talk to sales",
+              "href": "/sales"
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Free plan available • No credit card required • GDPR & CCPA compliant"
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

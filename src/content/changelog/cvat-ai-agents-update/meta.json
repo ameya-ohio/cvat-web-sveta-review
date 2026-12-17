@@ -1,0 +1,20 @@
+{
+  "title": "CVAT AI Agents: What's New?",
+  "card_title": "CVAT AI Agents: What's New?",
+  "html_title": "CVAT introduces new features for AI agents: Skeleton support, attributes, and more. | CVAT Changelog",
+  "meta_description": "With these changes, agent-based functions are catching up to the capabilities of Nuclio-based functions. Unlike Nuclio-based functions, however, they can be integrated with CVAT Online, as well as other CVAT instances where you don’t have control over the server.",
+  "slug": "cvat-ai-agents-update",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/cvat-ai-agents-update",
+  "date": "2025-03-26",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/cvat-ai-agents-update/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/cvat-ai-agents-update/header.webp",
+  "source": "webflow-migration"
+}

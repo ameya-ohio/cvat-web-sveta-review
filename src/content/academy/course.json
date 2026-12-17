@@ -1,0 +1,163 @@
+{
+  "title": "CVAT Academy",
+  "description": "Master professional data annotation with our comprehensive training course. Learn the platform's key tools and useful tips, then practice expert labeling skills with hands-on exercises.",
+  "html_title": "CVAT Academy: Professional Data Labeling Course | CVAT",
+  "meta_description": "Master professional data annotation with CVAT's comprehensive training course. Learn the platform's essential tools and settings, and hone your labeling skills with hands-on exercises.",
+  "lectures": [
+    {
+      "number": 1,
+      "title": "Data Annotation 101: What It Is and Why It Matters",
+      "lessons": [
+        "introduction-to-data-annotation"
+      ]
+    },
+    {
+      "number": 2,
+      "title": "What a Data Annotator Does",
+      "lessons": [
+        "who-is-data-annotator"
+      ]
+    },
+    {
+      "number": 3,
+      "title": "Data Confidentiality in Annotation",
+      "lessons": [
+        "labeling-data-confidentiality"
+      ]
+    },
+    {
+      "number": 4,
+      "title": "Getting Started with CVAT",
+      "lessons": [
+        "cvat-overview",
+        "cvat-overview-tutorial-part-1",
+        "cvat-overview-tutorial-part-2"
+      ]
+    },
+    {
+      "number": 5,
+      "title": "Bounding Boxes in CVAT",
+      "lessons": [
+        "bounding-box-annotation",
+        "bounding-box-overview",
+        "bounding-box-practical-task"
+      ]
+    },
+    {
+      "number": 6,
+      "title": "Polygons & Polylines in CVAT",
+      "lessons": [
+        "polygon-and-polyline-annotation",
+        "polygon-and-polyline-overview",
+        "polygon-and-polyline-practical-task"
+      ]
+    },
+    {
+      "number": 7,
+      "title": "Brush Tool in CVAT",
+      "lessons": [
+        "brush-mask-annotation",
+        "cvat-brush-tool-overview",
+        "cvat-brush-tool-practical-task"
+      ]
+    },
+    {
+      "number": 8,
+      "title": "Keypoints & Skeletons in CVAT",
+      "lessons": [
+        "points-and-skeleton-annotation",
+        "cvat-points-and-skeleton-overview",
+        "cvat-points-and-skeleton-practical-task"
+      ]
+    },
+    {
+      "number": 9,
+      "title": "Tags & Attributes in CVAT",
+      "lessons": [
+        "label-attributes",
+        "tags-annotation",
+        "cvat-tags-and-attributes-overview",
+        "cvat-tags-attributes-practical-task"
+      ]
+    },
+    {
+      "number": 10,
+      "title": "Cuboids in CVAT",
+      "lessons": [
+        "3d-cuboid-annotation",
+        "cvat-cuboids-overview",
+        "cvat-cuboids-practical-task-1",
+        "cvat-cuboids-practical-task-2"
+      ]
+    },
+    {
+      "number": 11,
+      "title": "Ellipse Tool in CVAT",
+      "lessons": [
+        "ellipse-annotation",
+        "cvat-ellipse-tool-overview",
+        "cvat-ellipse-tool-practical-task"
+      ]
+    },
+    {
+      "number": 12,
+      "title": "Track Mode in CVAT",
+      "lessons": [
+        "track-mode",
+        "cvat-track-mode-overview",
+        "cvat-track-mode-practical-task"
+      ]
+    },
+    {
+      "number": 13,
+      "title": "AI Tools in CVAT",
+      "lessons": [
+        "auto-annotation-tools",
+        "cvat-ai-tools-overview",
+        "cvat-ai-tools-practical-task"
+      ]
+    },
+    {
+      "number": 14,
+      "title": "Labeling Guidelines: How to Keep Annotations Consistent",
+      "lessons": [
+        "labeling-guidelines",
+        "annotation-guidelines-in-cvat"
+      ]
+    },
+    {
+      "number": 15,
+      "title": "Annotation Quality: What “Good Labels” Look Like",
+      "lessons": [
+        "annotation-quality-principles",
+        "what-makes-a-good-annotation"
+      ]
+    },
+    {
+      "number": 16,
+      "title": "Quality Control Methods for Annotation in CVAT",
+      "lessons": [
+        "labeling-quality-control",
+        "quality-control-methods-cvat"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "slug": "videos",
+      "kind": "video",
+      "name": "CVAT Academy",
+      "html_title": "Videos | CVAT Academy",
+      "meta_description": "Master data annotation with comprehensive training. Learn key tools, useful tips, and practice expert labeling skills with hands-on exercises.",
+      "intro": "Master professional data annotation with our comprehensive training course. Learn the platform's key tools and useful tips, then practice expert labeling skills with hands-on exercises."
+    },
+    {
+      "slug": "articles",
+      "kind": "article",
+      "name": "CVAT Academy",
+      "html_title": "Articles | CVAT Academy",
+      "meta_description": "Master data annotation with comprehensive training. Learn key tools, tips, and expert labeling skills with hands-on exercises from CVAT Academy.",
+      "intro": "Master professional data annotation with our comprehensive training course. Learn the platform's key tools and useful tips, then practice expert labeling skills with hands-on exercises."
+    }
+  ]
+}

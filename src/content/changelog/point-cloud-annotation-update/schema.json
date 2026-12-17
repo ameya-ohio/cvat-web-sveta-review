@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/point-cloud-annotation-update#article",
+      "headline": "Point Cloud Annotation Updates: Faster Navigation, Better Stability, Cleaner UX",
+      "description": "Point cloud annotation is fundamentally more demanding and complex than 2D labeling. That’s why, in our recent release, we’ve focused on practical updates that remove everyday friction and make 3D annotation faster, smoother, and more predictable.",
+      "url": "https://www.cvat.ai/resources/changelog/point-cloud-annotation-update",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/point-cloud-annotation-update"
+      },
+      "datePublished": "2025-12-17",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/point-cloud-annotation-update/header.webp",
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Point Cloud Annotation Updates: Faster Navigation, Better Stability, Cleaner UX",
+          "item": "https://www.cvat.ai/resources/changelog/point-cloud-annotation-update"
+        }
+      ]
+    }
+  ]
+}

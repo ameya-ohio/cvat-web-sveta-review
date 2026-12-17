@@ -1,0 +1,21 @@
+{
+  "title": "Product Roundup 26.Q3.2",
+  "card_title": "Product Roundup 26.Q3.2",
+  "html_title": "CVAT Digest, August 2026 | CVAT Changelog",
+  "meta_description": "This month, we shipped two releases, v2.73.0 and v2.74.0, with updates across annotation quality control, mask editing, cloud storage, webhooks, dataset import, and developer workflows.",
+  "slug": "product-roundup-26-q3-2",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-2",
+  "date": "2026-08-31",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/product-roundup-26-q3-2/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/product-roundup-26-q3-2/header.webp",
+  "source": "webflow-migration"
+}

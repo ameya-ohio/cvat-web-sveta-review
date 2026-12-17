@@ -1,0 +1,32 @@
+[
+  {
+    "slug": "autonomous-trucking",
+    "name": "Autonomous Trucking",
+    "html_title": "Autonomous Trucking | CVAT Case Studies"
+  },
+  {
+    "slug": "environmental-ai",
+    "name": "Environmental AI",
+    "html_title": "Environmental AI | CVAT Case Studies"
+  },
+  {
+    "slug": "industrial-ai",
+    "name": "Industrial AI",
+    "html_title": "Industrial AI | CVAT Case Studies"
+  },
+  {
+    "slug": "medical-ai",
+    "name": "Medical AI",
+    "html_title": "Medical AI | CVAT Case Studies"
+  },
+  {
+    "slug": "sports-ai",
+    "name": "Sports AI",
+    "html_title": "Sports AI | CVAT Case Studies"
+  },
+  {
+    "slug": "waste-management",
+    "name": "Waste management",
+    "html_title": "Waste management | CVAT Case Studies"
+  }
+]

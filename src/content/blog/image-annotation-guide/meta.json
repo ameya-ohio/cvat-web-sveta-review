@@ -1,0 +1,27 @@
+{
+  "title": "Image Annotation Explained: What It Is & How to Do It Right",
+  "html_title": "Image Annotation Explained: What It Is & How to Do It in CVAT | CVAT Blog",
+  "meta_description": "What is image annotation, when is it used, and how does it work? Here’s a detailed outline of everything you need to know with some helpful examples.",
+  "slug": "image-annotation-guide",
+  "path": "/resources/blog/image-annotation-guide",
+  "canonical_url": "https://www.cvat.ai/resources/blog/image-annotation-guide",
+  "author": "CVAT Team",
+  "publish_date": "2026-03-12",
+  "modified_date": "2026-03-13",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/image-annotation-guide/header.webp",
+  "hero_image_alt": "Image Annotation Explained: What It Is & How to Do It Right",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "Image Annotation Explained: What It Is & How to Do It Right",
+      "url": "https://www.cvat.ai/resources/blog/image-annotation-guide"
+    }
+  ],
+  "source": "webflow-migration"
+}

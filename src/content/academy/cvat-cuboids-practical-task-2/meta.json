@@ -1,0 +1,16 @@
+{
+  "title": "Cuboids in CVAT (Practical Task #2)",
+  "html_title": "Cuboids in CVAT (Practical Task #2) | CVAT Academy",
+  "meta_description": "Advanced cuboids practice in CVAT: reinforce consistency, refine placement, and handle harder examples efficiently.",
+  "slug": "cvat-cuboids-practical-task-2",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-cuboids-practical-task-2",
+  "lecture": 10,
+  "lecture_title": "Cuboids in CVAT",
+  "order": 26,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/dQSnK1ZFSyU?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-cuboids-practical-task-2/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

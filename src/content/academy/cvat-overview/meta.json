@@ -1,0 +1,15 @@
+{
+  "title": "CVAT UI Overview: Projects, Tasks, Jobs & Roles",
+  "html_title": "CVAT Basics: Getting to Know the CVAT Interface | CVAT Academy",
+  "meta_description": "Tour CVAT’s workflow structure (Project → Task → Job) and key sections to manage data, roles, and annotation work.",
+  "slug": "cvat-overview",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-overview",
+  "lecture": 4,
+  "lecture_title": "Getting Started with CVAT",
+  "order": 4,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

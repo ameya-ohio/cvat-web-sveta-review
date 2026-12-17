@@ -1,0 +1,27 @@
+{
+  "title": "Using CVAT API",
+  "html_title": "CVAT API Guide | Integration Tutorial | CVAT Blog",
+  "meta_description": "Complete guide to using CVAT's API. Learn to automate workflows and integrate CVAT with your applications.",
+  "slug": "using-cvat-api",
+  "path": "/resources/blog/using-cvat-api",
+  "canonical_url": "https://www.cvat.ai/resources/blog/using-cvat-api",
+  "author": "CVAT Team",
+  "publish_date": "2023-01-11",
+  "modified_date": "2026-04-10",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/using-cvat-api/header.jpg",
+  "hero_image_alt": "Using CVAT API",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Using CVAT API",
+      "url": "https://www.cvat.ai/resources/blog/using-cvat-api"
+    }
+  ],
+  "source": "webflow-migration"
+}

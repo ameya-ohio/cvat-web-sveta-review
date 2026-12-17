@@ -1,0 +1,16 @@
+{
+  "title": "Bounding Box Annotation in CVAT (Practical Task)",
+  "html_title": "Bounding Box Annotation in CVAT (Practical Task) | CVAT Academy",
+  "meta_description": "Hands-on bounding box exercise in CVAT. Follow along to practice tight boxes, consistency, and common edge cases.",
+  "slug": "bounding-box-practical-task",
+  "canonical_url": "https://www.cvat.ai/academy/bounding-box-practical-task",
+  "lecture": 5,
+  "lecture_title": "Bounding Boxes in CVAT",
+  "order": 9,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/Ry16KHOe4gw?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/bounding-box-practical-task/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

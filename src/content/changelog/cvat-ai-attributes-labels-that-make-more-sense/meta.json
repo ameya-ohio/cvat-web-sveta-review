@@ -1,0 +1,21 @@
+{
+  "title": "CVAT.ai - Attributes...labels that make more sense!",
+  "card_title": "CVAT.ai - Attributes...labels that make more sense!",
+  "html_title": "CVAT Attribute Guide | Smart Labeling Tips | CVAT Changelog",
+  "meta_description": "Master CVAT's attribute system for precise labeling. Learn to create and manage meaningful attributes for enhanced ML dataset quality.",
+  "slug": "cvat-ai-attributes-labels-that-make-more-sense",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/cvat-ai-attributes-labels-that-make-more-sense",
+  "date": "2023-08-02",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/cvat-ai-attributes-labels-that-make-more-sense/header.jpeg",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "thumbnail": "/assets/changelog/cvat-ai-attributes-labels-that-make-more-sense/header.jpeg",
+  "source": "webflow-migration"
+}

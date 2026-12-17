@@ -1,0 +1,64 @@
+/* Enterprise bento visuals (light theme). Every class/keyframe is prefixed `enterprise-`. */
+
+.enterprise-toggle {
+  background: rgba(26, 26, 26, 0.05);
+  transition: background-color 600ms var(--ease-out-expo);
+}
+.enterprise-knob {
+  transition:
+    transform 700ms var(--ease-out-expo),
+    background-color 600ms var(--ease-out-expo),
+    color 600ms var(--ease-out-expo);
+}
+.enterprise-access[data-on="true"] .enterprise-toggle {
+  background: rgba(255, 115, 0, 0.18);
+  transition-delay: 250ms;
+}
+.enterprise-access[data-on="true"] .enterprise-knob {
+  transform: translateX(56px);
+  background: #1a1a1a;
+  color: #fff;
+  transition-delay: 250ms;
+}
+
+.enterprise-role {
+  opacity: 0;
+  filter: blur(4px);
+  transition: opacity 600ms var(--ease-out-expo), filter 600ms var(--ease-out-expo);
+}
+.enterprise-access[data-on="true"] .enterprise-role {
+  opacity: 1;
+  filter: blur(0);
+  transition-delay: var(--d, 0ms);
+}
+
+/* A faint radar sweep. */
+.enterprise-radar {
+  background: conic-gradient(from 0deg, transparent 0deg, rgba(255, 115, 0, 0.14) 40deg, transparent 80deg);
+  mask-image: radial-gradient(circle, #000 0 70%, transparent 71%);
+  opacity: 0;
+  transition: opacity 800ms var(--ease-out-expo);
+}
+.enterprise-access[data-on="true"] .enterprise-radar {
+  opacity: 1;
+  animation: enterprise-spin 6s linear infinite;
+}
+@keyframes enterprise-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* The list slides down one row while the newest row blurs in. */
+.enterprise-log-shift { animation: enterprise-log-shift 600ms var(--ease-out-expo) both; }
+@keyframes enterprise-log-shift {
+  from { transform: translateY(-33px); }
+  to { transform: none; }
+}
+.enterprise-log-in { animation: enterprise-log-in 600ms var(--ease-out-expo) both; }
+@keyframes enterprise-log-in {
+  from { opacity: 0; filter: blur(6px); transform: translateY(-8px); }
+  to { opacity: 1; filter: blur(0); transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .enterprise-radar { display: none; }
+}

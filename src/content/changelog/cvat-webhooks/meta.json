@@ -1,0 +1,17 @@
+{
+  "title": "What are CVAT Webhooks and how to create and use them",
+  "card_title": "What are CVAT Webhooks and how to create and use them",
+  "html_title": "CVAT Webhooks Guide | Integration Tutorial | CVAT Changelog",
+  "meta_description": "Master CVAT webhooks for automated workflows. Learn to set up and manage webhook integrations for enhanced productivity.",
+  "slug": "cvat-webhooks",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/cvat-webhooks",
+  "date": "2023-06-06",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [],
+  "hero_image": "/assets/changelog/cvat-webhooks/header.jpeg",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "thumbnail": "/assets/changelog/cvat-webhooks/header.jpeg",
+  "source": "webflow-migration"
+}

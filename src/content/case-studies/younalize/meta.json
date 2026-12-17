@@ -1,0 +1,47 @@
+{
+  "title": "Younalize cuts sports dataset preparation from weeks to days with CVAT Online",
+  "html_title": "Younalize cuts sports dataset preparation from weeks to days with CVAT Online | CVAT Case Studies",
+  "meta_description": "Learn how Younalize uses CVAT Online, custom model-assisted annotation, and an overnight retraining loop to build computer vision models for accessible volleyball coaching.",
+  "slug": "younalize",
+  "canonical_url": "https://www.cvat.ai/case-study/younalize",
+  "customer": "Younalize",
+  "about": "Younalize is a Dutch sports technology company that develops an AI-powered mobile coaching app for volleyball players and coaches. The app analyzes short smartphone videos and delivers near-real-time visual and written feedback on technique.",
+  "website": "https://younalize.com",
+  "headquarters": "'s-Hertogenbosch, Netherlands",
+  "flag": "/assets/case-studies/younalize/flag.svg",
+  "industry": [
+    "Sports AI",
+    "Sports Analytics",
+    "Virtual Coaching"
+  ],
+  "use_case": "Training pose and object-detection models for automated volleyball technique analysis",
+  "stack": [
+    "CVAT Online (Team plan)",
+    "CVAT API",
+    "YOLO",
+    "Segment Anything Model 2",
+    "RTMW",
+    "Laravel API"
+  ],
+  "logo": "/assets/case-studies/younalize/logo.webp",
+  "conversation": {
+    "name": "Fabian van Schevikhoven",
+    "role": "Co-founder",
+    "photo": "/assets/case-studies/younalize/person.webp"
+  },
+  "quote": {
+    "text": "The biggest win for us is the model-assisted annotation loop. We run YOLO and SAM2 pre-annotation directly through CVAT Online, so the work is mostly verifying and correcting rather than labeling from scratch. For a small operation producing the computer-vision training data behind our product, that's the difference between a dataset taking weeks versus days.",
+    "by": "Fabian van Schevikhoven",
+    "role": "Co-founder"
+  },
+  "challenge": "Younalize needed reliable pose and ball detection across short smartphone videos recorded in inconsistent lighting, angles, and environments. Public sports datasets did not capture the blur, occlusion, and visual variation of real training footage, while manually annotating every frame was too slow for a two-person team.",
+  "solution": "After testing CVAT Community locally, Younalize moved to CVAT Online for shared access and connected custom YOLO and SAM 2 models through the API. Model-assisted annotation turned most labeling into focused verification and correction, supporting an overnight retraining loop.",
+  "impact": "Dataset preparation dropped from weeks to days. The two founders can review four or five short clips in under 30 minutes, retrain models overnight, and improve difficult cases without building a dedicated annotation team.",
+  "categories": [
+    "sports-ai"
+  ],
+  "hero_image": "/assets/case-studies/younalize/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "source": "webflow-migration"
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/sam2-ai-agent-tracking#article",
+      "headline": "SAM2 Object Tracking Comes to CVAT Online Through AI Agent Integration",
+      "description": "Learn how to automate object tracking in your video annotation workflow with SAM2 in CVAT Online through AI agent integration.",
+      "url": "https://www.cvat.ai/resources/changelog/sam2-ai-agent-tracking",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/sam2-ai-agent-tracking"
+      },
+      "datePublished": "2025-07-31",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/sam2-ai-agent-tracking/header.webp",
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SAM2 Object Tracking Comes to CVAT Online Through AI Agent Integration",
+          "item": "https://www.cvat.ai/resources/changelog/sam2-ai-agent-tracking"
+        }
+      ]
+    }
+  ]
+}

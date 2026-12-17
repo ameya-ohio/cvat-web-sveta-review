@@ -1,0 +1,19 @@
+{
+  "title": "CVAT Analytics and Monitoring: Make Your Annotation Team More Productive",
+  "card_title": "CVAT Analytics and Monitoring: Make Your Annotation Team More Productive",
+  "html_title": "CVAT Analytics Guide | Performance Tracking | CVAT Changelog",
+  "meta_description": "Master CVAT's analytics tools for monitoring annotation progress. Learn to track team performance and optimize workflow efficiency.",
+  "slug": "cvat-analytics-and-monitoring",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/cvat-analytics-and-monitoring",
+  "date": "2023-06-14",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "",
+  "thumbnail": "",
+  "source": "webflow-migration"
+}

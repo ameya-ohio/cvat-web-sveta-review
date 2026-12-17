@@ -1,0 +1,27 @@
+{
+  "title": "Dataset Preparation for ML: What to Do Before You Start Labeling",
+  "html_title": "Dataset Preparation for ML: What to Do Before Labeling Data | CVAT Blog",
+  "meta_description": "Master dataset preparation for machine learning with our guide on how to define requirements, source data, clean datasets, and create labeling guidelines.",
+  "slug": "data-preparation-machine-learning",
+  "path": "/resources/blog/data-preparation-machine-learning",
+  "canonical_url": "https://www.cvat.ai/resources/blog/data-preparation-machine-learning",
+  "author": "CVAT Team",
+  "publish_date": "2026-04-09",
+  "modified_date": "2026-04-16",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/data-preparation-machine-learning/header.webp",
+  "hero_image_alt": "Dataset Preparation for ML: What to Do Before You Start Labeling",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "Dataset Preparation for ML: What to Do Before You Start Labeling",
+      "url": "https://www.cvat.ai/resources/blog/data-preparation-machine-learning"
+    }
+  ],
+  "source": "webflow-migration"
+}

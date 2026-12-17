@@ -1,0 +1,1817 @@
+{
+  "path": "/cvat-online",
+  "html_title": "Cloud Data Annotation Platform for Vision & Audio AI Teams | CVAT",
+  "meta_description": "Turn raw images, videos, audio and 3D point clouds into model-ready datasets. Run the full workflow from dataset distribution to AI-assisted labeling to quality review, all in one managed workspace.",
+  "canonical_url": "https://www.cvat.ai/cvat-online",
+  "og_image": "/assets/pages/cvat-online/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "CVAT ONLINE"
+        },
+        {
+          "t": "h",
+          "level": 1,
+          "text": "Cloud Data Annotation Platform for Vision & Audio AI"
+        },
+        {
+          "t": "p",
+          "md": "Turn raw images, videos, 3D point clouds and audio into model-ready datasets. Run the full workflow from dataset distribution to AI-assisted labeling to quality review, all in one managed workspace."
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Try CVAT Online",
+              "href": "https://app.cvat.ai/auth/register"
+            },
+            {
+              "label": "Compare plans",
+              "href": "/cvat-online/#flexible-plans"
+            }
+          ]
+        },
+        {
+          "t": "video",
+          "sources": [
+            {
+              "src": "https://pub-1b8d01dbb310489494b49cb3bc1b621e.r2.dev/Product_CVAT%20Online/CVAT%20Online_User%20Journey_Demo.mp4",
+              "type": "video/mp4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-fernride-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/vimaan-1.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-kombai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/gendo-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-epam-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-purdue-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-vivint-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-diligent-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-dragonflyai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-arboair-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-mir-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-tbmaestro-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-tecnalia-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/logo-uicmed-home.svg",
+              "alt": "",
+              "icon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "CVAT PLATFORM"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "All-in-one data annotation platform for AI teams"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Images"
+              },
+              {
+                "t": "p",
+                "md": "Detect objects with bounding boxes"
+              },
+              {
+                "t": "video",
+                "sources": [
+                  {
+                    "src": "https://pub-1b8d01dbb310489494b49cb3bc1b621e.r2.dev/Home%20Page_Product/decoded/1.%20Image%20Bbox%20250%20.mp4",
+                    "type": "video/mp4"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Segment scenes with pixel-level masks"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Segment instances with polygons"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Estimate poses with keypoints & skeletons"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Videos"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Track skeleton graphs through movement"
+              },
+              {
+                "t": "video",
+                "sources": [
+                  {
+                    "src": "https://pub-1b8d01dbb310489494b49cb3bc1b621e.r2.dev/Home%20Page_Product/decoded/6.%20Video%20Skeleton%20Tracking2.mp4",
+                    "type": "video/mp4"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "3D point clouds"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Track objects through point cloud sequences"
+              },
+              {
+                "t": "video",
+                "sources": [
+                  {
+                    "src": "https://pub-1b8d01dbb310489494b49cb3bc1b621e.r2.dev/Home%20Page_Product/decoded/8.%20Point%20Cloud%203D%20Tracking.mp4",
+                    "type": "video/mp4"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Audio"
+              },
+              {
+                "t": "video",
+                "sources": [
+                  {
+                    "src": "https://pub-1b8d01dbb310489494b49cb3bc1b621e.r2.dev/Home%20Page_Product/decoded/9.%20Audio%20Transcription.mp4",
+                    "type": "video/mp4"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Detect and segment speech and sound events"
+              },
+              {
+                "t": "video",
+                "sources": [
+                  {
+                    "src": "https://pub-1b8d01dbb310489494b49cb3bc1b621e.r2.dev/Home%20Page_Product/decoded/10.%20Audio%20Segmentation.mp4",
+                    "type": "video/mp4"
+                  }
+                ]
+              }
+            ]
+          ],
+          "tabs": true
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "ANNOTATION EDITOR"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Full-featured annotation editor for simple and complex vision tasks"
+        },
+        {
+          "t": "p",
+          "md": "Create accurate labels with dedicated shapes, modes, and editing controls for classification, segmentation, and tracking.",
+          "lead": true
+        },
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/screen-9.webp",
+              "alt": "",
+              "icon": false,
+              "w": 2760,
+              "h": 1551
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/change-3.png",
+              "alt": "",
+              "icon": false,
+              "w": 374,
+              "h": 112
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/change-2-1.png",
+              "alt": "",
+              "icon": false,
+              "w": 244,
+              "h": 124
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/change-1.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/change-2.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/change-1.png",
+              "alt": "",
+              "icon": false,
+              "w": 366,
+              "h": 642
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/change.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/screenshot-2026-09-22-at-6-48-51-pm-1.png",
+              "alt": "",
+              "icon": false,
+              "w": 1600,
+              "h": 913
+            }
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/frame-13.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Multimodal data support"
+              },
+              {
+                "t": "p",
+                "md": "Annotate images, videos, 3D LiDAR point clouds, and audio directly in your browser."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/frame-14.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Diverse labeling shapes & tools"
+              },
+              {
+                "t": "p",
+                "md": "Use the right annotation type for the task, from bounding boxes and polygons to pixel masks, skeletons, and 3D cuboids."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/frame-15.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Multiple annotation modes"
+              },
+              {
+                "t": "p",
+                "md": "Switch between dedicated modes for standalone objects, sequences, frame-level classes, and object attributes."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/frame-16.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Advanced shape and track editing"
+              },
+              {
+                "t": "p",
+                "md": "Refine and restructure annotations without redrawing them using snap, merge, group, split, join, and slice tools."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "Video tracking and interpolation"
+              },
+              {
+                "t": "p",
+                "md": "Track objects across frames with automatic shape interpolation between keyframes."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/frame-19.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Purpose-built tools for 3D data"
+              },
+              {
+                "t": "p",
+                "md": "Place, resize, rotate, and track cuboids in point clouds with projection views for precise positioning and orientation."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/frame-18.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Bulk shape conversion"
+              },
+              {
+                "t": "p",
+                "md": "Convert masks, polygons, and rectangles in bulk without recreating existing annotations."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/frame-17.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Layers, filters, and canvas controls"
+              },
+              {
+                "t": "p",
+                "md": "Organize the canvas to match your workflow with layers, object filters, visibility controls, image adjustments, and customizable shortcuts."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/cvat-online/screen-1.webp",
+          "alt": "",
+          "icon": false,
+          "w": 1374,
+          "h": 1374
+        },
+        {
+          "t": "eyebrow",
+          "text": "AI LABELING"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "AI-assisted labeling with built-in and custom models"
+        },
+        {
+          "t": "p",
+          "md": "Speed up annotation by pre-labeling data with native models, models from external hubs, or your own models.",
+          "lead": true
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "p",
+                "md": "**Segment matching objects with SAM 3**  \nQuickly segment all matching objects in a frame with Segment Anything 3 using a text or visual prompt."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "**Track objects across frames with SAM 2  \n**Track objects across frames automatically with Segment Anything 2 instead of recreating them frame by frame."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "**Bring the right pretrained model for the task**  \nConnect any compatible model from supported hubs to pre-label data for your specific use case."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "**Connect your own models through AI Agents**  \nGenerate first-pass annotations with models trained on your own data."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "eyebrow",
+          "text": "PROJECT MANAGEMENT"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Organized annotation workflows and team collaboration"
+        },
+        {
+          "t": "p",
+          "md": "Easily organize, manage, and review annotation projects across parallel workstreams for in-house or outsourced annotators.",
+          "lead": true
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Structured workflows for annotation projects"
+        },
+        {
+          "t": "p",
+          "md": "Manage the full workflow of setting up projects, splitting datasets, assigning jobs, reviewing, and approving annotations.",
+          "lead": true
+        },
+        {
+          "t": "p",
+          "md": "Define labels and attributes once at the project level  \nand apply them across every task and job."
+        },
+        {
+          "t": "p",
+          "md": "Automatically split large datasets into manageable jobs and distribute them for parallel annotation."
+        },
+        {
+          "t": "p",
+          "md": "Track assignees, workflow stages, status, and completion for every project, task and job."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/cvat-online/screen.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "p",
+                "md": "Team collaboration"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/screen-1-1.webp",
+                "alt": "",
+                "icon": false,
+                "w": 834,
+                "h": 500
+              },
+              {
+                "t": "p",
+                "md": "Highlight and discuss annotation issues, share project instructions, and align on labeling decisions."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "Secure role-based controls"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/screen-2.webp",
+                "alt": "",
+                "icon": false,
+                "w": 834,
+                "h": 500
+              },
+              {
+                "t": "p",
+                "md": "Keep your data safe through organization and project-level roles."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "Team activity audit trail"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/screen-3.webp",
+                "alt": "",
+                "icon": false,
+                "w": 834,
+                "h": 500
+              },
+              {
+                "t": "p",
+                "md": "Monitor user activity and maintain a traceable record across projects, tasks, and jobs."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "eyebrow",
+          "text": "QUALITY CONTROL"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Advanced data annotation QA"
+        },
+        {
+          "t": "p",
+          "md": "Catch labeling errors before they reach your training set with a comprehensive set of manual and automated validation tools.",
+          "lead": true
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/cvat-online/screen-4.webp",
+          "alt": "",
+          "icon": false,
+          "w": 685,
+          "h": 684
+        },
+        {
+          "t": "p",
+          "md": "Benchmark jobs against Ground Truth.  \nAutomatically spot missing or extra annotations and label mismatches by comparing regular jobs against validated Ground Truth jobs."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/cvat-online/screen-5.webp",
+          "alt": "",
+          "icon": false,
+          "w": 685,
+          "h": 684
+        },
+        {
+          "t": "p",
+          "md": "Resolve ambiguity through consensus.  \nReduce individual bias in ambiguous cases by automatically comparing independent annotations and flagging disagreements for review."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/cvat-online/screen-6.webp",
+          "alt": "",
+          "icon": false,
+          "w": 685,
+          "h": 684
+        },
+        {
+          "t": "p",
+          "md": "Review and resolve annotation issues.  \nUse Review mode to open issues on specific objects or frame regions, discuss corrections, and return jobs for rework."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/cvat-online/screen-7.webp",
+          "alt": "",
+          "icon": false,
+          "w": 685,
+          "h": 684
+        },
+        {
+          "t": "p",
+          "md": "Immediate Job Feedback. Give job assignees an instant quality score upon completion, so below-threshold work can be corrected immediately."
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "eyebrow",
+                "text": "Analytics"
+              },
+              {
+                "t": "h",
+                "level": 2,
+                "text": "Annotation analytics and reporting"
+              },
+              {
+                "t": "p",
+                "md": "Get insights into your labeling team's performance. Spot bottlenecks and balance workloads to keep dataset delivery on track.",
+                "lead": true
+              },
+              {
+                "t": "logos",
+                "items": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/cvat-online/nav.webp",
+                    "alt": "",
+                    "width": 1380,
+                    "icon": false,
+                    "w": 2760,
+                    "h": 86
+                  },
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/cvat-online/1.webp",
+                    "alt": "",
+                    "icon": false,
+                    "w": 1470,
+                    "h": 1168
+                  },
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/cvat-online/2-1.webp",
+                    "alt": "",
+                    "icon": false,
+                    "w": 626,
+                    "h": 594
+                  },
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/cvat-online/3.webp",
+                    "alt": "",
+                    "icon": false,
+                    "w": 626,
+                    "h": 594
+                  },
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/cvat-online/4.webp",
+                    "alt": "",
+                    "icon": false,
+                    "w": 1270,
+                    "h": 554
+                  }
+                ]
+              },
+              {
+                "t": "cards",
+                "items": [
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/frame-23.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Measure time and annotation speed"
+                    },
+                    {
+                      "t": "p",
+                      "md": "Track total working time and average annotation speed to estimate effort and understand labeling throughput."
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/frame-22.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Find workflow bottlenecks"
+                    },
+                    {
+                      "t": "p",
+                      "md": "Break down activity by assignee, workflow stage, job status, and date to see where work slows down or waits for the next handoff."
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/frame-21.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Analyze annotation output"
+                    },
+                    {
+                      "t": "p",
+                      "md": "Review object counts by label and annotation type, along with tracks, keyframes, and interpolation rates, to understand dataset composition and labeling progress."
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/frame-20.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Export data for deeper analysis"
+                    },
+                    {
+                      "t": "p",
+                      "md": "Export annotation statistics and event data for custom reporting and analysis."
+                    }
+                  ]
+                ]
+              }
+            ],
+            [
+              {
+                "t": "cards",
+                "items": [
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/case-study-uicurology-new.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 1672,
+                      "h": 941
+                    },
+                    {
+                      "t": "eyebrow",
+                      "text": "CASE STUDY"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/emojione-v1-flag-for-united-states.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "USA"
+                    },
+                    {
+                      "t": "p",
+                      "md": "*“CVAT is central to our annotation pipeline for two reasons: SAM-powered labeling that saves critical time for busy surgeons, and multi-user access that enables seamless collaboration for researchers across continents.”*"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/luca-uicurology.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 280,
+                      "h": 280
+                    },
+                    {
+                      "t": "p",
+                      "md": "Luca Morgantini"
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "MD Resident, Department of Urology"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/logo-uicmed-home-2.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "buttons",
+                      "items": [
+                        {
+                          "label": "Read case study",
+                          "href": "https://www.cvat.ai/case-study/uic-urology"
+                        }
+                      ]
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/case-study-robonotic.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 1158,
+                      "h": 651
+                    },
+                    {
+                      "t": "eyebrow",
+                      "text": "CASE STUDY"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/twemoji-flag-canada.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "CANADA"
+                    },
+                    {
+                      "t": "p",
+                      "md": "*“The reason I chose CVAT is because whenever I had a question or an issue, I got a quick response from the team. Unlike other tools, the team behind CVAT was always listening and willing to work with me. The labeling platform is great and user-friendly, but it's the team behind it that makes the difference.”*"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/image-2189-1.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 140,
+                      "h": 140
+                    },
+                    {
+                      "t": "p",
+                      "md": "Véronica Romero-Rosales"
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Co-founder, Robonotic"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/logo.png",
+                      "alt": "",
+                      "icon": false,
+                      "w": 188,
+                      "h": 22
+                    },
+                    {
+                      "t": "buttons",
+                      "items": [
+                        {
+                          "label": "Read case study",
+                          "href": "https://www.cvat.ai/case-study/robonotic"
+                        }
+                      ]
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/prometronics-1.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 579,
+                      "h": 327
+                    },
+                    {
+                      "t": "eyebrow",
+                      "text": "CASE STUDY"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/twemoji-flag-germany.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "GERMANY"
+                    },
+                    {
+                      "t": "p",
+                      "md": "*“I love CVAT because it's so hands-on, simple and straightforward. We tried other well-known tools before, but there was a lot of friction when we tried to get them up and running, and the UI was harder to work with.”*"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/image-1-2.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 280,
+                      "h": 280
+                    },
+                    {
+                      "t": "p",
+                      "md": "Andre Kempe"
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "CEO & Product Owner, ProMetronics"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/logo-prometronics.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 188,
+                      "h": 118
+                    },
+                    {
+                      "t": "buttons",
+                      "items": [
+                        {
+                          "label": "Read case study",
+                          "href": "https://www.cvat.ai/case-study/prometronics"
+                        }
+                      ]
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/case-study-younalize.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 1158,
+                      "h": 654
+                    },
+                    {
+                      "t": "eyebrow",
+                      "text": "CASE STUDY"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/twemoji-flag-netherlands.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "NETHERLANDS"
+                    },
+                    {
+                      "t": "p",
+                      "md": "*“The biggest win for us is the model-assisted annotation loop. We run YOLO and SAM2 pre-annotation directly through CVAT Online, so the work is mostly verifying and correcting rather than labeling from scratch. For a small operation producing the computer-vision training data behind our product, that's the difference between a dataset taking weeks versus days.”*"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/fabian-younalize.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 280,
+                      "h": 280
+                    },
+                    {
+                      "t": "p",
+                      "md": "Fabian van Schevikhoven"
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Co-founder, Younalize"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/logo-younalize.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 210,
+                      "h": 50
+                    },
+                    {
+                      "t": "buttons",
+                      "items": [
+                        {
+                          "label": "Read case study",
+                          "href": "https://www.cvat.ai/case-study/younalize"
+                        }
+                      ]
+                    }
+                  ],
+                  [
+                    {
+                      "t": "eyebrow",
+                      "text": "COMMUNITY VOICE"
+                    },
+                    {
+                      "t": "p",
+                      "md": "“We have a dedicated annotation team within our company, comprising over 50 annotators. For the past four years, we have been using self-hosted CVAT, which has been functioning exceptionally well. Recently, we acquired a project that requires annotating approximately 1 million images and videos monthly. We tried various tools, such as Supervisely, Label Studio etc, especially for video annotation, but CVAT remains the best option.”"
+                    },
+                    {
+                      "t": "linkblock",
+                      "href": "https://www.reddit.com/r/computervision/comments/1i7wtil/comment/m8qnmfk/",
+                      "blocks": [
+                        {
+                          "t": "img",
+                          "src": "/assets/pages/cvat-online/group-12062.svg",
+                          "alt": "",
+                          "icon": false
+                        },
+                        {
+                          "t": "p",
+                          "md": "arhmnsh"
+                        }
+                      ]
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/cvat-online/reddit-lockup-logo-1.svg",
+                      "alt": "",
+                      "icon": false
+                    }
+                  ]
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "t": "eyebrow",
+          "text": "INTEGRATIONS"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Built to fit into your ML pipeline, not the other way around"
+        },
+        {
+          "t": "p",
+          "md": "Connect CVAT to your existing stack and automate annotation workflows without replacing your current tools or infrastructure.",
+          "lead": true
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/illustration-2.png",
+                "alt": "",
+                "icon": false,
+                "w": 461,
+                "h": 248
+              },
+              {
+                "t": "p",
+                "md": "Automate workflows with the API and SDK"
+              },
+              {
+                "t": "p",
+                "md": "Create projects and tasks, upload data, monitor jobs, and retrieve annotations programmatically."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/illustration-3.png",
+                "alt": "",
+                "icon": false,
+                "w": 462,
+                "h": 216
+              },
+              {
+                "t": "p",
+                "md": "Script repeatable workflows with the CLI"
+              },
+              {
+                "t": "p",
+                "md": "Script project and task creation, dataset import and export, backups, and auto-annotation from a terminal or CI pipeline."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/illustration-4.png",
+                "alt": "",
+                "icon": false,
+                "w": 587,
+                "h": 194
+              },
+              {
+                "t": "p",
+                "md": "Trigger downstream steps with webhooks"
+              },
+              {
+                "t": "p",
+                "md": "Send project, task, and job events to external systems for notifications, handoffs, and downstream automation."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/illustration-8.png",
+                "alt": "",
+                "icon": false,
+                "w": 537,
+                "h": 297
+              },
+              {
+                "t": "p",
+                "md": "Connect your cloud storage"
+              },
+              {
+                "t": "p",
+                "md": "Import and export datasets through Amazon S3, Azure Blob Storage, Google Cloud Storage, and S3-compatible services."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/illustration-7.png",
+                "alt": "",
+                "icon": false,
+                "w": 506,
+                "h": 212
+              },
+              {
+                "t": "p",
+                "md": "Export in 20+ computer vision formats"
+              },
+              {
+                "t": "p",
+                "md": "Deliver finished annotations in COCO, YOLO, KITTI, Cityscapes, Pascal VOC, and other formats used by downstream ML tools."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/illustration-5.png",
+                "alt": "",
+                "icon": false,
+                "w": 506,
+                "h": 255
+              },
+              {
+                "t": "p",
+                "md": "Use prebuilt integrations"
+              },
+              {
+                "t": "p",
+                "md": "Connect CVAT to supported model hubs, dataset tools, and crowdsourcing workflows without building every connection from scratch."
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "gray",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "PRICING"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Plans for individuals and teams"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Start free and upgrade as your annotation workload or team grows."
+        },
+        {
+          "t": "linkblock",
+          "href": "/pricing/cvat-online",
+          "blocks": [
+            {
+              "t": "h",
+              "level": 3,
+              "text": "Compare all plans and features"
+            }
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "p",
+                "md": "**Free**"
+              },
+              {
+                "t": "p",
+                "md": "$0"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "For exploring CVAT and small projects"
+              },
+              {
+                "t": "p",
+                "md": "**What\\`s included:**"
+              },
+              {
+                "t": "p",
+                "md": "Core annotation editor"
+              },
+              {
+                "t": "p",
+                "md": "Manual review"
+              },
+              {
+                "t": "p",
+                "md": "Ground Truth and Honeypot QA"
+              },
+              {
+                "t": "p",
+                "md": "API access"
+              },
+              {
+                "t": "p",
+                "md": "Annotation export"
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "**Solo**"
+              },
+              {
+                "t": "p",
+                "md": "From$23/month"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "For individual professionals with ongoing labeling work"
+              },
+              {
+                "t": "p",
+                "md": "**Everything in Free, plus:**"
+              },
+              {
+                "t": "p",
+                "md": "Full dataset export"
+              },
+              {
+                "t": "p",
+                "md": "Analytics and reporting"
+              },
+              {
+                "t": "p",
+                "md": "Batch auto-annotation"
+              },
+              {
+                "t": "p",
+                "md": "SAM 2 and SAM 3 image segmentation"
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "**Team**"
+              },
+              {
+                "t": "p",
+                "md": "From$23/user/month"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "For in-house teams and outsourced labelers"
+              },
+              {
+                "t": "p",
+                "md": "**Everything in Solo, plus:**"
+              },
+              {
+                "t": "p",
+                "md": "Shared organization workspace"
+              },
+              {
+                "t": "p",
+                "md": "Team assignments and reviews"
+              },
+              {
+                "t": "p",
+                "md": "Role-based access controls"
+              },
+              {
+                "t": "p",
+                "md": "SSO and audit logs"
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "CUSTOMER REVIEWS"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Why AI teams choose CVAT for labeling their data"
+        },
+        {
+          "t": "linkblock",
+          "href": "https://www.g2.com/products/cvat/reviews?utm_source=rewards-medal",
+          "blocks": [
+            {
+              "t": "img",
+              "src": "/assets/pages/cvat-online/frame-12412.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "p",
+              "md": "4.5/5"
+            }
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "md",
+                "md": "CVAT helped me build an AI-powered inventory counting solution for warehouse operations. The annotation workflow was efficient, and it made it much easier to create high-quality training data for accurate object detection and counting."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/sukanya-suman-kalyan-deloitte.webp",
+                "alt": "",
+                "icon": false,
+                "w": 400,
+                "h": 400
+              },
+              {
+                "t": "p",
+                "md": "Sukanya Suman Kalyan"
+              },
+              {
+                "t": "md",
+                "md": "Azure Data Engineer"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/logo-deloitte.webp",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 42
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "We selected CVAT after evaluating several options and determined it was the best fit for our instance segmentation workflows. Features such as automatic bordering and bitmap visualization help us improve annotation quality while maintaining high productivity."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/jorge-purdue.webp",
+                "alt": "",
+                "icon": false,
+                "w": 800,
+                "h": 800
+              },
+              {
+                "t": "p",
+                "md": "Jorge Rojas"
+              },
+              {
+                "t": "md",
+                "md": "Ph.D. Candidate & Research Assistant"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/logo-purdue.webp",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 38
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "SIYTE is an AI-powered intelligence platform connecting cameras, sensors and systems with CVAT playing an instrumental role in supporting our data annotation and model training function. CVAT is a reliable and easy to use tool that genuinely supports how our teams build and refine computer vision models."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/jamie-gale.webp",
+                "alt": "",
+                "icon": false,
+                "w": 400,
+                "h": 400
+              },
+              {
+                "t": "p",
+                "md": "Jamie Gale"
+              },
+              {
+                "t": "md",
+                "md": "Chief Technology Officer"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/siyte-logo-teal-1.png",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 44
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "At Dragonfly AI we help brands measure creative effectiveness of marketing materials e.g. packaging, advertisements etc. using patented AI. CVAT helps us efficiently track attention-critical areas in video ads and feed structured annotation data into our proprietary attention measurement algorithm. The platform is straightforward, reliable, and fits naturally into our workflow."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/will-champion-dragonflyai.webp",
+                "alt": "",
+                "icon": false,
+                "w": 400,
+                "h": 400
+              },
+              {
+                "t": "p",
+                "md": "Will Champion"
+              },
+              {
+                "t": "md",
+                "md": "Customer Success Executive"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/logo-dragonflyai-1.webp",
+                "alt": "",
+                "icon": false,
+                "w": 280,
+                "h": 60
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "We began our AI journey with CVAT because, at the time, it was the only solution truly bridging the gap between raw data capture and practical model training workflows. Years later, it continues to be a foundational part of our pipeline thanks to its robustness, flexibility, and deep alignment with real-world computer vision development needs."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/maikel-akl.webp",
+                "alt": "",
+                "icon": false,
+                "w": 800,
+                "h": 800
+              },
+              {
+                "t": "p",
+                "md": "Maikel Boerebach"
+              },
+              {
+                "t": "md",
+                "md": "Business Development Manager"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/logo-akl.webp",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 52
+              }
+            ],
+            [
+              {
+                "t": "md",
+                "md": "We chose CVAT for its strong balance of capability and cost control. It allows us to build and manage our annotation workflows without unnecessary overhead."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/craig-illuminex-ai.webp",
+                "alt": "",
+                "icon": false,
+                "w": 800,
+                "h": 800
+              },
+              {
+                "t": "p",
+                "md": "Craig Metcalfe"
+              },
+              {
+                "t": "md",
+                "md": "COO/CPO"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/cvat-online/logo-illuminex-ai.webp",
+                "alt": "",
+                "icon": false,
+                "w": 210,
+                "h": 48
+              }
+            ]
+          ]
+        },
+        {
+          "t": "linkblock",
+          "href": "?9cc1a857_page=2",
+          "blocks": [
+            {
+              "t": "p",
+              "md": "Show more"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "gray",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "RESOURCES"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Explore more from CVAT"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "p",
+                "md": "CVAT Online vs. alternatives"
+              },
+              {
+                "t": "linkblock",
+                "href": "https://www.cvat.ai/resources/blog/cvat-or-label-studio-which-one-to-choose",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "CVAT vs. Label Studio"
+                  }
+                ]
+              },
+              {
+                "t": "linkblock",
+                "href": "https://www.cvat.ai/resources/blog/cvat-vs-azure-machine-learning-data-labeling",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "CVAT vs. Azure ML Data Labeling"
+                  }
+                ]
+              },
+              {
+                "t": "linkblock",
+                "href": "https://www.cvat.ai/resources/blog/cvat-ai-vs-dataloop-which-one-to-choose",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "CVAT vs. Dataloop"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "Learn and stay up to date"
+              },
+              {
+                "t": "linkblock",
+                "href": "/resources/academy",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "CVAT Academy"
+                  }
+                ]
+              },
+              {
+                "t": "linkblock",
+                "href": "https://docs.cvat.ai/docs/",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "Documentation"
+                  }
+                ]
+              },
+              {
+                "t": "linkblock",
+                "href": "/resources/changelog",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "Changelog"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "Explore other CVAT solutions"
+              },
+              {
+                "t": "linkblock",
+                "href": "https://github.com/cvat-ai/cvat",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "CVAT Community"
+                  }
+                ]
+              },
+              {
+                "t": "linkblock",
+                "href": "/enterprise",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "CVAT Enterprise"
+                  }
+                ]
+              },
+              {
+                "t": "linkblock",
+                "href": "/annotation-services",
+                "blocks": [
+                  {
+                    "t": "p",
+                    "md": "CVAT Labeling Services"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "How much does CVAT Online cost?",
+              "a": "CVAT Online offers a Free, Solo, and Team plans.  \n▪ **The Solo plan** is $33/month or $23/month billed annually (30% off).  \n▪ **The Team plan** starts at $66/month or $46/month if billed annually (minimum 2 users). Additional seats are $33 per user/month or $23 per user/month billed annually (30% off).  \n  \nSee the full pricing and feature limits (projects, tasks, storage, API/export, security options like SSO/RBAC) on the [pricing page](/pricing/cvat-online).  \n  \nFor larger organizations that need private hosting and advanced controls, CVAT Enterprise is available and typically starts at $10,000/year."
+            },
+            {
+              "q": "Is it possible to deploy CVAT on-premises?",
+              "a": "Yes.  \n  \nCVAT offers on-premises deployment via two products:  \n  \n▪ **CVAT Enterprise**, a commercial, supported edition with SSO/SAML, role-based access control, workspace/org management, and enterprise support (deployable in your data center or private cloud). [Learn more](/pricing/enterprise).  \n  \n▪ **CVAT Community**, a free, open-source edition you can self-host with your preferred stack. [Learn more](https://github.com/cvat-ai/cvat)."
+            },
+            {
+              "q": "If you have a free plan, does it mean you’re selling my data somewhere else?",
+              "a": "No.  \n  \nWe don’t sell your data. The free plan is only supported by feature and usage limits, e.g., AI calls, compute/bandwidth (see our [Fair Usage Policy](/fair-usage-policy)), not by data monetization."
+            },
+            {
+              "q": "Who can access my data when I use CVAT products or services?",
+              "a": "**CVAT Online / Enterprise:** You own your content and control who you invite. We only process your data to operate and support the service. Limited, audited access may occur for support or compliance needs and only under confidentiality.  \n  \n**Labeling Services:** Only the assigned, NDA-bound project team has access, using least-privilege principles and project-level isolation."
+            },
+            {
+              "q": "Do you offer professional data labeling services?",
+              "a": "Yes.  \n  \nCVAT provides professional annotation services run by our in-house team (300+ annotators across time zones) with NDAs, layered QA (manual + automated), and flexible pricing (project-based or subscription). Minimum project budgets typically start at $5,000.   \n[Learn more](/annotation-services)."
+            },
+            {
+              "q": "How secure are CVAT’s products and services?",
+              "a": "We apply technical and organizational safeguards (e.g., encryption in transit, role-based access, SSO options, access logging). Enterprise deployments add controls aligned to your environment and policies.We respect your privacy, do not sell personal information, and provide controls for access, export, and deletion as outlined in our policies:  \n  \n▪ [Privacy Policy](/privacy)  \n▪ [Terms of Service](/terms-of-service)  \n▪ [Fair Usage Policy](/fair-usage-policy)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Get Started Today"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Build, scale, and deliver high-quality training data for your AI models with CVAT."
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Try CVAT Online",
+              "href": "https://app.cvat.ai/auth/register"
+            },
+            {
+              "label": "Talk to sales",
+              "href": "/sales"
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Free plan available • No credit card required • GDPR & CCPA compliant"
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

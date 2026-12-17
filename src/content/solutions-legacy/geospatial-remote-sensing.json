@@ -1,0 +1,284 @@
+{
+  "meta": {
+    "html_title": "Data Annotation for Geospatial and Remote Sensing | CVAT",
+    "meta_description": "Annotate satellite, aerial, and drone imagery for mapping, monitoring, damage assessment, and change detection with CVAT Platform or Labeling Services.",
+    "canonical_url": "https://www.cvat.ai/solutions/geospatial-remote-sensing"
+  },
+  "hero": {
+    "title": "CVAT Data Annotation Solutions for Geospatial and Remote Sensing",
+    "description": "Turn satellite, aerial, and drone imagery into model-ready geospatial datasets for mapping, monitoring, inspection, damage assessment, and change detection.",
+    "image": "/assets/pages/solutions-geospatial-remote-sensing/geo.webp",
+    "enterprise": {
+      "text": "Need to keep your data in your own infrastructure?",
+      "link": {
+        "label": "Explore CVAT Enterprise",
+        "href": "/enterprise"
+      }
+    }
+  },
+  "apps": {
+    "title": "Build high-quality training data for geospatial AI tasks",
+    "description": "Create labeled datasets for extracting objects, mapping terrain and infrastructure, monitoring environmental change, and assessing conditions across large geographic areas.",
+    "items": [
+      {
+        "title": "Building and property mapping",
+        "body": "Label buildings, roofs, parcels, and other property features for footprint extraction, valuation, and urban analysis.",
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/rectangle-280.webp"
+      },
+      {
+        "title": "Land cover and vegetation analysis",
+        "body": "Segment forests, crops, water, roads, terrain, and other surface classes for land-cover mapping and environmental monitoring.",
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/rectangle-5344.webp"
+      },
+      {
+        "title": "Infrastructure and utility mapping",
+        "body": "Trace roads, railways, power lines, pipelines, and other assets for mapping, inspection, and maintenance workflows.",
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/rectangle-5343-1.webp"
+      },
+      {
+        "title": "Forestry and tree inventory",
+        "body": "Detect and classify individual trees, map canopy coverage, and monitor vegetation condition and change.",
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/rectangle-5345.webp"
+      },
+      {
+        "title": "Damage assessment and disaster response",
+        "body": "Identify and classify damage to buildings, roads, vegetation, and infrastructure after fires, floods, storms, and other events.",
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/rectangle-5347.webp"
+      },
+      {
+        "title": "Change detection and temporal monitoring",
+        "body": "Label changes between imagery captured at different times, including construction, land-use change, vegetation loss, and infrastructure deterioration.",
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/rectangle-5346.webp"
+      }
+    ]
+  },
+  "workflow": {
+    "title": "Manage the full geospatial annotation workflow in CVAT",
+    "description": "Import aerial, satellite, and drone imagery, annotate complex natural and built features, use model-assisted labeling, coordinate review, and export model-ready datasets from one workspace.",
+    "steps": [
+      {
+        "title": "Import data from local files and cloud storage",
+        "points": [
+          "Upload local datasets and existing annotations",
+          "Connect Amazon S3, Azure Blob Storage, Google Cloud Storage, and other storages",
+          "Use S3-compatible buckets or self-hosted storage"
+        ],
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/import-data-from-local-or-cloud-storage.webp"
+      },
+      {
+        "title": "Manage projects, tasks, jobs, and team access",
+        "points": [
+          "Organize annotation work into projects, tasks, and jobs",
+          "Assign annotators, reviewers, and project contributors",
+          "Manage roles, permissions, stages, statuses, and task ownership"
+        ],
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/2-project-management-collaboration.webp"
+      },
+      {
+        "title": "Label data with manual and automated tools",
+        "points": [
+          "Create boxes, polygons, masks, skeletons, tags, and tracks",
+          "Speed up labeling with SAM 2, SAM 3, Ultralytics, Hugging Face models, or custom models",
+          "Support detection, segmentation, tracking, pose estimation, and other CV workflows"
+        ],
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/3-manual-automated-annotation-1.webp"
+      },
+      {
+        "title": "Validate annotations and control quality",
+        "points": [
+          "Review jobs through validation and acceptance stages",
+          "Measure quality with ground truth, honeypots, and consensus workflows",
+          "Resolve issues and keep quality decisions traceable"
+        ],
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/4-built-in-quality-control.webp"
+      },
+      {
+        "title": "Monitor task progress and team workload",
+        "points": [
+          "Track progress across projects, tasks, and jobs",
+          "Monitor team workload and completion status",
+          "Identify bottlenecks and measure annotation and validation throughput"
+        ],
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/5-analytics-reporting.webp"
+      },
+      {
+        "title": "Export datasets and integrate CVAT workflows",
+        "points": [
+          "Export data in 20+ formats, including COCO, YOLO, KITTI, Cityscapes, and Pascal VOC",
+          "Automate import, task management, and export through API, SDK, and CLI",
+          "Build custom integrations around CVAT data labeling and ML workflows"
+        ],
+        "image": "/assets/pages/solutions-geospatial-remote-sensing/6-flexible-export-integration.webp"
+      }
+    ],
+    "products": [
+      {
+        "title": "CVAT Online",
+        "body": "Fully managed cloud platform. Sign up and start immediately. Free, Solo, and Team plans.",
+        "href": "/cvat-online"
+      },
+      {
+        "title": "CVAT Enterprise",
+        "body": "Self-hosted in your own infrastructure. SSO, RBAC, and enterprise support.",
+        "href": "/enterprise"
+      },
+      {
+        "title": "CVAT Community",
+        "body": "Open-source, self-hosted edition. Free forever, full control of your stack.",
+        "href": "https://github.com/cvat-ai/cvat"
+      }
+    ]
+  },
+  "services": {
+    "title": "Have CVAT deliver your geospatial training dataset",
+    "description": "Provide your imagery, label taxonomy, annotation guidelines, and quality requirements. Our project managers, annotators, and validators handle setup, labeling, review, and final delivery.",
+    "ctas": [
+      {
+        "label": "Get a quote",
+        "href": "/sales#services"
+      },
+      {
+        "label": "Learn more",
+        "href": "/annotation-services"
+      }
+    ],
+    "points": [
+      "300+ dedicated annotators across 12 time zones",
+      "Real-time progress dashboards and delivery tracking",
+      "Scales from 1,000 to 100M+ labels without you hiring a single person",
+      "Multi-stage QA with rework guarantees and accuracy benchmarks"
+    ],
+    "image": "/assets/pages/solutions-geospatial-remote-sensing/managed-service-map-homepage.webp"
+  },
+  "why": {
+    "title": "Why choose CVAT for geospatial data annotation?",
+    "description": "Label complex spatial features, control where imagery is processed, and scale from pilot datasets to ongoing monitoring programs.",
+    "points": [
+      {
+        "title": "Precise labels for complex spatial features",
+        "body": "Trace field boundaries, roads, rivers, buildings, and utility networks with polygons, masks, polylines, points, and boxes. Use custom models to pre-label recurring features and refine predictions in CVAT."
+      },
+      {
+        "title": "Keep sensitive imagery in your environment",
+        "body": "Use CVAT Online for a managed workflow, deploy CVAT Enterprise on premises or in a private cloud, or build on the open-source Community edition."
+      },
+      {
+        "title": "Scale from pilots to ongoing programs",
+        "body": "Run annotation with your own team, then add CVAT Labeling Services for seasonal peaks, new regions, or recurring monitoring without moving to another annotation system."
+      }
+    ],
+    "image": "/assets/pages/solutions-geospatial-remote-sensing/solutions-geo-whycvat.webp"
+  },
+  "research": {
+    "title": "See how CVAT powers research in geospatial AI",
+    "items": []
+  },
+  "faq": [
+    {
+      "q": "What types of geospatial and remote sensing data can I annotate in CVAT?",
+      "md": "CVAT can be used with satellite, aerial, and drone imagery, video sequences, and 3D point clouds in supported formats, including TIFF images and PCD or BIN point clouds. Teams use it to build training data for land-cover mapping, building extraction, forestry inventory, infrastructure mapping, damage assessment, and change detection."
+    },
+    {
+      "q": "Which annotation types work best for geospatial features?",
+      "md": "Fields, forests, water bodies, flood extents, and burn scars are region problems, so polygons and masks carry the boundary. Roads, rivers, railways, and utility lines are better represented as polylines. Trees, poles, buildings, and other discrete assets can use points, bounding boxes, or oriented boxes, with attributes for class, condition, or change type."
+    },
+    {
+      "q": "How should we prepare large satellite scenes or orthomosaics for CVAT?",
+      "md": "CVAT supports common image formats, including TIFF, and can organize large imagery collections into tasks and jobs for parallel annotation. For very large orthomosaics, a practical workflow is to divide the source imagery into manageable tiles, retain each tile’s transform, and merge or reproject the exported annotations downstream."
+    },
+    {
+      "q": "Does CVAT preserve CRS and geographic coordinates?",
+      "md": "CVAT’s native annotation format records shapes as x and y coordinates relative to the source image dimensions rather than as geographic coordinates. For georeferenced workflows, keep the CRS and raster transform with the original imagery, then convert exported pixel coordinates back to map coordinates in your preprocessing or postprocessing pipeline."
+    },
+    {
+      "q": "Can imagery from different dates be used for change detection?",
+      "md": "Yes. Use aligned captures from different dates in separate tasks or display earlier and later captures as contextual images while annotating. Teams can label additions, removals, and boundary changes such as new construction, vegetation loss, flood extent, or infrastructure damage. Previous annotations can also be imported as a starting point when the imagery and schema are compatible."
+    },
+    {
+      "q": "Can we use our own model to pre-label aerial or satellite imagery?",
+      "md": "Yes. Import predictions from an existing model or connect a compatible custom model to generate a first pass, then have annotators confirm, correct, or reject the results. Model labels can be matched to the project taxonomy, and detector models can be limited to a region of interest when only part of an image needs processing."
+    },
+    {
+      "q": "Can CVAT connect to our storage and geospatial ML pipeline?",
+      "md": "Yes. CVAT supports connected Amazon S3, Azure Blob Storage, Google Cloud Storage, and Backblaze B2 storage. The REST API, Python SDK, and CLI can be used to create tasks, run automatic annotation, monitor processing, and export completed datasets programmatically."
+    },
+    {
+      "q": "How do we keep labels consistent across regions and annotation teams?",
+      "md": "Define labels and attributes at project level so every task uses the same schema for land-cover classes, infrastructure assets, damage categories, and change types. Split the imagery into jobs for parallel work, then use validation stages, Ground Truth jobs, review mode, and quality reports to identify inconsistent or missing annotations before export."
+    },
+    {
+      "q": "Can CVAT Labeling Services manage a large mapping or monitoring program?",
+      "md": "Yes. CVAT Labeling Services can handle project setup, workforce allocation, annotation, review, quality control, and final delivery against your taxonomy, guidelines, and acceptance criteria. This works for one-time mapping backlogs, seasonal surveys, and recurring regional or global monitoring programs."
+    },
+    {
+      "q": "Can sensitive geospatial data stay inside our own infrastructure?",
+      "md": "Yes. CVAT Enterprise supports private-cloud and on-premises deployment for organizations that cannot move sensitive imagery to a public SaaS environment. Enterprise deployments can also use controls such as SSO, LDAP, and audit logs for geospatial data governed by data-residency, public-sector, critical-infrastructure, or contractual requirements."
+    }
+  ],
+  "closing": {
+    "title": "Build your next geospatial dataset with CVAT",
+    "description": "Manage annotation with your own team or have CVAT deliver a validated dataset for your model.",
+    "note": "Free plan available • No credit card required • GDPR & CCPA compliant"
+  },
+  "others": {
+    "title": "Explore other CVAT solutions",
+    "description": "From aerial imagery analysis and infrastructure inspection to insurance damage assessment, thousands of ML teams trust CVAT for labeling and managing their training data.",
+    "items": [
+      {
+        "title": "Automotive & Mobility",
+        "href": "/solutions/automotive-mobility"
+      },
+      {
+        "title": "Infrastructure & Utilities",
+        "href": "/solutions/infrastructure-ai"
+      },
+      {
+        "title": "Transportation & Logistics",
+        "href": "/solutions/transportation-logistics"
+      },
+      {
+        "title": "Autonomous Vehicles"
+      },
+      {
+        "title": "Robotics"
+      },
+      {
+        "title": "Military & Defense"
+      },
+      {
+        "title": "Manufacturing"
+      },
+      {
+        "title": "Healthcare & Medical"
+      },
+      {
+        "title": "Retail & Ecommerce"
+      },
+      {
+        "title": "Surveillance & Security"
+      },
+      {
+        "title": "Smart Cities"
+      },
+      {
+        "title": "Agriculture"
+      },
+      {
+        "title": "Construction"
+      },
+      {
+        "title": "Sports & Media"
+      },
+      {
+        "title": "Environmental Monitoring"
+      },
+      {
+        "title": "Research & Academia"
+      },
+      {
+        "title": "Didn’t find your use case?",
+        "body": "Contact us to discuss your project."
+      }
+    ]
+  }
+}

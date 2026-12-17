@@ -1,0 +1,74 @@
+{
+  "slug": "associated-material-handling",
+  "company": "Associated Material Handling",
+  "prospect": {
+    "name": "",
+    "title": ""
+  },
+  "rep": {
+    "name": "Morgan Schneider",
+    "title": "Account Executive, CVAT",
+    "bookingUrl": "https://meetings.hubspot.com/morgan441"
+  },
+  "selfServe": true,
+  "hero": {
+    "title": "Better training data for the warehouse robots Associated installs",
+    "description": "Associated can label forklift, AMR and robot cell images, video and 3D scans in CVAT, then export them in the formats used to train perception for warehouse automation."
+  },
+  "whyNow": {
+    "title": "Why this matters for Associated now",
+    "description": "Associated sells and services Raymond lift trucks and also designs and installs automation: AGVs, AMRs, conveyors, industrial robots and vision systems. Many of these systems rely on cameras and sensors to see the warehouse correctly.",
+    "signals": [
+      {
+        "title": "AGV and AMR solutions",
+        "line": "Associated offers AGVs and AMRs that automate material movement for warehousing, manufacturing and distribution, including AMRs that move through a facility without an operator or a fixed path. That navigation depends on labeled aisle, pallet, people and obstacle footage, and CVAT can produce it.",
+        "source": {
+          "name": "Associated",
+          "date": "Checked Nov 4, 2026",
+          "url": "https://www.associated-solutions.com/automation/agv-amr"
+        }
+      },
+      {
+        "title": "Custom conveyor and sorting systems",
+        "line": "Associated plans, engineers, installs and maintains conveyor and carousel systems that move and sort individual products or complete pallets without employee oversight. Cameras on those lines need labeled images of products, cases and pallets, and CVAT can build those datasets.",
+        "source": {
+          "name": "Associated",
+          "date": "Checked Nov 4, 2026",
+          "url": "https://www.associated-solutions.com/automation/conveyors-carousels"
+        }
+      },
+      {
+        "title": "Custom robotics with vision systems",
+        "line": "Associated designs, programs and maintains custom robots for picking, packing and palletizing, and delivers them with software, controls and vision systems. Those vision systems need labeled images of cases, products and pallets, and CVAT can build those datasets.",
+        "source": {
+          "name": "Associated",
+          "date": "Checked Nov 4, 2026",
+          "url": "https://www.associated-solutions.com/automation/industrial-robotics"
+        }
+      }
+    ]
+  },
+  "demo": {
+    "scenario": "shared-aisle",
+    "title": "See it on a shared-aisle navigation dataset",
+    "description": "Raw robot camera frames of a warehouse aisle go from AI-assisted labeling with SAM 3 through a Ground Truth quality check to a training-ready export."
+  },
+  "help": {
+    "title": "How CVAT fits Associated's automation work",
+    "description": "One place to label, review and export the visual data behind the AMRs, AGVs and robot cells Associated installs.",
+    "points": [
+      {
+        "title": "Label aisle video for AMR and AGV perception",
+        "body": "Track forklifts, pedestrians, pallets and rack edges across video frames. SAM 2 follows each object from frame to frame and SAM 3 suggests masks, so your team corrects labels instead of drawing each one from scratch."
+      },
+      {
+        "title": "Annotate cases and pallets for robot cells",
+        "body": "Mark boxes, grasp areas and pallet layers in images from picking, packing and palletizing cells. You can also label 3D point clouds when a cell uses depth sensors."
+      },
+      {
+        "title": "Check quality, then export or hand off",
+        "body": "Ground Truth scoring shows how accurate the labels are before you train on them. Export to the major training formats, or let CVAT's labeling team do the work when your project load is high."
+      }
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "title": "All Shortcuts, Your Way: Keyboard Shortcut Customization Is Here!",
+  "card_title": "All Shortcuts, Your Way: Keyboard Shortcut Customization Is Here!",
+  "html_title": "All Shortcuts, Your Way: Keyboard Shortcut Customization Is Here! | CVAT Changelog",
+  "meta_description": "You asked, we listened — you can now customize your keyboard shortcuts in CVAT to work faster and smarter.",
+  "slug": "keyboard-shortcut-customization",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/keyboard-shortcut-customization",
+  "date": "2025-04-30",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/keyboard-shortcut-customization/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/keyboard-shortcut-customization/header.webp",
+  "source": "webflow-migration"
+}

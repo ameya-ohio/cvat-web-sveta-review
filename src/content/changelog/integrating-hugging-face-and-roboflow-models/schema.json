@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/integrating-hugging-face-and-roboflow-models#article",
+      "headline": "Streamline annotation by integrating Hugging Face and Roboflow models",
+      "description": "Optimize annotation with CVAT and Hugging Face integration. Learn to use AI models for efficient data labeling.",
+      "url": "https://www.cvat.ai/resources/changelog/integrating-hugging-face-and-roboflow-models",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/integrating-hugging-face-and-roboflow-models"
+      },
+      "datePublished": "2023-02-02",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/integrating-hugging-face-and-roboflow-models/header.webp",
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Streamline annotation by integrating Hugging Face and Roboflow models",
+          "item": "https://www.cvat.ai/resources/changelog/integrating-hugging-face-and-roboflow-models"
+        }
+      ]
+    }
+  ]
+}

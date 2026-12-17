@@ -1,0 +1,27 @@
+{
+  "title": "Why is it Essential to Keep CVAT Updated?",
+  "html_title": "CVAT Updates Guide | Maintenance Tips | CVAT Blog",
+  "meta_description": "Learn the importance of keeping CVAT updated. Best practices for maintenance and version management.",
+  "slug": "why-is-it-essential-to-keep-cvat-updated",
+  "path": "/resources/blog/why-is-it-essential-to-keep-cvat-updated",
+  "canonical_url": "https://www.cvat.ai/resources/blog/why-is-it-essential-to-keep-cvat-updated",
+  "author": "CVAT Team",
+  "publish_date": "2024-08-08",
+  "modified_date": "2026-04-10",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/why-is-it-essential-to-keep-cvat-updated/header.jpg",
+  "hero_image_alt": "Why is it Essential to Keep CVAT Updated?",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Why is it Essential to Keep CVAT Updated?",
+      "url": "https://www.cvat.ai/resources/blog/why-is-it-essential-to-keep-cvat-updated"
+    }
+  ],
+  "source": "webflow-migration"
+}

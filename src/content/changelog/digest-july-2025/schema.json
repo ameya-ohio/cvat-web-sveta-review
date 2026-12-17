@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/digest-july-2025#article",
+      "headline": "CVAT Digest, July 2025: CVAT Academy, SAM2 Tracking via AI Agents, and More",
+      "description": "Free CVAT Academy course, SAM2 object tracking, list view upgrades, quick edit, API changes & performance improvements.",
+      "url": "https://www.cvat.ai/resources/changelog/digest-july-2025",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/digest-july-2025"
+      },
+      "datePublished": "2025-08-01",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/digest-july-2025/header.webp",
+      "articleSection": "Monthly Digest",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CVAT Digest, July 2025: CVAT Academy, SAM2 Tracking via AI Agents, and More",
+          "item": "https://www.cvat.ai/resources/changelog/digest-july-2025"
+        }
+      ]
+    }
+  ]
+}

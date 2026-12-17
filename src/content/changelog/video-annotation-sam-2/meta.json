@@ -1,0 +1,20 @@
+{
+  "title": "CVAT Now Supports Video Annotation with SAM 2",
+  "card_title": "CVAT Now Supports Video Annotation with SAM 2",
+  "html_title": "CVAT Accelerates Video Annotation with SAM 2 Integration | CVAT Changelog",
+  "meta_description": "We're excited to announce that CVAT now supports automated video annotation with Segment Anything Model 2 (SAM 2) Tracker. SAM 2 is the successor to Meta AI's advanced foundation model, designed for real-time, comprehensive object segmentation in images and video.",
+  "slug": "video-annotation-sam-2",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/video-annotation-sam-2",
+  "date": "2025-03-21",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/video-annotation-sam-2/header.webp",
+  "hero_width": 772,
+  "hero_height": 436,
+  "thumbnail": "/assets/changelog/video-annotation-sam-2/header.webp",
+  "source": "webflow-migration"
+}

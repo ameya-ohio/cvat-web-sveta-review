@@ -1,0 +1,105 @@
+{
+  "path": "/support",
+  "html_title": "Contact Support | CVAT",
+  "meta_description": "Chat with us about product support, resolve billing questions, or provide feedback.",
+  "canonical_url": "https://www.cvat.ai/support",
+  "og_image": "/assets/pages/support/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 1,
+          "text": "Contact support"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Chat with us about product support, resolve billing questions, or provide feedback."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/support/carbon-pricing-traditional.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Want to learn more about our enterprise plans and labeling services?  \n[Talk to sales](/sales)"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/support/group-400.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Get an overview of CVAT's features, integrations, and how to use them.  \n[Visit Docs](https://docs.cvat.ai/docs/)"
+        },
+        {
+          "t": "p",
+          "md": "**Which product do you need help with?**"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "CVAT Community"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "CVAT Community"
+              },
+              {
+                "t": "p",
+                "md": "Submit an issue or feature request via our GitHub."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Go to GitHub",
+                    "href": "https://github.com/cvat-ai/cvat/issues"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "CVAT Online"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "CVAT Online"
+              },
+              {
+                "t": "p",
+                "md": "Contact CVAT Support Team by submitting a ticket on our Help Desk.  \n  \nResponse time for support tickets will vary depending on plan type and severity of the issue."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Open ticket",
+                    "href": "https://youtrack.cvat.ai/form/447d9c98-ab4b-466e-bf9d-004f01b22f73"
+                  }
+                ]
+              }
+            ]
+          ],
+          "tabs": true
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

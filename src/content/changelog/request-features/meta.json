@@ -1,0 +1,21 @@
+{
+  "title": "Feature Boost: Request features you need the most",
+  "card_title": "Feature Boost: Request features you need the most",
+  "html_title": "CVAT Feature Requests | User Guide | CVAT Changelog",
+  "meta_description": "Learn how to effectively request and vote for new CVAT features. Help shape the future of your annotation platform.",
+  "slug": "request-features",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/request-features",
+  "date": "2023-03-06",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/request-features/header.jpeg",
+  "hero_width": 2400,
+  "hero_height": 936,
+  "thumbnail": "/assets/changelog/request-features/header.jpeg",
+  "source": "webflow-migration"
+}

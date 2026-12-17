@@ -1,0 +1,105 @@
+{
+  "path": "/general",
+  "html_title": "General Inquiries | CVAT",
+  "meta_description": "Reach out to discuss partnership, co-marketing or investment opportunities with the CVAT team.",
+  "canonical_url": "https://www.cvat.ai/general",
+  "og_image": "/assets/pages/general/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 1,
+          "text": "General Inquiries"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Reach out to discuss partnership, co-marketing or investment opportunities with CVAT team."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/general/carbon-pricing-traditional.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Questions about our plans, pricing, or request a demo?  \n[Talk to sales](/sales)"
+        },
+        {
+          "t": "p",
+          "md": "Technical issues or product questions?  \n[Contact support](/support)"
+        },
+        {
+          "t": "p",
+          "md": "Want to join CVAT?  \n[See open positions](/careers)"
+        },
+        {
+          "t": "form",
+          "id": "wf-form-General-Inquiries",
+          "fields": [
+            {
+              "name": "First-Name",
+              "type": "text",
+              "label": "First Name",
+              "required": true,
+              "placeholder": "John"
+            },
+            {
+              "name": "Last-Name",
+              "type": "text",
+              "label": "Last Name",
+              "required": true,
+              "placeholder": "Smith"
+            },
+            {
+              "name": "Company-Website",
+              "type": "text",
+              "label": "Company's Website",
+              "required": true,
+              "placeholder": "company.com"
+            },
+            {
+              "name": "Work-Email",
+              "type": "email",
+              "label": "Work Email",
+              "required": true,
+              "placeholder": "john@company.com"
+            },
+            {
+              "name": "What-brings-you-here",
+              "type": "radio",
+              "label": "What brings you here?",
+              "required": true,
+              "options": [
+                "Investor",
+                "Media",
+                "Partner",
+                "Other"
+              ]
+            },
+            {
+              "name": "Request",
+              "type": "textarea",
+              "label": "How can we help?",
+              "required": true,
+              "placeholder": "Tell us about your company's needs"
+            },
+            {
+              "name": "Terms-Of-Service",
+              "type": "checkbox",
+              "label": "I agree to CVAT marketing emails. I can opt out anytime.",
+              "required": false
+            }
+          ],
+          "submit": "Send message",
+          "success": "Thank you for your request! We will contact you shortly.",
+          "note": "By submitting the form you accept CVAT's [Privacy Policy](/privacy)."
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

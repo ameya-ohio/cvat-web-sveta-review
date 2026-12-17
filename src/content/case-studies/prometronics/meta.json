@@ -1,0 +1,44 @@
+{
+  "title": "ProMetronics builds an end-to-end asbestos detection pipeline with CVAT Online",
+  "html_title": "ProMetronics builds an end-to-end asbestos detection pipeline with CVAT Online | CVAT Case Studies",
+  "meta_description": "Discover how ProMetronics uses CVAT Online to power automated fiber detection and transform accredited laboratory inspections across Europe.",
+  "slug": "prometronics",
+  "canonical_url": "https://www.cvat.ai/case-study/prometronics",
+  "customer": "ProMetronics GmbH",
+  "about": "ProMetronics is a German industrial AI company that develops a no-code analytics platform combining 3D microscopy with machine learning to automate quality inspection and detect microscopic anomalies for labs and manufacturers.",
+  "website": "https://prometronics.com",
+  "headquarters": "Munich, Germany",
+  "flag": "/assets/case-studies/prometronics/flag.svg",
+  "industry": [
+    "Industrial AI",
+    "Lab automation"
+  ],
+  "use_case": "Automated detection and counting of asbestos fibers in scanning-electron-microscope images",
+  "stack": [
+    "CVAT Online (Team plan)",
+    "CVAT API",
+    "ProMetronics Vision AI",
+    "Kubernetes training cluster"
+  ],
+  "logo": "/assets/case-studies/prometronics/logo.webp",
+  "conversation": {
+    "name": "Andre Kempe",
+    "role": "CEO & Product Owner, ProMetronics GmbH",
+    "photo": "/assets/case-studies/prometronics/person.webp"
+  },
+  "quote": {
+    "text": "I love CVAT because it's so hands-on, simple and straightforward. We tried other well-known tools before, but there was a lot of friction when we tried to get them up and running, and the UI was harder to work with.",
+    "by": "Andre Kempe",
+    "role": "CEO & Product Owner, ProMetronics GmbH"
+  },
+  "challenge": "In Europe asbestos testing labs must individually confirm fibers as thin as 100 nm across hundreds of SEM images per sample. The work is repetitive, takes hours per sample, and is hard to scale.",
+  "solution": "CVAT Online integrated via API into the ProMetronics platform as the annotation backbone, enabling automated image push, label retrieval, and real-time task monitoring.",
+  "impact": "~100,000 asbestos fibers annotated and a production-ready detection model deployed into customer labs in Germany, with a pipeline that generates compliance-ready reports automatically and scales to ~300 accredited labs across Europe.",
+  "categories": [
+    "industrial-ai"
+  ],
+  "hero_image": "/assets/case-studies/prometronics/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "source": "webflow-migration"
+}

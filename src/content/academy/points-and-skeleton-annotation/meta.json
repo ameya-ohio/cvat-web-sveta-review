@@ -1,0 +1,15 @@
+{
+  "title": "Keypoints & Skeletons in CVAT: Pose and Landmark Annotation",
+  "html_title": "Keypoints & Skeletons in CVAT: Pose and Landmark Annotation | CVAT Academy",
+  "meta_description": "Annotate keypoints and skeletons for pose recognition and tracking. Learn where these labels fit in computer vision tasks.",
+  "slug": "points-and-skeleton-annotation",
+  "canonical_url": "https://www.cvat.ai/academy/points-and-skeleton-annotation",
+  "lecture": 8,
+  "lecture_title": "Keypoints & Skeletons in CVAT",
+  "order": 16,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/points-and-skeleton-annotation/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

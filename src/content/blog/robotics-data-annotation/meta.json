@@ -1,0 +1,27 @@
+{
+  "title": "Data Annotation for Robotics AI: Unique Challenges, Key Methods, and Best Practices",
+  "html_title": "What Is Data Annotation in Robotics? A Complete Beginner’s Guide | CVAT Blog",
+  "meta_description": "Robotics data annotation serves as the bridge between raw data and functioning robotic intelligence. Read this article to see how it’s powering ML.",
+  "slug": "robotics-data-annotation",
+  "path": "/resources/blog/robotics-data-annotation",
+  "canonical_url": "https://www.cvat.ai/resources/blog/robotics-data-annotation",
+  "author": "CVAT Team",
+  "publish_date": "2025-11-19",
+  "modified_date": "2026-03-30",
+  "category": "Industry Insights",
+  "hero_image": "/assets/blog/robotics-data-annotation/header.webp",
+  "hero_image_alt": "Data Annotation for Robotics AI: Unique Challenges, Key Methods, and Best Practices",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Industry Insights",
+      "url": "https://www.cvat.ai/resources/blog-category/industry-insights-reviews"
+    },
+    {
+      "name": "Data Annotation for Robotics AI: Unique Challenges, Key Methods, and Best Practices",
+      "url": "https://www.cvat.ai/resources/blog/robotics-data-annotation"
+    }
+  ],
+  "source": "webflow-migration"
+}

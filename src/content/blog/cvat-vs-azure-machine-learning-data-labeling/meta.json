@@ -1,0 +1,26 @@
+{
+  "title": "CVAT vs. Azure Machine Learning Data Labeling: Complete Side-by-Side Comparison (2026)",
+  "html_title": "CVAT vs. Azure ML Data Labeling: Full Side-by-Side Feature Comparison | CVAT Blog",
+  "meta_description": "A direct, engineering-focused comparison of CVAT and Azure ML data labeling features, formats, cloud architectures, and operational workflows.",
+  "slug": "cvat-vs-azure-machine-learning-data-labeling",
+  "path": "/resources/blog/cvat-vs-azure-machine-learning-data-labeling",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-vs-azure-machine-learning-data-labeling",
+  "author": "CVAT Team",
+  "publish_date": "2026-06-25",
+  "category": "Industry Insights",
+  "hero_image": "/assets/blog/cvat-vs-azure-machine-learning-data-labeling/header.webp",
+  "hero_image_alt": "CVAT vs. Azure Machine Learning Data Labeling: Complete Side-by-Side Comparison (2026)",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Industry Insights",
+      "url": "https://www.cvat.ai/resources/blog-category/industry-insights-reviews"
+    },
+    {
+      "name": "CVAT vs. Azure Machine Learning Data Labeling: Complete Side-by-Side Comparison (2026)",
+      "url": "https://www.cvat.ai/resources/blog/cvat-vs-azure-machine-learning-data-labeling"
+    }
+  ],
+  "source": "webflow-migration"
+}

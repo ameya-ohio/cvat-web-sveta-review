@@ -1,0 +1,27 @@
+{
+  "title": "Simultaneous Annotation in CVAT.ai: How to Distribute Dataset Among Several Annotators?",
+  "html_title": "CVAT Team Annotation Guide | Collaboration Tips | CVAT Blog",
+  "meta_description": "Master simultaneous annotation in CVAT.ai. Learn strategies for efficient team collaboration and workflow management.",
+  "slug": "simultaneous-annotation-cvat",
+  "path": "/resources/blog/simultaneous-annotation-cvat",
+  "canonical_url": "https://www.cvat.ai/resources/blog/simultaneous-annotation-cvat",
+  "author": "CVAT Team",
+  "publish_date": "2024-01-25",
+  "modified_date": "2026-04-10",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/simultaneous-annotation-cvat/header.jpg",
+  "hero_image_alt": "Simultaneous Annotation in CVAT.ai: How to Distribute Dataset Among Several Annotators?",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Simultaneous Annotation in CVAT.ai: How to Distribute Dataset Among Several Annotators?",
+      "url": "https://www.cvat.ai/resources/blog/simultaneous-annotation-cvat"
+    }
+  ],
+  "source": "webflow-migration"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "AI Tools in CVAT: Assisted and Automatic Annotation",
+  "html_title": "AI Tools in CVAT: Semi-Auto & Auto Annotation | CVAT Academy",
+  "meta_description": "Overview of CVAT AI Tools for semi-automatic and automatic labeling directly in the editor to annotate faster and better.",
+  "slug": "auto-annotation-tools",
+  "canonical_url": "https://www.cvat.ai/academy/auto-annotation-tools",
+  "lecture": 13,
+  "lecture_title": "AI Tools in CVAT",
+  "order": 33,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/auto-annotation-tools/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

@@ -1,0 +1,24 @@
+{
+  "title": "Changelog",
+  "intro": "Discover the latest features, updates, fixes, and improvements in CVAT.",
+  "html_title": "Changelog | CVAT",
+  "meta_description": "Discover the latest features, updates, fixes, and improvements in Computer Vision Annotation Tool (CVAT).",
+  "categories": [
+    {
+      "slug": "digest",
+      "category": "Monthly Digest",
+      "name": "Monthly Digest",
+      "html_title": "Monthly Release Notes | CVAT Changelog",
+      "meta_description": "Looking for what shipped recently? Browse monthly CVAT recaps with the latest improvements, fixes, and new capabilities.",
+      "intro": "A month-by-month recap of CVAT releases, fixes, and improvements."
+    },
+    {
+      "slug": "feature-highlights",
+      "category": "Feature Highlight",
+      "name": "Feature Highlight",
+      "html_title": "Feature Highlights | CVAT Changelog",
+      "meta_description": "Deep dives into CVAT features: what they do, why they matter, and where they fit into your annotation workflow.",
+      "intro": "A closer look at standout CVAT updates and workflows."
+    }
+  ]
+}

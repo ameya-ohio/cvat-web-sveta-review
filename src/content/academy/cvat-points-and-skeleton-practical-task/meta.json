@@ -1,0 +1,16 @@
+{
+  "title": "Points & Skeleton in CVAT (Practical Task)",
+  "html_title": "Points & Skeleton in CVAT (Practical Task) | CVAT Academy",
+  "meta_description": "Guided keypoints/skeleton exercise in CVAT to practice consistent landmark placement and correct skeleton connections.",
+  "slug": "cvat-points-and-skeleton-practical-task",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-points-and-skeleton-practical-task",
+  "lecture": 8,
+  "lecture_title": "Keypoints & Skeletons in CVAT",
+  "order": 18,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/0fZwQI8sOZM?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-points-and-skeleton-practical-task/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

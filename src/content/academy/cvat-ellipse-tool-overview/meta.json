@@ -1,0 +1,16 @@
+{
+  "title": "Ellipse Tool in CVAT (Overview)",
+  "html_title": "Ellipse Tool in CVAT (Overview) | CVAT Academy",
+  "meta_description": "Learn how to use the Ellipse tool in CVAT to label round/oval objects quickly and consistently with less background noise",
+  "slug": "cvat-ellipse-tool-overview",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-ellipse-tool-overview",
+  "lecture": 11,
+  "lecture_title": "Ellipse Tool in CVAT",
+  "order": 28,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/mzDbJ58I1S8?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-ellipse-tool-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.cvat.ai/academy/what-makes-a-good-annotation#lesson",
+      "name": "What “Good Labels” Look Like",
+      "description": "Learn what good annotations look like in practice. This video covers quality principles, consistency, and the errors that hurt model performance.",
+      "url": "https://www.cvat.ai/academy/what-makes-a-good-annotation",
+      "embedUrl": "https://www.youtube.com/embed/y55KPCEBUhY?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+      "thumbnailUrl": "https://i.ytimg.com/vi/y55KPCEBUhY/hqdefault.jpg",
+      "isPartOf": {
+        "@type": "Course",
+        "name": "CVAT Academy",
+        "url": "https://www.cvat.ai/resources/academy",
+        "provider": {
+          "@id": "https://www.cvat.ai/#organization"
+        }
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Resources",
+          "item": "https://www.cvat.ai/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CVAT Academy",
+          "item": "https://www.cvat.ai/resources/academy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What “Good Labels” Look Like",
+          "item": "https://www.cvat.ai/academy/what-makes-a-good-annotation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "title": "What ML & AI Teams Should Learn from the Scale AI Data Leak",
+  "html_title": "What ML & AI Teams Should Learn from the Scale AI Data Leak | CVAT Blog",
+  "meta_description": "The Scale AI data leak is a significant moment for AI/ML teams. Here’s what you need to know and steps to protect your data.",
+  "slug": "what-to-learn-from-scale-ai-data-leak",
+  "path": "/resources/blog/what-to-learn-from-scale-ai-data-leak",
+  "canonical_url": "https://www.cvat.ai/resources/blog/what-to-learn-from-scale-ai-data-leak",
+  "author": "CVAT Team",
+  "publish_date": "2025-08-13",
+  "modified_date": "2026-03-30",
+  "category": "Industry Insights",
+  "hero_image": "/assets/blog/what-to-learn-from-scale-ai-data-leak/header.webp",
+  "hero_image_alt": "What ML & AI Teams Should Learn from the Scale AI Data Leak",
+  "hero_width": 1172,
+  "hero_height": 650,
+  "breadcrumbs": [
+    {
+      "name": "Industry Insights",
+      "url": "https://www.cvat.ai/resources/blog-category/industry-insights-reviews"
+    },
+    {
+      "name": "What ML & AI Teams Should Learn from the Scale AI Data Leak",
+      "url": "https://www.cvat.ai/resources/blog/what-to-learn-from-scale-ai-data-leak"
+    }
+  ],
+  "source": "webflow-migration"
+}

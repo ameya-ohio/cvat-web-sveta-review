@@ -1,0 +1,20 @@
+{
+  "title": "Streamline annotation by integrating Hugging Face and Roboflow models",
+  "card_title": "Streamline annotation by integrating Hugging Face and Roboflow models",
+  "html_title": "CVAT & Hugging Face Guide | ML Integration | CVAT Changelog",
+  "meta_description": "Optimize annotation with CVAT and Hugging Face integration. Learn to use AI models for efficient data labeling.",
+  "slug": "integrating-hugging-face-and-roboflow-models",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/integrating-hugging-face-and-roboflow-models",
+  "date": "2023-02-02",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/integrating-hugging-face-and-roboflow-models/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/integrating-hugging-face-and-roboflow-models/header.webp",
+  "source": "webflow-migration"
+}

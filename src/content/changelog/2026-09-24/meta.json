@@ -1,0 +1,21 @@
+{
+  "title": "Beyond Vision: CVAT Goes Multimodal and Introduces Audio Annotation",
+  "card_title": "Beyond Vision: CVAT Goes Multimodal and Introduces Audio Annotation",
+  "html_title": "CVAT Goes Multimodal and Introduces Audio Annotation | CVAT Changelog",
+  "meta_description": "Explore audio annotation in CVAT: label speech, speakers, and sound events on a waveform, add transcriptions, and build structured audio datasets.",
+  "slug": "2026-09-24",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/2026-09-24",
+  "date": "2026-09-24",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/2026-09-24/header.webp",
+  "hero_width": 1920,
+  "hero_height": 1080,
+  "thumbnail": "/assets/changelog/2026-09-24/header.webp",
+  "source": "webflow-migration"
+}

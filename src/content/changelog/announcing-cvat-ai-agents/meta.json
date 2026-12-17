@@ -1,0 +1,20 @@
+{
+  "title": "CVAT AI Agents Guide: A New Way to Automate Data Annotation using Your Own Models",
+  "card_title": "CVAT AI Agents Guide: A New Way to Automate Data Annotation using Your Own Models",
+  "html_title": "Announcing CVAT AI Agents | CVAT Changelog",
+  "meta_description": "Take annotation workflows to the next level with CVAT AI Agents. Use custom models for precise results and give your entire team easy, shared access.",
+  "slug": "announcing-cvat-ai-agents",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/announcing-cvat-ai-agents",
+  "date": "2025-01-16",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/announcing-cvat-ai-agents/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/announcing-cvat-ai-agents/header.webp",
+  "source": "webflow-migration"
+}

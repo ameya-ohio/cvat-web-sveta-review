@@ -1,0 +1,142 @@
+{
+  "testimonials": [
+    {
+      "quote": "CVAT helped me build an AI-powered inventory counting solution for warehouse operations. The annotation workflow was efficient, and it made it much easier to create high-quality training data for accurate object detection and counting.",
+      "name": "Sukanya Suman Kalyan",
+      "title": "Azure Data Engineer",
+      "photo": "/assets/case-studies/testimonials/sukanya-suman-kalyan-deloitte.webp",
+      "logo": "/assets/case-studies/testimonials/logo-deloitte.webp",
+      "company": "Deloitte"
+    },
+    {
+      "quote": "We selected CVAT after evaluating several options and determined it was the best fit for our instance segmentation workflows. Features such as automatic bordering and bitmap visualization help us improve annotation quality while maintaining high productivity.",
+      "name": "Jorge Rojas",
+      "title": "Ph.D. Candidate & Research Assistant",
+      "photo": "/assets/case-studies/testimonials/jorge-purdue.webp",
+      "logo": "/assets/case-studies/testimonials/logo-purdue.webp",
+      "company": "Purdue University"
+    },
+    {
+      "quote": "SIYTE is an AI-powered intelligence platform connecting cameras, sensors and systems with CVAT playing an instrumental role in supporting our data annotation and model training function. CVAT is a reliable and easy to use tool that genuinely supports how our teams build and refine computer vision models.",
+      "name": "Jamie Gale",
+      "title": "Chief Technology Officer",
+      "photo": "/assets/case-studies/testimonials/jamie-gale.webp",
+      "logo": "/assets/case-studies/testimonials/siyte-logo-teal-1.png",
+      "company": "SIYTE"
+    },
+    {
+      "quote": "At Dragonfly AI we help brands measure creative effectiveness of marketing materials e.g. packaging, advertisements etc. using patented AI. CVAT helps us efficiently track attention-critical areas in video ads and feed structured annotation data into our proprietary attention measurement algorithm. The platform is straightforward, reliable, and fits naturally into our workflow.",
+      "name": "Will Champion",
+      "title": "Customer Success Executive",
+      "photo": "/assets/case-studies/testimonials/will-champion-dragonflyai.webp",
+      "logo": "/assets/case-studies/testimonials/logo-dragonflyai-1.webp",
+      "company": "Dragonfly AI"
+    },
+    {
+      "quote": "We began our AI journey with CVAT because, at the time, it was the only solution truly bridging the gap between raw data capture and practical model training workflows. Years later, it continues to be a foundational part of our pipeline thanks to its robustness, flexibility, and deep alignment with real-world computer vision development needs.",
+      "name": "Maikel Boerebach",
+      "title": "Business Development Manager",
+      "photo": "/assets/case-studies/testimonials/maikel-akl.webp",
+      "logo": "/assets/case-studies/testimonials/logo-akl.webp",
+      "company": "AKL"
+    },
+    {
+      "quote": "We chose CVAT for its strong balance of capability and cost control. It allows us to build and manage our annotation workflows without unnecessary overhead.",
+      "name": "Craig Metcalfe",
+      "title": "COO/CPO",
+      "photo": "/assets/case-studies/testimonials/craig-illuminex-ai.webp",
+      "logo": "/assets/case-studies/testimonials/logo-illuminex-ai.webp",
+      "company": "Illuminex AI"
+    },
+    {
+      "quote": "At e2m, we use CVAT to review computer vision detections of animals in massive camera trap image datasets. We found CVAT to be the best tool at this scale, enabling efficient image review and robust quality control.",
+      "name": "Joshua Wilson",
+      "title": "Senior Computational Ecologist",
+      "photo": "/assets/case-studies/testimonials/joshua-e2m.webp",
+      "logo": "/assets/case-studies/testimonials/logo-e2m.webp",
+      "company": "e2m"
+    },
+    {
+      "quote": "tbmaestro uses CVAT as a key tool to structure large-scale annotations for equipment detection on our inspection photos and to accelerate computer vision deployment in asset management.",
+      "name": "Anthony Renard",
+      "title": "AI Engineer",
+      "photo": "/assets/case-studies/testimonials/anthony-tbmaestro.webp",
+      "logo": "/assets/case-studies/testimonials/logo-tbmaestro.webp",
+      "company": "tbmaestro"
+    },
+    {
+      "quote": "Our mission is to make vessels safer for every crew at sea. CVAT plays a critical role in that, helping us transform raw CCTV footage from maritime environments into the training data for our AI detection systems. From identifying unsafe behaviour to surfacing near-miss situations before they escalate, CVAT is the foundation that makes our safety intelligence possible.",
+      "name": "Vladimir Ponomarev",
+      "title": "CEO",
+      "photo": "/assets/case-studies/testimonials/vlad-evist.webp",
+      "logo": "/assets/case-studies/testimonials/logo-evist.webp",
+      "company": "EVI Safety Technology"
+    },
+    {
+      "quote": "CVAT helps us label sports images to build high-quality ground truth that enables our AI to analyze volleyball performance and provide personalized feedback. It gives us the flexibility to combine automated and human labeling, and makes it easier to test different models and refine the best approach for our AI.",
+      "name": "Fabian van Schevikhoven",
+      "title": "Founder",
+      "photo": "/assets/case-studies/testimonials/fabian-younalize.webp",
+      "logo": "/assets/case-studies/testimonials/logo-younalize.webp",
+      "company": "Younalize"
+    }
+  ],
+  "logos": [
+    {
+      "src": "/assets/case-studies/testimonials/logo-fernride-home.svg",
+      "name": "FERNRIDE"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/vimaan-1.svg",
+      "name": "Vimaan"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-kombai-home.svg",
+      "name": "Kombai"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/gendo-home.svg",
+      "name": "Gendo"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-epam-home.svg",
+      "name": "EPAM"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-purdue-home.svg",
+      "name": "Purdue University"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-vivint-home.svg",
+      "name": "Vivint"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-diligent-home.svg",
+      "name": "Diligent"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-dragonflyai-home.svg",
+      "name": "Dragonfly AI"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-arboair-home.svg",
+      "name": "ArboAir"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-mir-home.svg",
+      "name": "MIR"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-tbmaestro-home.svg",
+      "name": "tbmaestro"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-tecnalia-home.svg",
+      "name": "Tecnalia"
+    },
+    {
+      "src": "/assets/case-studies/testimonials/logo-uicmed-home.svg",
+      "name": "UIC Medicine"
+    }
+  ]
+}

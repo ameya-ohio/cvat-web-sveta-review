@@ -1,0 +1,21 @@
+{
+  "title": "New consensus parameters, easier objects navigation, and new confusion matrix report",
+  "card_title": "New consensus parameters, easier objects navigation, and new confusion matrix report",
+  "html_title": "New consensus parameters, easier objects navigation, and new confusion matrix report | CVAT Changelog",
+  "meta_description": "This release brings greater transparency to consensus results, faster navigation in review mode, and easier quality analysis with exportable confusion matrices.",
+  "slug": "2026-02-12",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/2026-02-12",
+  "date": "2026-02-12",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/2026-02-12/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/2026-02-12/header.webp",
+  "source": "webflow-migration"
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Advanced Analytics: In-Depth Labeling Metric Analysis for CVAT Online and Enterprise",
+  "card_title": "Advanced Analytics: In-Depth Labeling Metric Analysis for CVAT Online and Enterprise",
+  "html_title": "CVAT Introduces Advanced Analytics for SaaS and Enterprise Customers | CVAT Changelog",
+  "meta_description": "Get instant insights into project progress, team performance, and resource allocation, all at your fingertips.",
+  "slug": "advanced-annotation-analytics",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/advanced-annotation-analytics",
+  "date": "2025-06-26",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/advanced-annotation-analytics/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/advanced-annotation-analytics/header.webp",
+  "source": "webflow-migration"
+}

@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.cvat.ai/case-study/fernride#article",
+      "headline": "FERNRIDE accelerates perception model training with CVAT Online's new 3D annotation tools",
+      "description": "Learn how FERNRIDE improves its autonomous truck vision with CVAT enhanced 3D labeling tools.",
+      "url": "https://www.cvat.ai/case-study/fernride",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/case-study/fernride"
+      },
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/case-studies/fernride/header.webp",
+      "about": {
+        "@type": "Organization",
+        "name": "FERNRIDE",
+        "url": "https://www.fernride.com"
+      },
+      "articleSection": "Case Studies",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case Studies",
+          "item": "https://www.cvat.ai/resources/case-studies"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "FERNRIDE",
+          "item": "https://www.cvat.ai/case-study/fernride"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "title": "How Medical Data Annotation Is Powering the Next Generation in Healthcare",
+  "html_title": "How Medical Data Annotation Is Powering the Next Generation in Healthcare | CVAT Blog",
+  "meta_description": "Explore the critical role of medical data annotation in healthcare, highlighting its impact on the healthcare industry and patient outcomes. Learn about various annotation types, challenges, and the essential tools that enhance the effectiveness of medical data annotation, diagnostics, and treatment.",
+  "slug": "medical-data-annotation",
+  "path": "/resources/blog/medical-data-annotation",
+  "canonical_url": "https://www.cvat.ai/resources/blog/medical-data-annotation",
+  "author": "CVAT Team",
+  "publish_date": "2026-05-01",
+  "category": "Industry Insights",
+  "hero_image": "/assets/blog/medical-data-annotation/header.webp",
+  "hero_image_alt": "How Medical Data Annotation Is Powering the Next Generation in Healthcare",
+  "hero_width": 1095,
+  "hero_height": 762,
+  "breadcrumbs": [
+    {
+      "name": "Industry Insights",
+      "url": "https://www.cvat.ai/resources/blog-category/industry-insights-reviews"
+    },
+    {
+      "name": "How Medical Data Annotation Is Powering the Next Generation in Healthcare",
+      "url": "https://www.cvat.ai/resources/blog/medical-data-annotation"
+    }
+  ],
+  "source": "webflow-migration"
+}

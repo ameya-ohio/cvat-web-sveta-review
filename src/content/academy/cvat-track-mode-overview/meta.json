@@ -1,0 +1,16 @@
+{
+  "title": "Track Mode in CVAT (Overview)",
+  "html_title": "Track Mode in CVAT (Overview) | CVAT Academy",
+  "meta_description": "Video overview of Track Mode in CVAT for video annotation: keyframes, interpolation concepts, and workflow best practices.",
+  "slug": "cvat-track-mode-overview",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-track-mode-overview",
+  "lecture": 12,
+  "lecture_title": "Track Mode in CVAT",
+  "order": 31,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/vzaFFfRFbb8?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-track-mode-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

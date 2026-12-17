@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.cvat.ai/case-study/robonotic#article",
+      "headline": "Robonotic goes from zero data to a working invasive species detector with CVAT Online",
+      "description": "Discover how Robonotic built a custom training dataset from scratch and trained a working zebra mussel detection model using CVAT Online.",
+      "url": "https://www.cvat.ai/case-study/robonotic",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/case-study/robonotic"
+      },
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/case-studies/robonotic/header.webp",
+      "about": {
+        "@type": "Organization",
+        "name": "Robonotic",
+        "url": "https://robonotic.ca"
+      },
+      "articleSection": "Case Studies",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case Studies",
+          "item": "https://www.cvat.ai/resources/case-studies"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Robonotic",
+          "item": "https://www.cvat.ai/case-study/robonotic"
+        }
+      ]
+    }
+  ]
+}

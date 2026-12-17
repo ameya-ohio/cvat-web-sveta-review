@@ -1,0 +1,27 @@
+{
+  "title": "How Much Does it Cost to Outsource Annotation to a Data Labeling Service?",
+  "html_title": "Annotation Outsourcing Guide | Cost Analysis | CVAT Blog",
+  "meta_description": "Calculate the costs of outsourcing data annotation. Compare pricing models and find the best solution for your project.",
+  "slug": "outsourcing-data-annotation-cost",
+  "path": "/resources/blog/outsourcing-data-annotation-cost",
+  "canonical_url": "https://www.cvat.ai/resources/blog/outsourcing-data-annotation-cost",
+  "author": "CVAT Team",
+  "publish_date": "2024-07-25",
+  "modified_date": "2026-03-30",
+  "category": "Annotation Economics",
+  "hero_image": "/assets/blog/outsourcing-data-annotation-cost/header.webp",
+  "hero_image_alt": "How Much Does it Cost to Outsource Annotation to a Data Labeling Service?",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation Economics",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-economics"
+    },
+    {
+      "name": "How Much Does it Cost to Outsource Annotation to a Data Labeling Service?",
+      "url": "https://www.cvat.ai/resources/blog/outsourcing-data-annotation-cost"
+    }
+  ],
+  "source": "webflow-migration"
+}

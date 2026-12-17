@@ -1,0 +1,16 @@
+{
+  "title": "Annotation Guidelines: How to Create Labeling Rules",
+  "html_title": "Annotation Guidelines: How to Create Labeling Rules | CVAT Academy",
+  "meta_description": "Video lesson on writing annotation guidelines: define classes, handle edge cases, add examples, and keep labeling consistent across annotators.",
+  "slug": "annotation-guidelines-in-cvat",
+  "canonical_url": "https://www.cvat.ai/academy/annotation-guidelines-in-cvat",
+  "lecture": 14,
+  "lecture_title": "Labeling Guidelines: How to Keep Annotations Consistent",
+  "order": 37,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/G85HCILkWf8?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/annotation-guidelines-in-cvat/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

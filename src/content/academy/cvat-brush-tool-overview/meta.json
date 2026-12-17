@@ -1,0 +1,16 @@
+{
+  "title": "Brush (Mask) Tool in CVAT (Overview)",
+  "html_title": "Brush (Mask) Tool in CVAT (Overview) | CVAT Academy",
+  "meta_description": "Learn CVAT’s Brush tool for segmentation masks: core controls, workflow tips, and how to keep masks clean and accurate.",
+  "slug": "cvat-brush-tool-overview",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-brush-tool-overview",
+  "lecture": 7,
+  "lecture_title": "Brush Tool in CVAT",
+  "order": 14,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/0mayWrDTR3w?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-brush-tool-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

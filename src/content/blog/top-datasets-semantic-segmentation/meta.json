@@ -1,0 +1,27 @@
+{
+  "title": "Top 4 Datasets for Semantic Segmentation",
+  "html_title": "The 4 Top Datasets for Semantic Segmentation | CVAT Blog",
+  "meta_description": "The four top datasets for semantic segmentation. This article compares the most common options and helps you choose the right ones for your needs.",
+  "slug": "top-datasets-semantic-segmentation",
+  "path": "/resources/blog/top-datasets-semantic-segmentation",
+  "canonical_url": "https://www.cvat.ai/resources/blog/top-datasets-semantic-segmentation",
+  "author": "CVAT Team",
+  "publish_date": "2026-01-27",
+  "modified_date": "2026-03-31",
+  "category": "Industry Insights",
+  "hero_image": "/assets/blog/top-datasets-semantic-segmentation/header.webp",
+  "hero_image_alt": "Top 4 Datasets for Semantic Segmentation",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Industry Insights",
+      "url": "https://www.cvat.ai/resources/blog-category/industry-insights-reviews"
+    },
+    {
+      "name": "Top 4 Datasets for Semantic Segmentation",
+      "url": "https://www.cvat.ai/resources/blog/top-datasets-semantic-segmentation"
+    }
+  ],
+  "source": "webflow-migration"
+}

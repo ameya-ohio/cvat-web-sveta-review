@@ -1,0 +1,15 @@
+{
+  "title": "Annotation Quality: What “Good Labels” Look Like",
+  "html_title": "Annotation Quality: What “Good Labels” Look Like | CVAT Academy",
+  "meta_description": "Why annotation quality impacts model accuracy, and how to avoid errors that distort results in real-world ML datasets.",
+  "slug": "annotation-quality-principles",
+  "canonical_url": "https://www.cvat.ai/academy/annotation-quality-principles",
+  "lecture": 15,
+  "lecture_title": "Annotation Quality: What “Good Labels” Look Like",
+  "order": 38,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/annotation-quality-principles/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

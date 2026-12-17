@@ -1,0 +1,16 @@
+{
+  "title": "Quality Control Methods in CVAT",
+  "html_title": "How to Validate the Quality of Labeled Data in CVAT | CVAT Academy",
+  "meta_description": "Learn how quality control works in CVAT, including review processes and validation approaches to maintain reliable annotation results.",
+  "slug": "quality-control-methods-cvat",
+  "canonical_url": "https://www.cvat.ai/academy/quality-control-methods-cvat",
+  "lecture": 16,
+  "lecture_title": "Quality Control Methods for Annotation in CVAT",
+  "order": 41,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/JRsX4SL89tE",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/quality-control-methods-cvat/thumb.webp",
+  "thumbnail_width": 2880,
+  "thumbnail_height": 1620
+}

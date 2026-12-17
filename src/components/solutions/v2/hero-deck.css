@@ -1,0 +1,42 @@
+/* Hero -> use cases scroll choreography. Every class/keyframe is prefixed `deck-`. */
+
+.deck-card {
+  transform-origin: center;
+  will-change: transform, width, height;
+}
+/* Cards track the scroll exactly (no CSS transitions), so motion always matches the scroll position. */
+
+.deck-fade-in {
+  opacity: 0;
+  animation: deck-fade-in 900ms var(--ease-out-expo) forwards;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes deck-fade-in {
+  to { opacity: 1; }
+}
+
+.deck-drift {
+  animation: deck-drift 14s ease-in-out infinite alternate;
+}
+@keyframes deck-drift {
+  from { transform: scale(1.12) translateX(-3%); }
+  to { transform: scale(1.12) translateX(3%); }
+}
+[data-settled="true"] .deck-drift {
+  animation: none;
+  transform: none;
+  transition: transform 600ms var(--ease-out-expo);
+}
+
+.deck-panel {
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 500ms var(--ease-out-expo),
+    transform 500ms var(--ease-out-expo);
+}
+.deck-panel[data-on="true"] {
+  opacity: 1;
+  transform: none;
+  transition-delay: 250ms;
+}

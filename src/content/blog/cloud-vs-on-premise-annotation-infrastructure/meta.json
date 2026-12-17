@@ -1,0 +1,27 @@
+{
+  "title": "Building a Robust Annotation Infrastructure: A Guide to CVAT Online and Enterprise Platforms",
+  "html_title": "A Guide to CVAT Online and Enterprise Platforms | CVAT Blog",
+  "meta_description": "This guide will help you understand the key differences between CVAT Online and Enterprise, and choose the right annotation platform for your use case.",
+  "slug": "cloud-vs-on-premise-annotation-infrastructure",
+  "path": "/resources/blog/cloud-vs-on-premise-annotation-infrastructure",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cloud-vs-on-premise-annotation-infrastructure",
+  "author": "CVAT Team",
+  "publish_date": "2025-08-28",
+  "modified_date": "2026-03-30",
+  "category": "Annotation Economics",
+  "hero_image": "/assets/blog/cloud-vs-on-premise-annotation-infrastructure/header.webp",
+  "hero_image_alt": "Building a Robust Annotation Infrastructure: A Guide to CVAT Online and Enterprise Platforms",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation Economics",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-economics"
+    },
+    {
+      "name": "Building a Robust Annotation Infrastructure: A Guide to CVAT Online and Enterprise Platforms",
+      "url": "https://www.cvat.ai/resources/blog/cloud-vs-on-premise-annotation-infrastructure"
+    }
+  ],
+  "source": "webflow-migration"
+}

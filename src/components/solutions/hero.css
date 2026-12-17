@@ -1,0 +1,44 @@
+/* Solution hero variants. Every class/keyframe is prefixed `shero-`. */
+
+/* Option 1: skewed photo cards fan in from the right, then drift slowly. */
+.shero-card {
+  transform: skewY(var(--skew)) translateX(40px);
+  opacity: 0;
+  animation: shero-card-in 1100ms var(--ease-out-expo) forwards;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes shero-card-in {
+  to { transform: skewY(var(--skew)) translateX(0); opacity: 1; }
+}
+.shero-card img {
+  animation: shero-drift 14s ease-in-out infinite alternate;
+}
+@keyframes shero-drift {
+  from { transform: scale(1.12) translateX(-3%); }
+  to { transform: scale(1.12) translateX(3%); }
+}
+
+/* Option 2: slow push-in on the full-bleed photo. */
+.shero-push {
+  animation: shero-push 24s ease-out both;
+}
+@keyframes shero-push {
+  from { transform: scale(1.08); }
+  to { transform: scale(1); }
+}
+
+/* Copy lifts in on both variants. */
+.shero-rise {
+  opacity: 0;
+  transform: translateY(14px);
+  animation: shero-rise 900ms var(--ease-out-expo) forwards;
+  animation-delay: var(--d, 0ms);
+}
+@keyframes shero-rise {
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .shero-card { opacity: 1; transform: skewY(var(--skew)); }
+  .shero-rise { opacity: 1; transform: none; }
+}

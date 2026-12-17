@@ -1,0 +1,27 @@
+{
+  "title": "CVAT SDK PyTorch adapter: using CVAT datasets in your ML pipeline",
+  "html_title": "CVAT SDK PyTorch adapter: using CVAT datasets in your ML pipeline | CVAT Blog",
+  "meta_description": "Learn to use CVAT's SDK with PyTorch. Complete tutorial for integrating CVAT datasets into your ML pipeline.",
+  "slug": "cvat-sdk-pytorch-adapter",
+  "path": "/resources/blog/cvat-sdk-pytorch-adapter",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-sdk-pytorch-adapter",
+  "author": "Roman D.",
+  "publish_date": "2023-02-14",
+  "modified_date": "2025-07-31",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/cvat-sdk-pytorch-adapter/header.webp",
+  "hero_image_alt": "CVAT SDK PyTorch adapter: using CVAT datasets in your ML pipeline",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "CVAT SDK PyTorch adapter: using CVAT datasets in your ML pipeline",
+      "url": "https://www.cvat.ai/resources/blog/cvat-sdk-pytorch-adapter"
+    }
+  ],
+  "source": "webflow-migration"
+}

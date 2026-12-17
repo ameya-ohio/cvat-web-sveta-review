@@ -1,0 +1,16 @@
+{
+  "title": "Track Mode in CVAT (Practical Task)",
+  "html_title": "Track Mode in CVAT (Practical Task) | CVAT Academy",
+  "meta_description": "Hands-on Track Mode exercise in CVAT. Practice keyframes and interpolation to label objects across frames faster.",
+  "slug": "cvat-track-mode-practical-task",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-track-mode-practical-task",
+  "lecture": 12,
+  "lecture_title": "Track Mode in CVAT",
+  "order": 32,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/4c6zFssovNY?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-track-mode-practical-task/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

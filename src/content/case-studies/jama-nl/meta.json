@@ -1,0 +1,45 @@
+{
+  "title": "Jama automates waste contamination detection on collection vehicles with CVAT Online",
+  "html_title": "Jama automates waste contamination detection on collection vehicles with CVAT Online | CVAT Case Studies",
+  "meta_description": "Learn how Jama uses CVAT Online to annotate six years of waste collection footage, accelerate instance segmentation with SAM 2, and deploy AI models directly to smart cameras on the collection fleet.",
+  "slug": "jama-nl",
+  "canonical_url": "https://www.cvat.ai/case-study/jama-nl",
+  "customer": "Jama B.V.",
+  "about": "Jama is a Dutch technology company based in Zutphen that has been building RFID identification and tracking systems for waste collection since 1997. Their systems are installed on waste collection vehicles across the Netherlands, logging every container emptying event through their VanManager SaaS platform. Their current computer vision project extends that tracking capability with automated waste fraction classification at the point of collection.",
+  "website": "https://www.jama.nl",
+  "headquarters": "Zutphen, Netherlands",
+  "flag": "/assets/case-studies/jama-nl/flag.svg",
+  "industry": [
+    "Waste management",
+    "RFID"
+  ],
+  "use_case": "Automated waste contamination detection and fraction classification during container collection events",
+  "stack": [
+    "CVAT Online (Team plan)",
+    "Segment Anything Model 2",
+    "VanManager SaaS platform",
+    "RFID",
+    "Smart camera (edge GPU)"
+  ],
+  "logo": "/assets/case-studies/jama-nl/logo.svg",
+  "conversation": {
+    "name": "Roy Hekkert",
+    "role": "IT Consultant",
+    "photo": "/assets/case-studies/jama-nl/person.webp"
+  },
+  "quote": {
+    "text": "The AI tools, and especially Segment Anything 2.0, have been a great asset for us. They enable us to label data quickly and efficiently.",
+    "by": "Roy Hekkert",
+    "role": "IT Consultant"
+  },
+  "challenge": "Relying on drivers to manually photograph contamination events produces inconsistent data: different drivers apply different judgment, events are missed, and the task adds a distraction to an already safety-critical job. Municipalities and waste collection companies need objective, per-event data on what goes into each container.",
+  "solution": "Jama is training a CV model to automatically classify waste fractions in every container during collection. CVAT Online is the annotation infrastructure: one annotator uses SAM 2 to perform instance segmentation at pixel level, a waste-domain expert reviews every label, and the verified dataset is passed to Jama’s technology partner for model training and OTA deployment to the camera fleet.",
+  "impact": "8,479 annotated images across multiple waste fractions, with model deployment via OTA updates — no physical access to vehicles required. Next phase: automated roadside container detection and missed pickup alerts for drivers in real time.",
+  "categories": [
+    "waste-management"
+  ],
+  "hero_image": "/assets/case-studies/jama-nl/header.webp",
+  "hero_width": 1552,
+  "hero_height": 872,
+  "source": "webflow-migration"
+}

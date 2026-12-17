@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/product-roundup-26-q2-1#article",
+      "headline": "Product Roundup 26.Q2.1",
+      "description": "Welcome to the April edition of the CVAT Digest. This month, we focused on practical updates that make annotation faster, cloud-backed storage workflows easier to manage, and everyday UI interactions smoother.",
+      "url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q2-1",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/product-roundup-26-q2-1"
+      },
+      "datePublished": "2026-04-30",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/product-roundup-26-q2-1/header.webp",
+      "articleSection": "Monthly Digest",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Roundup 26.Q2.1",
+          "item": "https://www.cvat.ai/resources/changelog/product-roundup-26-q2-1"
+        }
+      ]
+    }
+  ]
+}

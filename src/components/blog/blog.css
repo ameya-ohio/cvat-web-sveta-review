@@ -1,0 +1,196 @@
+/* Article body rendered from markdown (src/lib/blog.ts). Every rule is scoped to .blog-prose. */
+
+.blog-prose {
+  font-size: 17px;
+  line-height: 1.7;
+  color: rgba(26, 26, 26, 0.82);
+}
+
+.blog-prose > :first-child { margin-top: 0; }
+
+.blog-prose p,
+.blog-prose ul,
+.blog-prose ol,
+.blog-prose blockquote,
+.blog-prose pre,
+.blog-prose .blog-table { margin: 0 0 1.25em; }
+
+.blog-prose h2,
+.blog-prose h3,
+.blog-prose h4 {
+  color: var(--color-surface);
+  font-weight: 600;
+  scroll-margin-top: 104px; /* clears the sticky nav */
+  text-wrap: balance;
+}
+.blog-prose h2 {
+  margin: 2.2em 0 0.6em;
+  font-size: clamp(25px, 2.2vw, 31px);
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+}
+.blog-prose h3 {
+  margin: 1.8em 0 0.5em;
+  font-size: 21px;
+  line-height: 1.3;
+  letter-spacing: -0.015em;
+}
+.blog-prose h4 {
+  margin: 1.5em 0 0.4em;
+  font-size: 17px;
+}
+
+.blog-prose strong { color: var(--color-surface); font-weight: 600; }
+
+.blog-prose a {
+  color: var(--color-surface);
+  text-decoration: underline;
+  text-decoration-color: rgba(26, 26, 26, 0.3);
+  text-underline-offset: 3px;
+  transition: text-decoration-color 150ms;
+}
+.blog-prose a:hover { text-decoration-color: var(--color-orange); }
+
+.blog-prose ul,
+.blog-prose ol { padding-left: 1.4em; }
+.blog-prose ul { list-style: disc; }
+.blog-prose ol { list-style: decimal; }
+.blog-prose li { margin: 0.35em 0; padding-left: 0.2em; }
+.blog-prose li::marker { color: rgba(26, 26, 26, 0.45); }
+.blog-prose li > ul,
+.blog-prose li > ol { margin: 0.35em 0 0; }
+
+.blog-prose blockquote {
+  border-left: 3px solid var(--color-orange);
+  padding: 0.2em 0 0.2em 1.1em;
+  color: var(--color-surface);
+}
+
+.blog-prose hr {
+  margin: 2.5em 0;
+  border: 0;
+  border-top: 1px solid rgba(26, 26, 26, 0.12);
+}
+
+.blog-prose code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+  background: var(--color-paper);
+  border-radius: 5px;
+  padding: 0.12em 0.38em;
+}
+.blog-prose pre {
+  overflow-x: auto;
+  border-radius: 14px;
+  background: var(--color-surface);
+  color: rgba(255, 255, 255, 0.85);
+  padding: 18px 20px;
+  font-size: 13.5px;
+  line-height: 1.6;
+}
+.blog-prose pre code {
+  background: transparent;
+  padding: 0;
+  font-size: inherit;
+  color: inherit;
+}
+
+.blog-prose img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.blog-prose .blog-table { overflow-x: auto; }
+.blog-prose table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.blog-prose th,
+.blog-prose td {
+  border-bottom: 1px solid rgba(26, 26, 26, 0.1);
+  padding: 0.7em 0.9em 0.7em 0;
+  text-align: left;
+  vertical-align: top;
+}
+.blog-prose th {
+  color: var(--color-surface);
+  font-weight: 600;
+  border-bottom-color: rgba(26, 26, 26, 0.25);
+}
+
+/* Media carried over from the Webflow posts: captioned figures, YouTube embeds, looping clips. */
+.blog-prose figure { margin: 1.75em 0; }
+.blog-prose figure img,
+.blog-prose figure video { display: block; width: 100%; }
+.blog-prose figcaption {
+  margin-top: 0.6em;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(26, 26, 26, 0.55);
+  text-align: center;
+}
+.blog-prose .blog-video video {
+  border-radius: 14px;
+  background: var(--color-paper);
+}
+.blog-prose .blog-embed {
+  position: relative;
+  margin: 1.75em 0;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  border-radius: 14px;
+  background: var(--color-surface);
+}
+.blog-prose .blog-embed iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Article template (blog, changelog): light type. */
+.blog-prose.article-prose {
+  font-size: 16px;
+  line-height: 1.7;
+  font-weight: 300;
+  color: rgba(26, 26, 26, 0.92);
+}
+.blog-prose.article-prose h2 {
+  font-size: 20px;
+  line-height: 1.3;
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  margin: 2.4em 0 0.7em;
+}
+.blog-prose.article-prose h3,
+.blog-prose.article-prose h4 {
+  font-size: 18px;
+  line-height: 1.4;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+}
+.blog-prose.article-prose strong,
+.blog-prose.article-prose th { font-weight: 400; }
+.blog-prose.article-prose table { font-size: 14px; }
+.blog-prose.article-prose figcaption { font-size: 13px; }
+
+/* Case studies: quotes in the story sit on the Ocean Mist field used across the platform pages. */
+.blog-prose.case-prose blockquote {
+  margin: 2em 0;
+  padding: 26px 28px;
+  border: 0;
+  border-radius: 14px;
+  background: linear-gradient(160deg, #f4f6fb 0%, #e3e9f4 55%, #d2dbeb 100%);
+  color: var(--color-surface);
+  font-size: 17px;
+  line-height: 1.6;
+  font-weight: 300;
+  font-style: normal;
+}
+.blog-prose.case-prose blockquote p { margin: 0 0 0.6em; }
+.blog-prose.case-prose blockquote p:last-child { margin-bottom: 0; font-size: 13px; color: rgba(26, 26, 26, 0.6); }
+.blog-prose.case-prose blockquote p:only-child { font-size: inherit; color: inherit; }

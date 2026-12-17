@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-2#article",
+      "headline": "Product Roundup 26.Q3.2",
+      "description": "This month, we shipped two releases, v2.73.0 and v2.74.0, with updates across annotation quality control, mask editing, cloud storage, webhooks, dataset import, and developer workflows.",
+      "url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-2",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-2"
+      },
+      "datePublished": "2026-08-31",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/product-roundup-26-q3-2/header.webp",
+      "articleSection": "Monthly Digest",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Roundup 26.Q3.2",
+          "item": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-2"
+        }
+      ]
+    }
+  ]
+}

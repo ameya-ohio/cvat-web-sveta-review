@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/annotation-qa-honeypots#article",
+      "headline": "Introducing Honeypots: Scalable Quality Checks, Smaller Validation Sets",
+      "description": "We’re excited to introduce Honeypots — a powerful new addition to CVAT’s automated quality assurance workflow. Designed for scalability, honeypots make it possible to validate large datasets more efficiently and cost-effectively.",
+      "url": "https://www.cvat.ai/resources/changelog/annotation-qa-honeypots",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/annotation-qa-honeypots"
+      },
+      "datePublished": "2025-05-06",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/annotation-qa-honeypots/header.webp",
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Introducing Honeypots: Scalable Quality Checks, Smaller Validation Sets",
+          "item": "https://www.cvat.ai/resources/changelog/annotation-qa-honeypots"
+        }
+      ]
+    }
+  ]
+}

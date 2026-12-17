@@ -1,0 +1,17 @@
+{
+  "title": "CVAT Digest, September 2025: Bulk Actions, Task Moves for Organizations, Flexible Cloud Storage, and More",
+  "card_title": "CVAT Digest, September 2025: Bulk Actions, Task Moves for Organizations, Flexible Cloud Storage, and More",
+  "html_title": "CVAT Digest, September 2025 | CVAT Changelog",
+  "meta_description": "Welcome to the September edition of the CVAT Digest, your monthly roundup of all the latest features, improvements, and bug fixes in Computer Vision Annotation Tool (CVAT).",
+  "slug": "digest-sep-2025",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/digest-sep-2025",
+  "date": "2025-09-30",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/digest-sep-2025/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/digest-sep-2025/header.webp",
+  "source": "webflow-migration"
+}

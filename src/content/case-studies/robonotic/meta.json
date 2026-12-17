@@ -1,0 +1,45 @@
+{
+  "title": "Robonotic goes from zero data to a working invasive species detector with CVAT Online",
+  "html_title": "Robonotic goes from zero data to a working invasive species detector with CVAT Online | CVAT Case Studies",
+  "meta_description": "Discover how Robonotic built a custom training dataset from scratch and trained a working zebra mussel detection model using CVAT Online.",
+  "slug": "robonotic",
+  "canonical_url": "https://www.cvat.ai/case-study/robonotic",
+  "customer": "Robonotic",
+  "about": "Robonotic is a Canadian robotics engineering company that develops AI-driven, intelligent artificial predators designed to detect and control invasive aquatic species like zebra mussels to protect vital water ecosystems.",
+  "website": "https://robonotic.ca",
+  "headquarters": "Quebec, Canada",
+  "flag": "/assets/case-studies/robonotic/flag.svg",
+  "industry": [
+    "Environmental AI",
+    "Underwater computer vision"
+  ],
+  "use_case": "Early detection of invasive species in freshwater lakes",
+  "stack": [
+    "CVAT Online (Team plan)",
+    "YOLO",
+    "AWS SageMaker",
+    "NVIDIA Jetson Orin",
+    "GoPro and action-camera rigs"
+  ],
+  "logo": "/assets/case-studies/robonotic/logo.png",
+  "conversation": {
+    "name": "Véronica Romero-Rosales",
+    "role": "Co-founder, Robonotic",
+    "photo": "/assets/case-studies/robonotic/person.webp"
+  },
+  "quote": {
+    "text": "The reason I chose CVAT is because whenever I had a question or an issue, I got a quick response from the team. Unlike other tools, the team behind CVAT was always listening and willing to work with me. The labeling platform is great and user-friendly, but it's the team behind it that makes the difference.",
+    "by": "Véronica Romero-Rosales",
+    "role": "Co-founder, Robonotic"
+  },
+  "challenge": "Catching invasive zebra mussels early — before they carpet the lakebed — requires visual confirmation underwater, and almost no public dataset exists for individual, early-stage mussels in Canadian freshwater.",
+  "solution": "A custom YOLO detection model trained on ~52,000 frames captured by Robonotic in two invaded Quebec lakes and an aquaculture lab, annotated in CVAT Online with a team of students and volunteer divers.",
+  "impact": "A working prototype model that detects zebra mussels (invasive snails and crayfish detection coming soon); active conversations with Quebec’s Ministry of the Environment (five target lakes); and expansion into Latin America on the roadmap.",
+  "categories": [
+    "environmental-ai"
+  ],
+  "hero_image": "/assets/case-studies/robonotic/header.webp",
+  "hero_width": 1158,
+  "hero_height": 651,
+  "source": "webflow-migration"
+}

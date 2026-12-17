@@ -1,0 +1,16 @@
+{
+  "title": "Polygons & Polylines in CVAT (Overview)",
+  "html_title": "Polygons & Polylines in CVAT (Overview) | CVAT Academy",
+  "meta_description": "Video overview of polygon and polyline tools in CVAT: when to use each, how to outline precisely, and avoid messy edges.",
+  "slug": "polygon-and-polyline-overview",
+  "canonical_url": "https://www.cvat.ai/academy/polygon-and-polyline-overview",
+  "lecture": 6,
+  "lecture_title": "Polygons & Polylines in CVAT",
+  "order": 11,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/5l32u1v90Uc",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/polygon-and-polyline-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/blog/calculating-the-cost-of-solo-image-annotation-for-ai-projects#article",
+      "headline": "Calculating the Cost of Image Annotation for AI Projects: Annotating Solo",
+      "description": "Calculate accurate costs for AI image annotation projects. Compare pricing models and optimize your annotation budget effectively.",
+      "url": "https://www.cvat.ai/resources/blog/calculating-the-cost-of-solo-image-annotation-for-ai-projects",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/blog/calculating-the-cost-of-solo-image-annotation-for-ai-projects"
+      },
+      "datePublished": "2024-06-20",
+      "dateModified": "2026-03-30",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.cvat.ai/assets/blog/calculating-the-cost-of-solo-image-annotation-for-ai-projects/header.webp",
+        "width": 1158,
+        "height": 654
+      },
+      "articleSection": "Annotation Economics",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.cvat.ai/#organization",
+      "name": "CVAT.ai",
+      "url": "https://www.cvat.ai",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.prod.website-files.com/62bebfb83044de7f13ae257e/62da63fa754c76da0eb091f5_Icon%20-%20Arrow%20Bright.png",
+        "width": 256,
+        "height": 256
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/cvat-ai/",
+        "https://github.com/cvat-ai/cvat",
+        "https://www.youtube.com/channel/UCV3qghS05GjAI714ID97IuA",
+        "https://www.facebook.com/cvat.corp/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.cvat.ai/resources/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Calculating the Cost of Image Annotation for AI Projects: Annotating Solo",
+          "item": "https://www.cvat.ai/resources/blog/calculating-the-cost-of-solo-image-annotation-for-ai-projects"
+        }
+      ]
+    }
+  ]
+}

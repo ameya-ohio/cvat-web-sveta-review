@@ -1,0 +1,27 @@
+{
+  "title": "How Data Annotation is Powering the Next Wave of Agriculture",
+  "html_title": "How Data Annotation is Powering the Next Wave of Agriculture | CVAT Blog",
+  "meta_description": "Today’s autonomous farming equipment all depends on large volumes of accurately labeled data to interpret crops, soil conditions, machinery paths, and livestock changes with the level of precision agriculture demands.",
+  "slug": "agriculture-data-annotation",
+  "path": "/resources/blog/agriculture-data-annotation",
+  "canonical_url": "https://www.cvat.ai/resources/blog/agriculture-data-annotation",
+  "author": "CVAT Team",
+  "publish_date": "2025-12-05",
+  "modified_date": "2025-12-08",
+  "category": "Industry Insights",
+  "hero_image": "/assets/blog/agriculture-data-annotation/header.webp",
+  "hero_image_alt": "How Data Annotation is Powering the Next Wave of Agriculture",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Industry Insights",
+      "url": "https://www.cvat.ai/resources/blog-category/industry-insights-reviews"
+    },
+    {
+      "name": "How Data Annotation is Powering the Next Wave of Agriculture",
+      "url": "https://www.cvat.ai/resources/blog/agriculture-data-annotation"
+    }
+  ],
+  "source": "webflow-migration"
+}

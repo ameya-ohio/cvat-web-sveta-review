@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.cvat.ai/academy/cvat-overview-tutorial-part-2#lesson",
+      "name": "Getting Started with CVAT Online (Part 2)",
+      "description": "In this video, we’ll explore key workspace and player settings, main menu actions and navigation bar controls, sidebar tools for annotation and editing, object list, issues panel, and label settings, appearance customization and additional view options.",
+      "url": "https://www.cvat.ai/academy/cvat-overview-tutorial-part-2",
+      "embedUrl": "https://www.youtube.com/embed/WCUAI85Aw44?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+      "thumbnailUrl": "https://i.ytimg.com/vi/WCUAI85Aw44/hqdefault.jpg",
+      "isPartOf": {
+        "@type": "Course",
+        "name": "CVAT Academy",
+        "url": "https://www.cvat.ai/resources/academy",
+        "provider": {
+          "@id": "https://www.cvat.ai/#organization"
+        }
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Resources",
+          "item": "https://www.cvat.ai/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CVAT Academy",
+          "item": "https://www.cvat.ai/resources/academy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Getting Started with CVAT Online (Part 2)",
+          "item": "https://www.cvat.ai/academy/cvat-overview-tutorial-part-2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Get Actionable Insights into Your Dataset’s Annotation Quality with Quality Requirements",
+  "card_title": "Get Actionable Insights into Your Dataset’s Annotation Quality with Quality Requirements",
+  "html_title": "Get Deeper, More Actionable Insights into Your Dataset’s Annotation Quality with Multiple Quality Requirements | CVAT Changelog",
+  "meta_description": "Evaluate different parts of your dataset against their own acceptance criteria with independent quality requirements. Apply different metrics, thresholds, and comparison rules to specific labels, attributes, annotation types, and data subsets, and evaluate them simultaneously in a single quality report.",
+  "slug": "2026-08-31",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/2026-08-31",
+  "date": "2026-09-02",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/2026-08-31/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/2026-08-31/header.webp",
+  "source": "webflow-migration"
+}

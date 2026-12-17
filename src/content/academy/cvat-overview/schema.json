@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LearningResource",
+      "@id": "https://www.cvat.ai/academy/cvat-overview#lesson",
+      "name": "CVAT UI Overview: Projects, Tasks, Jobs & Roles",
+      "description": "Tour CVAT’s workflow structure (Project → Task → Job) and key sections to manage data, roles, and annotation work.",
+      "url": "https://www.cvat.ai/academy/cvat-overview",
+      "learningResourceType": "Article",
+      "educationalLevel": "Beginner",
+      "isPartOf": {
+        "@type": "Course",
+        "name": "CVAT Academy",
+        "url": "https://www.cvat.ai/resources/academy",
+        "provider": {
+          "@id": "https://www.cvat.ai/#organization"
+        }
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Resources",
+          "item": "https://www.cvat.ai/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CVAT Academy",
+          "item": "https://www.cvat.ai/resources/academy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CVAT UI Overview: Projects, Tasks, Jobs & Roles",
+          "item": "https://www.cvat.ai/academy/cvat-overview"
+        }
+      ]
+    }
+  ]
+}

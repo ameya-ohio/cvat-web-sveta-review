@@ -1,0 +1,40 @@
+{
+  "title": "FERNRIDE accelerates perception model training with CVAT Online's new 3D annotation tools",
+  "html_title": "FERNRIDE accelerates perception model training with CVAT Online's new 3D annotation tools | CVAT Case Studies",
+  "meta_description": "Learn how FERNRIDE improves its autonomous truck vision with CVAT enhanced 3D labeling tools.",
+  "slug": "fernride",
+  "canonical_url": "https://www.cvat.ai/case-study/fernride",
+  "customer": "FERNRIDE",
+  "about": "FERNRIDE is a Munich-based deep-tech company specializing in autonomous, electric trucking solutions, particularly for logistics. It was spun out of the Technical University of Munich (TUM) in 2019 and focuses on \"human-assisted autonomy,\" a hybrid approach where autonomous driving is combined with teleoperation, allowing human operators to remotely control trucks when needed while AI handles routine driving tasks.",
+  "website": "https://www.fernride.com",
+  "headquarters": "Munich, Germany",
+  "flag": "/assets/case-studies/fernride/flag.svg",
+  "industry": [
+    "Autonomous Trucking"
+  ],
+  "use_case": "Automated detection of vehicles, cargo, and barriers in LiDAR point cloud images for autonomous trucking",
+  "stack": [
+    "CVAT Online (Team plan)"
+  ],
+  "logo": "/assets/case-studies/fernride/logo.svg",
+  "conversation": {
+    "name": "Nikita Manovich",
+    "role": "CEO, CVAT",
+    "photo": ""
+  },
+  "quote": {
+    "text": "Working with FERNRIDE showed how deep collaboration with customers can directly shape the evolution of our platform. The 3D features we built together are already making annotation easier and more precise for other teams tackling complex, high-stakes use cases in autonomous driving, robotics, and industrial automation.",
+    "by": "Nikita Manovich",
+    "role": "CEO, CVAT"
+  },
+  "challenge": "FERNRIDE's LiDAR annotation workflow required 3D cuboid labeling capabilities - precise rotation control, exact size input, and orientation indicators - that CVAT did not yet support.",
+  "solution": "CVAT Online developed three targeted 3D cuboid labeling features for FERNRIDE's use case and shipped them to production in five weeks.",
+  "impact": "FERNRIDE's annotation accuracy improved significantly, labeling workflows accelerated by 30%, and point cloud data quality directly strengthened their autonomous trucking perception models.",
+  "categories": [
+    "autonomous-trucking"
+  ],
+  "hero_image": "/assets/case-studies/fernride/header.webp",
+  "hero_width": 772,
+  "hero_height": 436,
+  "source": "webflow-migration"
+}

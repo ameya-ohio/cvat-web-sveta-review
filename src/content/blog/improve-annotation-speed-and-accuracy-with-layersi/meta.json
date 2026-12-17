@@ -1,0 +1,27 @@
+{
+  "title": "Improve Annotation Speed and Accuracy with Layers in CVAT.ai",
+  "html_title": "CVAT Layers Guide | Speed Optimization | CVAT Blog",
+  "meta_description": "Master CVAT's layer system for faster annotation. Learn techniques for efficient workflow organization.",
+  "slug": "improve-annotation-speed-and-accuracy-with-layersi",
+  "path": "/resources/blog/improve-annotation-speed-and-accuracy-with-layersi",
+  "canonical_url": "https://www.cvat.ai/resources/blog/improve-annotation-speed-and-accuracy-with-layersi",
+  "author": "CVAT Team",
+  "publish_date": "2023-08-17",
+  "modified_date": "2025-04-16",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/improve-annotation-speed-and-accuracy-with-layersi/header.jpg",
+  "hero_image_alt": "Improve Annotation Speed and Accuracy with Layers in CVAT.ai",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Improve Annotation Speed and Accuracy with Layers in CVAT.ai",
+      "url": "https://www.cvat.ai/resources/blog/improve-annotation-speed-and-accuracy-with-layersi"
+    }
+  ],
+  "source": "webflow-migration"
+}

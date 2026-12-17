@@ -1,0 +1,19 @@
+{
+  "title": "CVAT On-prem Enterprise Clients Can Now Benefit from Enhanced Security with SAML SSO Integration",
+  "card_title": "CVAT On-prem Enterprise Clients Can Now Benefit from Enhanced Security with SAML SSO Integration",
+  "html_title": "CVAT Enterprise SSO & SAML Setup | CVAT Changelog",
+  "meta_description": "Learn about CVAT's SAML SSO integration for enterprise clients. Enhanced security and streamlined access management.",
+  "slug": "saml-sso-integration-for-cvat-enterprise",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/saml-sso-integration-for-cvat-enterprise",
+  "date": "2024-08-29",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/saml-sso-integration-for-cvat-enterprise/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/saml-sso-integration-for-cvat-enterprise/header.webp",
+  "source": "webflow-migration"
+}

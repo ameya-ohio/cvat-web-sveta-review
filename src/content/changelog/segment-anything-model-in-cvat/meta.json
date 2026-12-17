@@ -1,0 +1,19 @@
+{
+  "title": "Meta's Segment Anything Model is now available in CVAT Community",
+  "card_title": "Meta's Segment Anything Model is now available in CVAT Community",
+  "html_title": "Meta's Segment Anything Model is now available in CVAT Community | CVAT Changelog",
+  "meta_description": "Master Meta's Segment Anything Model in CVAT. Learn to use SAM for efficient and accurate image segmentation.",
+  "slug": "segment-anything-model-in-cvat",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/segment-anything-model-in-cvat",
+  "date": "2023-04-12",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/segment-anything-model-in-cvat/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/segment-anything-model-in-cvat/header.webp",
+  "source": "webflow-migration"
+}

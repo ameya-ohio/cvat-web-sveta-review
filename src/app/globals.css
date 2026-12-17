@@ -1,0 +1,108 @@
+@import "tailwindcss";
+@import "../components/workspace/workspace.css";
+@import "../components/features/features.css";
+@import "../components/nav.css";
+
+@theme {
+  /* Header band behind article pages (blog, changelog); the nav takes it on until scroll. */
+  --color-sand: #f5f4f1;
+  --color-surface: #1a1a1a;
+  --color-ink: #f2f2f2;
+  --color-ink-soft: #242424;
+  --color-paper: #f3f3f3;
+  --color-orange: #ff7300;
+  --color-orange-deep: #cb5501;
+  --color-amber: #ffa800;
+  --font-sans: var(--font-sora), "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --color-raised: #141414;
+  --color-line: #232323;
+  --color-ink-muted: #9a9a9a;
+  --color-ink-faint: #555555;
+  --ease-out-expo: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Creative colour system (docs/brand/creative-color-system.html): gradients and brand moments only.
+     One family leads a surface; bridges pass between Peach and Ocean. No red. */
+  --color-ember-50: #f4e4c4;
+  --color-ember-100: #f6d491;
+  --color-ember-200: #f8bd5c;
+  --color-ember-300: #f9a03c;
+  --color-ember-400: #f5792c;
+  --color-ember-500: #ff7300;
+  --color-ember-600: #e65a0a;
+  --color-ember-700: #cb5501;
+  --color-peach-50: #fbe7d8;
+  --color-peach-100: #f8c9a6;
+  --color-peach-200: #f9b98d;
+  --color-peach-300: #f8a86d;
+  --color-peach-400: #f68b5b;
+  --color-peach-500: #e07a4e;
+  --color-peach-600: #c17956;
+  --color-peach-700: #8f4e33;
+  --color-ocean-50: #e3e9f4;
+  --color-ocean-100: #bac7dd;
+  --color-ocean-200: #798ebf;
+  --color-ocean-300: #2248bd;
+  --color-ocean-400: #1838ab;
+  --color-ocean-500: #143099;
+  --color-ocean-600: #10267e;
+  --color-ocean-700: #0b1a57;
+  --color-bridge-rose: #c99a8e;
+  --color-bridge-mauve: #a88aa3;
+  --color-bridge-dusk: #8a8db7;
+  /* content is capped at 1640px and centered, so side margins grow on wide screens (140px at 1920) */
+  --spacing-gutter: max(clamp(24px, 5vw, 72px), calc((100vw - 1640px) / 2));
+}
+
+/* Type scale: one H1 size and one H2 size for the whole page. */
+@utility text-h1 {
+  font-size: clamp(40px, 5vw, 72px);
+  line-height: 1.02;
+  font-weight: 600;
+  letter-spacing: -0.035em;
+}
+@utility text-h2 {
+  font-size: clamp(28px, 2.8vw, 40px);
+  line-height: 1.1;
+  font-weight: 600;
+  letter-spacing: -0.03em;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #fff;
+  color: var(--color-surface);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes drift {
+  from { transform: scale(1.04) translateX(-1.2%); }
+  to   { transform: scale(1.1) translateX(1.2%); }
+}
+@keyframes pulse-dot {
+  0%, 100% { opacity: 0.5; }
+  50% { opacity: 1; }
+}
+/* Skeleton joints popping in on the annotation demo */
+/* Annotation layers fading in on the annotation demo */
+@keyframes layer-in {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+@keyframes line-draw {
+  to { stroke-dashoffset: 0; }
+}
+@keyframes strip {
+  to { transform: translateX(-50%); }
+}
+@keyframes joint-pop {
+  from { opacity: 0; transform: scale(0.2); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  html { scroll-behavior: auto; }
+}

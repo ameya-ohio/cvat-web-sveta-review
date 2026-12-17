@@ -1,0 +1,27 @@
+{
+  "title": "The Critical Role of Data Annotation for Autonomous Vehicles",
+  "html_title": "The Critical Role of Data Annotation for Autonomous Vehicles | CVAT Blog",
+  "meta_description": "Annotation plays a critical yet often overlooked role in the success of autonomous vehicles. It gives them the structured understanding they need to interpret every lane line, pedestrian, and unpredictable moment on the road. Read on to learn more.",
+  "slug": "data-annotation-for-autonomous-vehicles",
+  "path": "/resources/blog/data-annotation-for-autonomous-vehicles",
+  "canonical_url": "https://www.cvat.ai/resources/blog/data-annotation-for-autonomous-vehicles",
+  "author": "CVAT Team",
+  "publish_date": "2025-12-10",
+  "modified_date": "2026-03-05",
+  "category": "Industry Insights",
+  "hero_image": "/assets/blog/data-annotation-for-autonomous-vehicles/header.webp",
+  "hero_image_alt": "The Critical Role of Data Annotation for Autonomous Vehicles",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Industry Insights",
+      "url": "https://www.cvat.ai/resources/blog-category/industry-insights-reviews"
+    },
+    {
+      "name": "The Critical Role of Data Annotation for Autonomous Vehicles",
+      "url": "https://www.cvat.ai/resources/blog/data-annotation-for-autonomous-vehicles"
+    }
+  ],
+  "source": "webflow-migration"
+}

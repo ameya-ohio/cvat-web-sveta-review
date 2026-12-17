@@ -1,0 +1,16 @@
+{
+  "title": "What “Good Labels” Look Like",
+  "html_title": "What “Good Labels” Look Like | CVAT Academy",
+  "meta_description": "Learn what good annotations look like in practice. This video covers quality principles, consistency, and the errors that hurt model performance.",
+  "slug": "what-makes-a-good-annotation",
+  "canonical_url": "https://www.cvat.ai/academy/what-makes-a-good-annotation",
+  "lecture": 15,
+  "lecture_title": "Annotation Quality: What “Good Labels” Look Like",
+  "order": 39,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/y55KPCEBUhY?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/what-makes-a-good-annotation/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

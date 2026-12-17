@@ -1,0 +1,73 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/blog/automated-data-labeling-guide#article",
+      "headline": "Automated Data Labeling: What It Is and When to Use It",
+      "description": "Manual labeling slows down ML pipelines. This guide breaks down four ways to automate annotation in CVAT so you can label faster without sacrificing quality.",
+      "url": "https://www.cvat.ai/resources/blog/automated-data-labeling-guide",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/blog/automated-data-labeling-guide"
+      },
+      "datePublished": "2026-05-08",
+      "dateModified": "2026-05-13",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://www.cvat.ai/assets/blog/automated-data-labeling-guide/header.webp",
+        "width": 1158,
+        "height": 654
+      },
+      "articleSection": "Annotation 101",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.cvat.ai/#organization",
+      "name": "CVAT.ai",
+      "url": "https://www.cvat.ai",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cdn.prod.website-files.com/62bebfb83044de7f13ae257e/62da63fa754c76da0eb091f5_Icon%20-%20Arrow%20Bright.png",
+        "width": 256,
+        "height": 256
+      },
+      "sameAs": [
+        "https://www.linkedin.com/company/cvat-ai/",
+        "https://github.com/cvat-ai/cvat",
+        "https://www.youtube.com/channel/UCV3qghS05GjAI714ID97IuA",
+        "https://www.facebook.com/cvat.corp/"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://www.cvat.ai/resources/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Automated Data Labeling: What It Is and When to Use It",
+          "item": "https://www.cvat.ai/resources/blog/automated-data-labeling-guide"
+        }
+      ]
+    }
+  ]
+}

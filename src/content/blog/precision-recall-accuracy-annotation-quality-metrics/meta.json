@@ -1,0 +1,26 @@
+{
+  "title": "Is Your Training Data Trustworthy? How to Use Precision & Recall for Annotation QA",
+  "html_title": "Why Precision, Recall, & Accuracy Are Key Annotation Quality Metrics | CVAT Blog",
+  "meta_description": "Why precision, recall, & accuracy are key annotation quality metrics. Discover how QA helps evaluate and improve the quality of labeled data in AI projects.",
+  "slug": "precision-recall-accuracy-annotation-quality-metrics",
+  "path": "/resources/blog/precision-recall-accuracy-annotation-quality-metrics",
+  "canonical_url": "https://www.cvat.ai/resources/blog/precision-recall-accuracy-annotation-quality-metrics",
+  "author": "CVAT Team",
+  "publish_date": "2025-09-12",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/precision-recall-accuracy-annotation-quality-metrics/header.webp",
+  "hero_image_alt": "Is Your Training Data Trustworthy? How to Use Precision & Recall for Annotation QA",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "Is Your Training Data Trustworthy? How to Use Precision & Recall for Annotation QA",
+      "url": "https://www.cvat.ai/resources/blog/precision-recall-accuracy-annotation-quality-metrics"
+    }
+  ],
+  "source": "webflow-migration"
+}

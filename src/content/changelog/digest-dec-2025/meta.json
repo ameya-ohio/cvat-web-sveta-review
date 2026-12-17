@@ -1,0 +1,17 @@
+{
+  "title": "CVAT Digest, 2025 Wrap Up: The Biggest Product Releases and Milestones of the Year",
+  "card_title": "CVAT Digest, 2025 Wrap Up: The Biggest Product Releases and Milestones of the Year",
+  "html_title": "CVAT Digest, 2025 Wrap‑Up: The Biggest Product Releases and Milestones of the Year | CVAT Changelog",
+  "meta_description": "From agentic automation to faster video tracking, stronger QA, better analytics, safer API access, and smoother 3D workflows—here’s everything we shipped in 2025.",
+  "slug": "digest-dec-2025",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/digest-dec-2025",
+  "date": "2025-12-23",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/digest-dec-2025/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/digest-dec-2025/header.webp",
+  "source": "webflow-migration"
+}

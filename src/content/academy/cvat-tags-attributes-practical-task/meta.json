@@ -1,0 +1,16 @@
+{
+  "title": "Tags & Attributes in CVAT (Practical Task)",
+  "html_title": "Tags & Attributes in CVAT (Practical Task) | CVAT Academy",
+  "meta_description": "Hands-on task: add tags and attributes in CVAT to improve dataset structure and reduce ambiguity for downstream ML.",
+  "slug": "cvat-tags-attributes-practical-task",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-tags-attributes-practical-task",
+  "lecture": 9,
+  "lecture_title": "Tags & Attributes in CVAT",
+  "order": 22,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/YzoPM5ycItw?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-tags-attributes-practical-task/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

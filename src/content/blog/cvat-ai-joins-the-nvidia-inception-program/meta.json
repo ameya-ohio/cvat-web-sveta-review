@@ -1,0 +1,27 @@
+{
+  "title": "CVAT joins the NVIDIA Inception program!",
+  "html_title": "CVAT Joins NVIDIA Inception | Partnership News | CVAT Blog",
+  "meta_description": "Explore CVAT's NVIDIA Inception partnership benefits. Learn about new AI-powered features and development opportunities for users.",
+  "slug": "cvat-ai-joins-the-nvidia-inception-program",
+  "path": "/resources/blog/cvat-ai-joins-the-nvidia-inception-program",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-ai-joins-the-nvidia-inception-program",
+  "author": "CVAT Team",
+  "publish_date": "2023-06-29",
+  "modified_date": "2025-08-25",
+  "category": "Company News",
+  "hero_image": "/assets/blog/cvat-ai-joins-the-nvidia-inception-program/header.webp",
+  "hero_image_alt": "CVAT joins the NVIDIA Inception program!",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Company News",
+      "url": "https://www.cvat.ai/resources/blog-category/company-news"
+    },
+    {
+      "name": "CVAT joins the NVIDIA Inception program!",
+      "url": "https://www.cvat.ai/resources/blog/cvat-ai-joins-the-nvidia-inception-program"
+    }
+  ],
+  "source": "webflow-migration"
+}

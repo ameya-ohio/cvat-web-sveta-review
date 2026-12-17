@@ -1,0 +1,15 @@
+{
+  "title": "Polygon & Polyline Annotation in CVAT",
+  "html_title": "Polygon & Polyline Annotation in CVAT | CVAT Academy",
+  "meta_description": "Use polygons and polylines to outline objects precisely in CVAT. Learn when to choose each tool and label clean edges.",
+  "slug": "polygon-and-polyline-annotation",
+  "canonical_url": "https://www.cvat.ai/academy/polygon-and-polyline-annotation",
+  "lecture": 6,
+  "lecture_title": "Polygons & Polylines in CVAT",
+  "order": 10,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/polygon-and-polyline-annotation/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

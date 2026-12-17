@@ -1,0 +1,17 @@
+{
+  "title": "Product Roundup 26.Q2.1",
+  "card_title": "Product Roundup 26.Q2.1",
+  "html_title": "CVAT Digest, April 2026 | CVAT Changelog",
+  "meta_description": "Welcome to the April edition of the CVAT Digest. This month, we focused on practical updates that make annotation faster, cloud-backed storage workflows easier to manage, and everyday UI interactions smoother.",
+  "slug": "product-roundup-26-q2-1",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q2-1",
+  "date": "2026-04-30",
+  "category": "Monthly Digest",
+  "category_slug": "digest",
+  "available_in": [],
+  "hero_image": "/assets/changelog/product-roundup-26-q2-1/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/product-roundup-26-q2-1/header.webp",
+  "source": "webflow-migration"
+}

@@ -1,0 +1,17 @@
+{
+  "title": "Introducing Personal Access Tokens: A More Secure Way to Work with CVAT API",
+  "card_title": "Introducing Personal Access Tokens: A More Secure Way to Work with CVAT API",
+  "html_title": "Introducing Personal Access Tokens: A More Secure Way to Work with CVAT API | CVAT Changelog",
+  "meta_description": "We're excited to announce Personal Access Tokens (PATs), a new and improved authentication method for CVAT's API, SDK, and CLI. If you're building integrations, running automated scripts, or working with CVAT programmatically, this feature is designed to make your workflow more secure and convenient.",
+  "slug": "personal-access-tokens",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/personal-access-tokens",
+  "date": "2025-11-25",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [],
+  "hero_image": "/assets/changelog/personal-access-tokens/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/personal-access-tokens/header.webp",
+  "source": "webflow-migration"
+}

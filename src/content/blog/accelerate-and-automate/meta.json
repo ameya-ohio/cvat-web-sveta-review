@@ -1,0 +1,27 @@
+{
+  "title": "Annotating Smarter: Interpolation and Polygons in Practice",
+  "html_title": "Annotating Smarter: Interpolation and Polygons in Practice | CVAT Blog",
+  "meta_description": "Learn how to speed up data annotation using interpolation mode and polygon tools in CVAT. Boost efficiency and accuracy with these two practical techniques.",
+  "slug": "accelerate-and-automate",
+  "path": "/resources/blog/accelerate-and-automate",
+  "canonical_url": "https://www.cvat.ai/resources/blog/accelerate-and-automate",
+  "author": "CVAT Team",
+  "publish_date": "2023-01-24",
+  "modified_date": "2026-04-10",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/accelerate-and-automate/header.webp",
+  "hero_image_alt": "Annotating Smarter: Interpolation and Polygons in Practice",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Annotating Smarter: Interpolation and Polygons in Practice",
+      "url": "https://www.cvat.ai/resources/blog/accelerate-and-automate"
+    }
+  ],
+  "source": "webflow-migration"
+}

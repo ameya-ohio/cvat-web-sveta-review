@@ -1,0 +1,16 @@
+{
+  "title": "Getting Started with CVAT Online (Part 2)",
+  "html_title": "Introduction to CVAT Data Annotation Platform (Part 2) | CVAT Academy",
+  "meta_description": "In this video, we’ll explore key workspace and player settings, main menu actions and navigation bar controls, sidebar tools for annotation and editing, object list, issues panel, and label settings, appearance customization and additional view options.",
+  "slug": "cvat-overview-tutorial-part-2",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-overview-tutorial-part-2",
+  "lecture": 4,
+  "lecture_title": "Getting Started with CVAT",
+  "order": 6,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/WCUAI85Aw44?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-overview-tutorial-part-2/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

@@ -1,0 +1,20 @@
+{
+  "title": "Preload job data for smoother and faster frame navigation",
+  "card_title": "Preload job data for smoother and faster frame navigation",
+  "html_title": "Preload job data for smoother and faster frame navigation | CVAT Changelog",
+  "meta_description": "If you work with large video or image datasets with hundreds or thousands frames per job, this often means waiting for the next chunk of frames to load when you scrub the timeline or jump between frames. Preload data fixes that by loading all the job chunks in the background, making frame navigation faster and smoother during annotation or review.",
+  "slug": "data-preload",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/data-preload",
+  "date": "2026-02-04",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/data-preload/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/data-preload/header.webp",
+  "source": "webflow-migration"
+}

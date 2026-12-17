@@ -1,0 +1,27 @@
+{
+  "title": "Using CVAT CLI",
+  "html_title": "CVAT CLI Tutorial | Command Line Guide | CVAT Blog",
+  "meta_description": "Master CVAT's command-line interface. Learn essential commands for efficient annotation management.",
+  "slug": "using-cvat-cli",
+  "path": "/resources/blog/using-cvat-cli",
+  "canonical_url": "https://www.cvat.ai/resources/blog/using-cvat-cli",
+  "author": "CVAT Team",
+  "publish_date": "2023-01-19",
+  "modified_date": "2026-04-10",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/using-cvat-cli/header.jpg",
+  "hero_image_alt": "Using CVAT CLI",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Using CVAT CLI",
+      "url": "https://www.cvat.ai/resources/blog/using-cvat-cli"
+    }
+  ],
+  "source": "webflow-migration"
+}

@@ -1,0 +1,16 @@
+{
+  "title": "Points & Skeleton in CVAT (Overview)",
+  "html_title": "Points & Skeleton in CVAT (Overview) | CVAT Academy",
+  "meta_description": "Video overview of keypoints and skeleton annotation in CVAT: setup, labeling logic, and common pose-estimation patterns.",
+  "slug": "cvat-points-and-skeleton-overview",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-points-and-skeleton-overview",
+  "lecture": 8,
+  "lecture_title": "Keypoints & Skeletons in CVAT",
+  "order": 17,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/f_gWs0SP-uE?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-points-and-skeleton-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

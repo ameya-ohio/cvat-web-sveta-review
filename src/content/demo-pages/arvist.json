@@ -1,0 +1,74 @@
+{
+  "slug": "arvist",
+  "company": "Arvist",
+  "prospect": {
+    "name": "",
+    "title": ""
+  },
+  "rep": {
+    "name": "Morgan Schneider",
+    "title": "Account Executive, CVAT",
+    "bookingUrl": "https://meetings.hubspot.com/morgan441"
+  },
+  "selfServe": true,
+  "hero": {
+    "title": "Better training data for Arvist warehouse vision AI",
+    "description": "Label security camera video and dock images of pallets, packages, damage, people and forklifts in one place, then export clean datasets to train the models behind Arvist's quality control and safety products."
+  },
+  "whyNow": {
+    "title": "Why this matters for Arvist now",
+    "description": "Arvist is building more warehouse quality control and safety features. Each one depends on video from existing cameras being labeled consistently.",
+    "signals": [
+      {
+        "title": "Warehouse quality control with Made4net",
+        "line": "In a Made4net Partner Perspective interview, Arvist's CEO said that Arvist AI uses computer vision technology to monitor products throughout the fulfillment process. Tracking products through each step depends on labeled video of goods, labels and shipments, and CVAT is built for that video labeling.",
+        "source": {
+          "name": "Made4net",
+          "date": "Sep 26, 2026",
+          "url": "https://made4net.com/knowledge-center/partner-perspective-arvist/"
+        }
+      },
+      {
+        "title": "Opened an AI Experience Center",
+        "line": "Arvist announced the opening of its Experience Center in Woodridge, Illinois to show AI quality control and how it cuts OS&D claims. Damage and shortage detection depends on labeled images of real loads, and CVAT can help label those images faster with AI and check the labels with QA.",
+        "source": {
+          "name": "EIN Presswire",
+          "date": "Nov 12, 2025",
+          "url": "https://www.einpresswire.com/article/866341771/arvist-opens-first-of-its-kind-ai-experience-center-for-warehouse-quality-control-in-chicago"
+        }
+      },
+      {
+        "title": "Camera-agnostic shipment inspection",
+        "line": "Arvist's solution is camera-agnostic, working with any existing security camera system or mobile device, and scales effortlessly across multiple warehousing sites. Footage from many cameras and sites varies a lot, so the training data has to cover that range. CVAT keeps that data and its labels in one place.",
+        "source": {
+          "name": "Fulfill.com",
+          "date": "Jul 24, 2026",
+          "url": "https://www.fulfill.com/partners/arvist"
+        }
+      }
+    ]
+  },
+  "demo": {
+    "scenario": "package-inspection",
+    "title": "See it on a package damage dataset",
+    "description": "Overhead camera frames of boxes, cartons and pouches go from AI-assisted labeling with SAM 3 through a Ground Truth quality check that catches a missed crushed corner, to a training-ready export."
+  },
+  "help": {
+    "title": "How CVAT fits Arvist's data",
+    "description": "Arvist's models learn from footage of docks, aisles and shipments. CVAT turns that footage into reliable training sets.",
+    "points": [
+      {
+        "title": "Video from existing cameras",
+        "body": "Load clips from dock and aisle security cameras and track pallets, packages, forklifts and people across frames. You draw a box once and it carries through the clip, so you do not have to redraw it on every frame."
+      },
+      {
+        "title": "Damage and compliance labels you can trust",
+        "body": "Use SAM 3 to draft masks around crushed boxes, torn wrap and wrong labels. Then score annotators against Ground Truth so every site's damage classes mean the same thing."
+      },
+      {
+        "title": "Exports and extra hands",
+        "body": "Export to the training format your models use. When a new site or a new product needs a large batch labeled quickly, the CVAT Labeling team can take on the work."
+      }
+    ]
+  }
+}

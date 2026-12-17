@@ -1,0 +1,74 @@
+{
+  "slug": "carbon-robotics",
+  "company": "Carbon Robotics",
+  "prospect": {
+    "name": "",
+    "title": ""
+  },
+  "rep": {
+    "name": "Landen Collins",
+    "title": "Account Executive, CVAT",
+    "bookingUrl": "https://meetings.hubspot.com/landen3"
+  },
+  "selfServe": true,
+  "hero": {
+    "title": "Better plant and field training data for Carbon Robotics",
+    "description": "Carbon Robotics can label crop, weed and field images, video and 3D scans from LaserWeeders and autonomous tractors in one place, then export them straight into the training pipeline for Carbon AI."
+  },
+  "whyNow": {
+    "title": "Why this matters for Carbon Robotics now",
+    "description": "Carbon Robotics is expanding its plant-detection AI and its tractor autonomy at the same time. Both depend on large amounts of accurately labeled field data that keeps growing.",
+    "signals": [
+      {
+        "title": "Large Plant Model for weeds",
+        "line": "The Large Plant Model was trained on over 150 million plant images and helps tell apart weeds that look almost identical to crops. Adding new crops and field conditions means more labeled images with clear plant-versus-weed boundaries, and CVAT handles that with SAM 3 pre-labeling and Ground Truth QA.",
+        "source": {
+          "name": "Built In",
+          "date": "Jul 7, 2026",
+          "url": "https://builtin.com/articles/how-carbon-robotics-uses-ai-help-farmers-reduce-costs-and-increase-yields"
+        }
+      },
+      {
+        "title": "Carbon Autonomy Ready program",
+        "line": "Carbon Robotics is opening its autonomy platform to implement makers, starting with a Great Plains machine fitted with sensors and a Carbon implement kit. Each new implement adds camera and sensor data that has to be labeled, and CVAT can annotate video and 3D point clouds for perception training.",
+        "source": {
+          "name": "iGrow News",
+          "date": "Sep 1, 2026",
+          "url": "https://igrownews.com/carbon-robotics-latest-news/"
+        }
+      },
+      {
+        "title": "Scaling weeding, autonomy, new machine",
+        "line": "Carbon Robotics is scaling laser weeding and tractor autonomy and is building a new, unannounced ag robotics machine. A new machine usually needs new datasets, and CVAT Labeling can add trained annotators when internal teams are at capacity.",
+        "source": {
+          "name": "AgFunder News",
+          "date": "Aug 31, 2026",
+          "url": "https://agfundernews.com/%F0%9F%8E%A5-carbon-robotics-100m-revenue-new-machine-and-a-path-to-ipo"
+        }
+      }
+    ]
+  },
+  "demo": {
+    "scenario": "weed-detection",
+    "title": "See it on a crop and weed dataset",
+    "description": "Raw sprayer-camera frames of crop rows go from AI-assisted labeling with SAM 3 through a Ground Truth quality check to a training-ready export."
+  },
+  "help": {
+    "title": "How CVAT fits Carbon Robotics data",
+    "description": "One platform for the plant images behind the LaserWeeder and the sensor data behind Carbon Autonomy.",
+    "points": [
+      {
+        "title": "Faster plant and weed labels",
+        "body": "SAM 3 drafts masks for crops and weeds in LaserWeeder frames. Annotators fix the hard cases, like weeds that look close to the crop, instead of drawing every plant by hand."
+      },
+      {
+        "title": "Video and 3D for autonomy",
+        "body": "Label tractor camera video and point clouds for obstacles, rows and implements in the same tool. That makes it easier to add each new Autonomy Ready implement."
+      },
+      {
+        "title": "Measured quality at scale",
+        "body": "Ground Truth scoring checks annotator accuracy on every new crop or region. Exports go out in the format your training code already reads, and CVAT Labeling can take on extra volume."
+      }
+    ]
+  }
+}

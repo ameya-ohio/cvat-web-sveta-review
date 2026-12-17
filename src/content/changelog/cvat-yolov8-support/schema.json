@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/cvat-yolov8-support#article",
+      "headline": "CVAT Adds YOLOv8 Format Support for Seamless Dataset Import and Export",
+      "description": "Learn to use CVAT with YOLOv8 models. Complete guide to annotation, training, and model integration for object detection.",
+      "url": "https://www.cvat.ai/resources/changelog/cvat-yolov8-support",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/cvat-yolov8-support"
+      },
+      "datePublished": "2024-09-17",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/cvat-yolov8-support/header.webp",
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CVAT Adds YOLOv8 Format Support for Seamless Dataset Import and Export",
+          "item": "https://www.cvat.ai/resources/changelog/cvat-yolov8-support"
+        }
+      ]
+    }
+  ]
+}

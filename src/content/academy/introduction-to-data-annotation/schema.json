@@ -1,0 +1,46 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "LearningResource",
+      "@id": "https://www.cvat.ai/academy/introduction-to-data-annotation#lesson",
+      "name": "What is Data Annotation? Definition, Use Cases, and Roles",
+      "description": "Data annotation is the process of structuring information so that a computer can \"understand\" it. It is the foundation for training machine learning models and artificial intelligence (AI) systems. Without properly annotated data, it is impossible to build a high-quality model.",
+      "url": "https://www.cvat.ai/academy/introduction-to-data-annotation",
+      "learningResourceType": "Article",
+      "educationalLevel": "Beginner",
+      "isPartOf": {
+        "@type": "Course",
+        "name": "CVAT Academy",
+        "url": "https://www.cvat.ai/resources/academy",
+        "provider": {
+          "@id": "https://www.cvat.ai/#organization"
+        }
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Resources",
+          "item": "https://www.cvat.ai/resources"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "CVAT Academy",
+          "item": "https://www.cvat.ai/resources/academy"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "What is Data Annotation? Definition, Use Cases, and Roles",
+          "item": "https://www.cvat.ai/academy/introduction-to-data-annotation"
+        }
+      ]
+    }
+  ]
+}

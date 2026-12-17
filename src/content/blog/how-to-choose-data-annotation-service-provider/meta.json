@@ -1,0 +1,26 @@
+{
+  "title": "How to Choose a Data Annotation Service Provider (and Not Regret It)",
+  "html_title": "How to Choose a Data Annotation Service Provider | CVAT Blog",
+  "meta_description": "Choosing the right data annotation service can make or break your AI project. Learn what to consider for a successful and secure partnership.",
+  "slug": "how-to-choose-data-annotation-service-provider",
+  "path": "/resources/blog/how-to-choose-data-annotation-service-provider",
+  "canonical_url": "https://www.cvat.ai/resources/blog/how-to-choose-data-annotation-service-provider",
+  "author": "CVAT Team",
+  "publish_date": "2026-04-29",
+  "category": "Annotation Economics",
+  "hero_image": "/assets/blog/how-to-choose-data-annotation-service-provider/header.webp",
+  "hero_image_alt": "How to Choose a Data Annotation Service Provider (and Not Regret It)",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation Economics",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-economics"
+    },
+    {
+      "name": "How to Choose a Data Annotation Service Provider (and Not Regret It)",
+      "url": "https://www.cvat.ai/resources/blog/how-to-choose-data-annotation-service-provider"
+    }
+  ],
+  "source": "webflow-migration"
+}

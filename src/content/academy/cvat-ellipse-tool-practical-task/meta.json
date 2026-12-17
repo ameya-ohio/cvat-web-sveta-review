@@ -1,0 +1,16 @@
+{
+  "title": "Ellipse Tool in CVAT (Practical Task)",
+  "html_title": "Ellipse Tool in CVAT (Practical Task) | CVAT Academy",
+  "meta_description": "Follow a practical Ellipse tool exercise in CVAT to improve accuracy on circular/oval objects and tricky boundaries.",
+  "slug": "cvat-ellipse-tool-practical-task",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-ellipse-tool-practical-task",
+  "lecture": 11,
+  "lecture_title": "Ellipse Tool in CVAT",
+  "order": 29,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/t0FFj9j85Wo?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-ellipse-tool-practical-task/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

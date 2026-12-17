@@ -1,0 +1,15 @@
+{
+  "title": "Annotation with Tags: Instant Image Classification",
+  "html_title": "Tags in Data Annotation: Frame-Level Metadata for Image Classification | CVAT Academy",
+  "meta_description": "Add tags that apply to the whole image or frame (scene type, conditions, metadata). Learn when tags beat shapes.",
+  "slug": "tags-annotation",
+  "canonical_url": "https://www.cvat.ai/academy/tags-annotation",
+  "lecture": 9,
+  "lecture_title": "Tags & Attributes in CVAT",
+  "order": 20,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/tags-annotation/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

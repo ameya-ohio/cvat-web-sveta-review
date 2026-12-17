@@ -1,0 +1,20 @@
+{
+  "title": "Boost Your Annotation Accuracy with CVAT Immediate Job Feedback",
+  "card_title": "Boost Your Annotation Accuracy with CVAT Immediate Job Feedback",
+  "html_title": "Boost Your Annotation Accuracy with CVAT Immediate Job Feedback | CVAT Changelog",
+  "meta_description": "We're thrilled to introduce Immediate Job Feedback—a powerful new feature in CVAT that takes annotation quality to the next level. Immediate Job Feedback provides annotators with real-time quality insights right after completing a job, helping ensure every annotation meets your project quality standards.",
+  "slug": "immediate-job-feedback",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/immediate-job-feedback",
+  "date": "2025-05-08",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/immediate-job-feedback/header.png",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/immediate-job-feedback/header.png",
+  "source": "webflow-migration"
+}

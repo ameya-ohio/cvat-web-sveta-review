@@ -1,0 +1,20 @@
+{
+  "title": "Segment Anything Model 3 in CVAT, Part 2: Use Labels as Text Prompts for Automated Image Segmentation",
+  "card_title": "Segment Anything Model 3 in CVAT, Part 2: Use Labels as Text Prompts for Automated Image Segmentation",
+  "html_title": "SAM 3 in CVAT, Part 2: Label-Based Text Prompts for Faster Automatic Segmentation | CVAT Changelog",
+  "meta_description": "Use SAM 3 in CVAT with label-based text prompts to pre-label repeated objects in image segmentation tasks. Choose a label, click one example, and review matched results.",
+  "slug": "sam3-text-prompts",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/sam3-text-prompts",
+  "date": "2026-03-26",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/sam3-text-prompts/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/sam3-text-prompts/header.webp",
+  "source": "webflow-migration"
+}

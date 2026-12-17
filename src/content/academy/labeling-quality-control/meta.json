@@ -1,0 +1,15 @@
+{
+  "title": "Quality Control for Annotation: Reviews, Checks, and Workflow Tips",
+  "html_title": "Quality Control in Data Annotation: Methods & Checks in CVAT | CVAT Academy",
+  "meta_description": "Practical quality control for annotation at scale: common mistakes, review approaches, and process tips for reliability.",
+  "slug": "labeling-quality-control",
+  "canonical_url": "https://www.cvat.ai/academy/labeling-quality-control",
+  "lecture": 16,
+  "lecture_title": "Quality Control Methods for Annotation in CVAT",
+  "order": 40,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/labeling-quality-control/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

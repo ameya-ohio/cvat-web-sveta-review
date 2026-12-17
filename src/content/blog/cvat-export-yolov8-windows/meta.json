@@ -1,0 +1,27 @@
+{
+  "title": "CVAT.AI: Exporting Annotations from CVAT to YOLOv8 Format on Windows",
+  "html_title": "CVAT to YOLOv8 Guide | Export Tutorial | CVAT Blog",
+  "meta_description": "Learn to export CVAT annotations to YOLOv8 format. Step-by-step guide for seamless integration with YOLOv8 object detection models.",
+  "slug": "cvat-export-yolov8-windows",
+  "path": "/resources/blog/cvat-export-yolov8-windows",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-export-yolov8-windows",
+  "author": "CVAT Team",
+  "publish_date": "2024-03-28",
+  "modified_date": "2026-04-10",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/cvat-export-yolov8-windows/header.jpg",
+  "hero_image_alt": "CVAT.AI: Exporting Annotations from CVAT to YOLOv8 Format on Windows",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "CVAT.AI: Exporting Annotations from CVAT to YOLOv8 Format on Windows",
+      "url": "https://www.cvat.ai/resources/blog/cvat-export-yolov8-windows"
+    }
+  ],
+  "source": "webflow-migration"
+}

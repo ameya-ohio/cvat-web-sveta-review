@@ -1,0 +1,27 @@
+{
+  "title": "CVAT vs. Clarifai: Which Data Annotation Service Is Right for You?",
+  "html_title": "CVAT vs Clarifai 2024 Platform Comparison | CVAT Blog",
+  "meta_description": "Compare CVAT and Clarifai features, pricing, and capabilities. Choose the right platform for your computer vision projects.",
+  "slug": "cvat-vs-clarifai-which-data-annotation-service-is-right-for-you",
+  "path": "/resources/blog/cvat-vs-clarifai-which-data-annotation-service-is-right-for-you",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-vs-clarifai-which-data-annotation-service-is-right-for-you",
+  "author": "CVAT Team",
+  "publish_date": "2024-10-08",
+  "modified_date": "2026-03-05",
+  "category": "Industry Insights",
+  "hero_image": "/assets/blog/cvat-vs-clarifai-which-data-annotation-service-is-right-for-you/header.webp",
+  "hero_image_alt": "CVAT vs. Clarifai: Which Data Annotation Service Is Right for You?",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Industry Insights",
+      "url": "https://www.cvat.ai/resources/blog-category/industry-insights-reviews"
+    },
+    {
+      "name": "CVAT vs. Clarifai: Which Data Annotation Service Is Right for You?",
+      "url": "https://www.cvat.ai/resources/blog/cvat-vs-clarifai-which-data-annotation-service-is-right-for-you"
+    }
+  ],
+  "source": "webflow-migration"
+}

@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/ultralytics-yolo-agentic-labeling#article",
+      "headline": "CVAT Integrates Ultralytics YOLO Models, Unlocking Scalable Auto-Annotation for ML Teams",
+      "description": "We're excited to announce our new integration with Ultralytics YOLO via the CVAT AI annotation agent. With this new integration, you can use native Ultralytics models (YOLOv5, YOLOv8, YOLO11) and third-party YOLO models with Ultralytics compatibility (YOLOv7, YOLOv10, etc.) for automatic image or video annotation.",
+      "url": "https://www.cvat.ai/resources/changelog/ultralytics-yolo-agentic-labeling",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/ultralytics-yolo-agentic-labeling"
+      },
+      "datePublished": "2025-10-23",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/ultralytics-yolo-agentic-labeling/header.webp",
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CVAT Integrates Ultralytics YOLO Models, Unlocking Scalable Auto-Annotation for ML Teams",
+          "item": "https://www.cvat.ai/resources/changelog/ultralytics-yolo-agentic-labeling"
+        }
+      ]
+    }
+  ]
+}

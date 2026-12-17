@@ -1,0 +1,1554 @@
+{
+  "path": "/annotation-services",
+  "html_title": "Professional Data Annotation & Labeling Services | CVAT",
+  "meta_description": "Accelerate your AI projects with CVAT's professional data annotation services. Trusted by teams for high-quality and fast labeling of image, video, and 3D datasets.",
+  "canonical_url": "https://www.cvat.ai/annotation-services",
+  "og_image": "/assets/pages/annotation-services/cvat.webp",
+  "sections": [
+    {
+      "tone": "gray",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "CVAT LABELING SERVICES"
+        },
+        {
+          "t": "h",
+          "level": 1,
+          "text": "Professional Data Labeling Services for AI and Machine Learning Teams"
+        },
+        {
+          "t": "p",
+          "md": "Fast-track your AI product development with high-quality training data, labeled by the CVAT annotation experts.",
+          "lead": true
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Get a quote",
+              "href": "/sales#services"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "md": "We label core vision formats and beyond:"
+        },
+        {
+          "t": "p",
+          "md": "IMAGES"
+        },
+        {
+          "t": "p",
+          "md": "Videos"
+        },
+        {
+          "t": "p",
+          "md": "3D point clouds"
+        },
+        {
+          "t": "p",
+          "md": "Audio"
+        },
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/frame-1036.webp",
+              "alt": "",
+              "icon": false,
+              "w": 478,
+              "h": 385
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/frame-12246-1.webp",
+              "alt": "",
+              "icon": false,
+              "w": 474,
+              "h": 712
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/frame-12332.webp",
+              "alt": "",
+              "icon": false,
+              "w": 700,
+              "h": 646
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/untitled.webp",
+              "alt": "",
+              "icon": false,
+              "w": 476,
+              "h": 386
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/group-12089-1.webp",
+              "alt": "",
+              "icon": false,
+              "w": 478,
+              "h": 712
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/group-1-2-1.webp",
+              "alt": "",
+              "icon": false,
+              "w": 700,
+              "h": 646
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-fernride-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/vimaan-1.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-kombai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/gendo-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-epam-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-purdue-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-vivint-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-diligent-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-dragonflyai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-arboair-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-mir-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-tbmaestro-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-tecnalia-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/annotation-services/logo-uicmed-home.svg",
+              "alt": "",
+              "icon": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "p",
+          "md": "Why AI teams choose CVAT for labeling their data"
+        },
+        {
+          "t": "p",
+          "md": "From Fortune 500 enterprises to world-class research labs to fast-moving AI startups — we help top teams build great AI models, faster.",
+          "lead": false
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/1-why.webp",
+                "alt": "",
+                "icon": false,
+                "w": 826,
+                "h": 578
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "300+ expert annotators across 12 time zones"
+              },
+              {
+                "t": "p",
+                "md": "Ready to handle projects of any size on your schedule. And scale up easily as your labeling needs grow."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/2-why.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "12+ years of expertise in CV & visual data"
+              },
+              {
+                "t": "p",
+                "md": "From images to video to LiDAR, we cover all major CV tasks, including classification, segmentation, tracking, and more."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/3-why.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Fast project kick-off & on-time delivery"
+              },
+              {
+                "t": "p",
+                "md": "We start within 1–2 days after contract signing and deliver high-quality labeled data on your timeline—even for large, complex projects."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/4-why.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Flexible pricing & volume-based discounts"
+              },
+              {
+                "t": "p",
+                "md": "Fixed rates for one-time projects or subscription plans for continuous annotation needs. Up to 30% off for large datasets."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/5-why.webp",
+                "alt": "",
+                "icon": false,
+                "w": 826,
+                "h": 580
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Dedicated project manager"
+              },
+              {
+                "t": "p",
+                "md": "Your single point of contact from project estimation to final delivery with regular updates every step of the way."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/6-why.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Quality you can measure"
+              },
+              {
+                "t": "p",
+                "md": "We define measurable KPIs (like accuracy or precision) and back them with a clear statistical QA process."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "md": "Quality annotations for every vision  \ntask, ready for model training"
+        },
+        {
+          "t": "p",
+          "md": "We support a wide range of computer vision labeling tasks across image, video, and 3D datasets—delivering production-ready annotations tailored to your AI model’s needs."
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "cards",
+                "items": [
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/image-classification.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 670,
+                      "h": 540
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Images"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Image classification"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Object detection"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Semantic & instance segmentation"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Keypoint detection"
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/object-detection.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 503,
+                      "h": 405
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Core Vision"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Image classification"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Object detection"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Semantic & instance segmentation"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Keypoint detection"
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/semantic-segmentation.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 503,
+                      "h": 405
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Core Vision"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Image classification"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Object detection"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Semantic & instance segmentation"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Keypoint detection"
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/pose-estimation.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 503,
+                      "h": 405
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Core Vision"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Image classification"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Object detection"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553-1.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Semantic & instance segmentation"
+                    },
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/frame-553.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "p",
+                      "md": "Keypoint detection"
+                    }
+                  ]
+                ]
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/vision-tasks-labeling-services-1.webp",
+                "alt": "",
+                "icon": false,
+                "w": 710,
+                "h": 572
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Videos"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/frame-553.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Action  \nrecognition"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/frame-553.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Object tracking"
+              },
+              {
+                "t": "p",
+                "md": "Manual, interpolated, and automated labeling with human review"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/frame-553.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Action recognition"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/frame-553.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Event tagging"
+              },
+              {
+                "t": "p",
+                "md": "Time-based behaviors, activities"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/labeling-audio.webp",
+                "alt": "",
+                "icon": false,
+                "w": 503,
+                "h": 405
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Audio"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/frame-553.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Speech-to-text transcription"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/frame-553.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Audio segmentation"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/frame-553.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Audio classification & attribution"
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/3d-vision-tasks-labeling-services-1.webp",
+                "alt": "",
+                "icon": false,
+                "w": 670,
+                "h": 540
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "3D Point Clouds"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/frame-553.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "3D object detection"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/frame-553.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "3D object tracking"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "md": "Expert data labeling service, straight from the source"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/icon-1.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Platform-level Expertise"
+              },
+              {
+                "t": "p",
+                "md": "We know CVAT better than anyone. That means better tooling, faster execution, real-time support and troubleshooting."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/icon-6.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Secure, All-in-One Execution"
+              },
+              {
+                "t": "p",
+                "md": "No outsourcing layers. We handle everything — tooling, annotation, QA, and delivery — within one expert ecosystem."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/icon-5.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Custom Workflows"
+              },
+              {
+                "t": "p",
+                "md": "Need a specific validation logic, annotation format, or workflow? We can make it happen, directly in the platform."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/icon-4.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Direct Feedback Loop to the Dev Team"
+              },
+              {
+                "t": "p",
+                "md": "Your project feedback doesn’t get passed around. It goes straight to the product team and can influence development."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/icon-3.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Early Access to Advanced Features"
+              },
+              {
+                "t": "p",
+                "md": "Get early access to experimental features and automation tools that others won’t see for months."
+              }
+            ],
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/icon-2.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Free Access to the Platform"
+              },
+              {
+                "t": "p",
+                "md": "Thanks to CVAT’s open-source nature, after delivery, you can use the Community edition for free to maintain or grow your dataset."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "eyebrow",
+          "text": "INDUSTRIES & USE CASES"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Built for every team working with visual data"
+        },
+        {
+          "t": "p",
+          "md": "From aerial imagery analysis and infrastructure inspection to insurance damage assessment, thousands of ML teams trust CVAT for labeling and managing their training data."
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "linkblock",
+                "href": "/solutions/automotive-mobility",
+                "blocks": [
+                  {
+                    "t": "h",
+                    "level": 3,
+                    "text": "Automotive & Mobility"
+                  },
+                  {
+                    "t": "p",
+                    "md": "Automotive manufacturers and Tier 1 suppliers use CVAT to annotate driving footage and sensor data, such as labeling lane markings and vehicles for driver assistance systems or annotating in-cabin footage for driver monitoring."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "linkblock",
+                "href": "/solutions/geospatial-remote-sensing",
+                "blocks": [
+                  {
+                    "t": "h",
+                    "level": 3,
+                    "text": "Geospatial & Remote Sensing"
+                  },
+                  {
+                    "t": "p",
+                    "md": "Geospatial analytics companies and urban planning teams use CVAT to annotate aerial imagery, such as outlining buildings, roads, and land use zones for mapping and planning applications."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "linkblock",
+                "href": "/solutions/infrastructure-ai",
+                "blocks": [
+                  {
+                    "t": "h",
+                    "level": 3,
+                    "text": "Infrastructure & Utilities"
+                  },
+                  {
+                    "t": "p",
+                    "md": "Energy companies and infrastructure inspection teams use CVAT to annotate drone and camera footage, such as identifying defects on solar panels, power lines, or oil and gas pipelines."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "linkblock",
+                "href": "/solutions/transportation-logistics",
+                "blocks": [
+                  {
+                    "t": "h",
+                    "level": 3,
+                    "text": "Transportation & Logistics"
+                  },
+                  {
+                    "t": "p",
+                    "md": "Logistics companies and warehouse automation teams use CVAT to annotate imagery from robots and cameras, such as identifying packages, reading labels, or detecting obstacles on warehouse floors."
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Autonomous Vehicles"
+              },
+              {
+                "t": "p",
+                "md": "AV companies, drone manufacturers, and robotics teams use CVAT to label camera and LiDAR data, such as marking cars, pedestrians, road signs, and lane boundaries to train self-driving and autonomous flight models."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Robotics"
+              },
+              {
+                "t": "p",
+                "md": "Robotics companies and research teams use CVAT to annotate imagery and sensor data, such as labeling objects a robot needs to grasp, navigate around, or interact with in real-world environments."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Military & Defense"
+              },
+              {
+                "t": "p",
+                "md": "Defense contractors and government agencies use CVAT to annotate satellite and drone imagery, such as identifying vehicles, structures, and terrain features in surveillance zones."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Manufacturing"
+              },
+              {
+                "t": "p",
+                "md": "Quality control and industrial automation teams use CVAT to annotate factory footage and imagery, such as marking surface defects on products or identifying misaligned parts on assembly lines."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Healthcare & Medical"
+              },
+              {
+                "t": "p",
+                "md": "Medical AI startups and hospital research teams use CVAT to segment anatomical structures, annotate tumors in radiology scans, label facial landmarks for diagnostic and clinical research models."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Retail & Ecommerce"
+              },
+              {
+                "t": "p",
+                "md": "Retail tech teams and ecommerce platforms use CVAT to annotate in-store and product imagery, such as labeling items on shelves or tagging visual attributes for catalog search."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Surveillance & Security"
+              },
+              {
+                "t": "p",
+                "md": "Security software companies and smart city teams use CVAT to annotate camera footage, such as marking people, vehicles, and suspicious activity across public and private spaces."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Smart Cities"
+              },
+              {
+                "t": "p",
+                "md": "City governments and urban technology companies use CVAT to annotate footage from public infrastructure, such as identifying vehicles and pedestrians at intersections or monitoring the usage of public spaces."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Agriculture"
+              },
+              {
+                "t": "p",
+                "md": "Agtech companies and research institutions use CVAT to label field and drone imagery, such as identifying diseased leaves, counting fruit, or mapping crop coverage across large areas."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Construction"
+              },
+              {
+                "t": "p",
+                "md": "Construction companies and site safety teams use CVAT to annotate drone and camera footage, such as detecting equipment, monitoring worker safety compliance, or tracking site progress over time."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Sports & Media"
+              },
+              {
+                "t": "p",
+                "md": "Sports analytics companies and broadcast technology teams use CVAT to annotate video footage, such as tracking players and balls across frames or identifying key moments in a match."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Environmental Monitoring"
+              },
+              {
+                "t": "p",
+                "md": "Environmental organizations and research teams use CVAT to annotate imagery across land, air, and water, such as tracking wildlife populations, detecting invasive species, or monitoring coral reef health."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Research & Academia"
+              },
+              {
+                "t": "p",
+                "md": "University labs and research institutions use CVAT to annotate data for a wide range of computer vision research, such as labeling microscopy images or building custom datasets for novel scientific questions."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Didn’t find your use case?"
+              },
+              {
+                "t": "p",
+                "md": "Contact us to discuss your project."
+              },
+              {
+                "t": "link",
+                "label": "Contact us",
+                "href": "/sales"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "STEP 1",
+              "a": "### Free Pilot Project\n\nSubmit a small sample of your data for a free proof of concept. We label it using an agreed scope and guidelines, so you can review quality, turnaround time, and deliverables before committing.\n\n![](/assets/pages/annotation-services/free-pilot-project-annotations.webp)"
+            },
+            {
+              "q": "STEP 2",
+              "a": "### Proposal and Delivery Plan\n\nWe prepare a detailed proposal based on the confirmed scope. It includes pricing, delivery schedule, batch structure, and the exact output formats you will receive.\n\n![](/assets/pages/annotation-services/proposal-and-delivery-plan-annotations.webp)"
+            },
+            {
+              "q": "STEP 3",
+              "a": "### Production Labeling\n\nOur annotation team labels your full dataset at scale, following the approved guidelines. You get regular updates and staged deliveries based on the agreed cadence.\n\n![](/assets/pages/annotation-services/production-labeling-annotations.webp)"
+            },
+            {
+              "q": "STEP 4",
+              "a": "### Quality Assurance\n\nWe run manual and automated quality checks to verify consistency and accuracy against the agreed criteria. You receive clear QA reporting with each delivery stage.\n\n![](/assets/pages/annotation-services/quality-assurance-annotations.webp)"
+            },
+            {
+              "q": "STEP 5",
+              "a": "### Dataset Delivery\n\nWe deliver the complete labeled dataset in the agreed format, along with a QA summary and final project notes for handoff to your ML team.\n\n![](/assets/pages/annotation-services/dataset-delivery-annotations.webp)"
+            }
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "p",
+                "md": "How we  \nensure quality"
+              },
+              {
+                "t": "p",
+                "md": "We use layered validation methods and detailed QA reports to ensure consistently accurate results.",
+                "lead": false
+              },
+              {
+                "t": "cards",
+                "items": [
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/1-how-we-ensure-quality.webp",
+                      "alt": "",
+                      "icon": false,
+                      "w": 826,
+                      "h": 658
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Manual Review & Cross-Checking"
+                    },
+                    {
+                      "t": "p",
+                      "md": "Every dataset is reviewed by experts and, when needed, cross-validated by a second annotator."
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/2-how-we-ensure-quality.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Automated QA Techniques"
+                    },
+                    {
+                      "t": "p",
+                      "md": "We use Ground Truth, Honeypots, and Consensus to catch & fix frequent errors, cover edge cases, and ensure consistent quality."
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/3-how-we-ensure-quality.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Detailed QA Reports"
+                    },
+                    {
+                      "t": "p",
+                      "md": "You get full performance reports with a confusion matrix and key accuracy metrics (accuracy, precision, recall)."
+                    }
+                  ]
+                ]
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "Secure & compliant  \ndata labeling"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "We take data protection seriously, from legal safeguards to technical controls."
+              },
+              {
+                "t": "cards",
+                "items": [
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/icon-6.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Privacy You Can Rely On"
+                    },
+                    {
+                      "t": "p",
+                      "md": "All projects are governed by strict NDAs, and we follow GDPR and CCPA principles for data handling."
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/icon-7.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Secure Data Storage"
+                    },
+                    {
+                      "t": "p",
+                      "md": "CVAT supports integration with your own cloud storage (AWS S3, Azure Blob, or Google Cloud), so your data never has to leave your environment."
+                    }
+                  ],
+                  [
+                    {
+                      "t": "img",
+                      "src": "/assets/pages/annotation-services/icon-8.svg",
+                      "alt": "",
+                      "icon": false
+                    },
+                    {
+                      "t": "h",
+                      "level": 3,
+                      "text": "Controlled Access"
+                    },
+                    {
+                      "t": "p",
+                      "md": "Each labeling project has its own isolated workspace with role-based access available to you and your annotation team."
+                    }
+                  ]
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "p",
+          "md": "Flexible pricing for  \ndatasets at any stage"
+        },
+        {
+          "t": "p",
+          "md": "From one-time to long-term annotation projects with evolving datasets, we adapt to your workflow, not the other way around.",
+          "lead": false
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Pricing Models"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/cil-object-ungroup.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Per object"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/group-12060.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Per image or video"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/mdi-slider.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Custom"
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "Complete Dataset"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/annotation-services/group-12055.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Incomplete Dataset"
+              },
+              {
+                "t": "p",
+                "md": "Payment terms"
+              },
+              {
+                "t": "p",
+                "md": "Pay on completion"
+              },
+              {
+                "t": "p",
+                "md": "Pay upfront, use over time"
+              },
+              {
+                "t": "p",
+                "md": "Minimum budget"
+              },
+              {
+                "t": "p",
+                "md": "$5,000"
+              },
+              {
+                "t": "p",
+                "md": "$5,000"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Get a quote",
+              "href": "/sales#services"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Get in Touch with"
+        },
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Our Experts"
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Get a quote",
+              "href": "/sales#services"
+            }
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/annotation-services/get-in-touch-labeling-services.webp",
+          "alt": "",
+          "icon": false,
+          "w": 1130,
+          "h": 700
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/annotation-services/frame-553.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Analyze your current project pipeline"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/annotation-services/frame-553.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Identify data labeling needs and automation opportunities"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/annotation-services/frame-553.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Calculate potential savings on outsourcing labeling work"
+        }
+      ]
+    },
+    {
+      "tone": "gray",
+      "blocks": [
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "What is the minimum amount of data you can label?",
+              "a": "We don’t have a strict minimum in terms of data volume. Instead, we approach each project based on its complexity, annotation type, and quality requirements.  \n  \nFor example, labeling 100 images with one object per frame using bounding boxes might take just a few hours. But 100 images with 10+ objects per frame, labeled with polygons or instance masks, would be significantly more time-consuming and costly. Because of this variability, we scope projects individually and provide a tailored quote after reviewing your dataset and requirements.  \n  \nThat said, our minimum project budget starts at $5,000. This helps ensure we can allocate the right experts, maintain quality control, and deliver results that meet our standards. If you're unsure whether your project fits, feel free to reach out — we're happy to review your data and advise."
+            },
+            {
+              "q": "How fast can you deliver annotated data?",
+              "a": "Our typical turnaround time for contracted projects is approximately 1 month, though we always strive to deliver results faster when possible."
+            },
+            {
+              "q": "Can you handle large-scale annotation projects?",
+              "a": "Absolutely. We maintain a team of 300+ qualified annotators that we can scale up or down based on your volume requirements. We can also adjust our resources to match your data collection and training workflow and provide continuous annotation support through our subscription service model."
+            },
+            {
+              "q": "Who will be labeling my data?",
+              "a": "Your data will be handled by our in-house team of annotation specialists. Each team member has undergone comprehensive training and has experience with dozens of annotation projects, ensuring consistent, high-quality results."
+            },
+            {
+              "q": "How do I start a data annotation project with you?",
+              "a": "Getting started is simple. Fill out our [contact form](/old-drafts/labeling-services-old) to discuss your project requirements and timeline."
+            },
+            {
+              "q": "What data labeling types do you support?",
+              "a": "We provide comprehensive annotation services for images and video, including classification, object detection, segmentation, keypoint annotation, tracking, and action recognition. Our team adapts to your specific project requirements and data formats."
+            },
+            {
+              "q": "Can I order a pilot project?",
+              "a": "Yes, we encourage pilot projects. During the project evaluation stage, we offer a free proof of concept that allows us to assess your data and requirements, define the budget, demonstrate our annotation quality, and introduce you to the CVAT platform where we perform the labeling work."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 2,
+          "text": "Resources"
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "See more",
+              "href": "https://www.cvat.ai/resources/blog-category/annotation-economics"
+            }
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "linkblock",
+                "href": "/resources/blog/how-to-choose-data-annotation-service-provider",
+                "blocks": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/annotation-services/how-to-choose-a-data-annotation-service-provider-and-not-regret-it.webp",
+                    "alt": "",
+                    "icon": false,
+                    "w": 1158,
+                    "h": 654
+                  },
+                  {
+                    "t": "eyebrow",
+                    "text": "Annotation Economics"
+                  },
+                  {
+                    "t": "h",
+                    "level": 2,
+                    "text": "April 29, 2026"
+                  },
+                  {
+                    "t": "h",
+                    "level": 3,
+                    "text": "How to Choose a Data Annotation Service Provider (and Not Regret It)"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "linkblock",
+                "href": "/resources/blog/cloud-vs-on-premise-annotation-infrastructure",
+                "blocks": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/annotation-services/cvat-online-vs-cvat-enterprise-4.webp",
+                    "alt": "",
+                    "icon": false,
+                    "w": 1158,
+                    "h": 654
+                  },
+                  {
+                    "t": "eyebrow",
+                    "text": "Annotation Economics"
+                  },
+                  {
+                    "t": "h",
+                    "level": 2,
+                    "text": "August 28, 2025"
+                  },
+                  {
+                    "t": "p",
+                    "md": "Building a Robust Annotation Infrastructure: A Guide to CVAT Online and Enterprise Platforms",
+                    "lead": true
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "linkblock",
+                "href": "/resources/blog/annotation-services-pricing",
+                "blocks": [
+                  {
+                    "t": "img",
+                    "src": "/assets/pages/annotation-services/one-off-vs-ongoing-how-to-choose-the-right-annotation-service-pricing-model.webp",
+                    "alt": "",
+                    "icon": false,
+                    "w": 1158,
+                    "h": 654
+                  },
+                  {
+                    "t": "eyebrow",
+                    "text": "Annotation Economics"
+                  },
+                  {
+                    "t": "h",
+                    "level": 2,
+                    "text": "June 23, 2025"
+                  },
+                  {
+                    "t": "h",
+                    "level": 3,
+                    "text": "Subscription or One-Off? How Smart Teams Choose Annotation Services"
+                  }
+                ]
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

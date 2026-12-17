@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/cvat-ai-attributes-labels-that-make-more-sense#article",
+      "headline": "CVAT.ai - Attributes...labels that make more sense!",
+      "description": "Master CVAT's attribute system for precise labeling. Learn to create and manage meaningful attributes for enhanced ML dataset quality.",
+      "url": "https://www.cvat.ai/resources/changelog/cvat-ai-attributes-labels-that-make-more-sense",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/cvat-ai-attributes-labels-that-make-more-sense"
+      },
+      "datePublished": "2023-08-02",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/cvat-ai-attributes-labels-that-make-more-sense/header.jpeg",
+      "articleSection": "Feature Highlight",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "CVAT.ai - Attributes...labels that make more sense!",
+          "item": "https://www.cvat.ai/resources/changelog/cvat-ai-attributes-labels-that-make-more-sense"
+        }
+      ]
+    }
+  ]
+}

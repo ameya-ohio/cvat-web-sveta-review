@@ -1,0 +1,480 @@
+/* §2 Hero — section-scoped styles. Every class/keyframe is prefixed `hero-`. */
+
+@property --hero-reveal {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: -20%;
+}
+
+/* ------------------------------------------------------------------ */
+/* Background light                                                    */
+/* ------------------------------------------------------------------ */
+
+.hero-light {
+  position: absolute;
+  inset: 0;
+  overflow: clip;
+  pointer-events: none;
+  background: radial-gradient(52% 46% at 50% 0%, rgba(255, 255, 255, 0.07), transparent 72%);
+}
+/* Soft cone falling from top center */
+.hero-light::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -6%;
+  width: 180%;
+  height: 110%;
+  translate: -50% 0;
+  background: conic-gradient(
+    from 0deg at 50% 0%,
+    transparent 152deg,
+    rgba(255, 255, 255, 0.035) 166deg,
+    rgba(255, 255, 255, 0.075) 180deg,
+    rgba(255, 255, 255, 0.035) 194deg,
+    transparent 208deg
+  );
+  mask-image: linear-gradient(to bottom, #000 0%, rgba(0, 0, 0, 0.5) 40%, transparent 80%);
+  filter: blur(24px);
+  transform-origin: 50% 0%;
+  animation: hero-sway 16s ease-in-out infinite alternate;
+}
+/* Faint warm core: --orange-glow at ~10% */
+.hero-light::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(30% 34% at 50% 0%, var(--orange-glow), transparent 75%);
+  opacity: 0.1;
+}
+@keyframes hero-sway {
+  from {
+    transform: rotate(-2.5deg);
+  }
+  to {
+    transform: rotate(2.5deg);
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Rotating modality word (Profound mechanism: stacked, blur crossfade) */
+/* ------------------------------------------------------------------ */
+
+.hero-rot {
+  display: inline-grid;
+  height: 1lh;
+}
+.hero-rot > * {
+  grid-area: 1 / 1;
+  justify-self: center;
+  opacity: 0;
+  filter: blur(20px);
+  visibility: hidden;
+  transition:
+    opacity 600ms var(--ease-out-expo),
+    filter 600ms var(--ease-out-expo),
+    visibility 600ms;
+}
+.hero-rot > [data-active="true"] {
+  opacity: 1;
+  filter: blur(0);
+  visibility: visible;
+}
+
+/* ------------------------------------------------------------------ */
+/* Workspace window: diagonal reveal + edge shine                      */
+/* ------------------------------------------------------------------ */
+
+.hero-ws-window {
+  --hero-reveal: -20%;
+  -webkit-mask-image: linear-gradient(
+    120deg,
+    #000 var(--hero-reveal),
+    transparent calc(var(--hero-reveal) + 20%)
+  );
+  mask-image: linear-gradient(120deg, #000 var(--hero-reveal), transparent calc(var(--hero-reveal) + 20%));
+}
+.hero-ws-window[data-revealed="true"] {
+  animation: hero-reveal 1.4s cubic-bezier(0.45, 0, 0.2, 1) 0.15s forwards;
+}
+@keyframes hero-reveal {
+  from {
+    --hero-reveal: -20%;
+  }
+  to {
+    --hero-reveal: 120%;
+  }
+}
+
+.hero-ws-shine {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 60;
+  width: 40%;
+  height: 1px;
+  pointer-events: none;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.9), transparent);
+}
+.hero-ws-window[data-revealed="true"] > .hero-ws-shine {
+  animation: hero-shine 1.6s var(--ease-out-expo) 0.25s forwards;
+}
+@keyframes hero-shine {
+  0% {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  15% {
+    opacity: 1;
+  }
+  75% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translateX(260%);
+    opacity: 0;
+  }
+}
+
+/* Content swaps (scenario change, loop restart) */
+.hero-swap {
+  animation: hero-swap-in 520ms var(--ease-out-expo) both;
+}
+@keyframes hero-swap-in {
+  from {
+    opacity: 0;
+    filter: blur(8px);
+  }
+  to {
+    opacity: 1;
+    filter: none;
+  }
+}
+
+/* Rows, status changes */
+.hero-row,
+.hero-status {
+  animation: hero-row-in 520ms var(--ease-out-expo) both;
+}
+@keyframes hero-row-in {
+  from {
+    opacity: 0;
+    filter: blur(12px);
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    filter: none;
+    transform: none;
+  }
+}
+
+/* Tool tooltip: pops in, holds, fades */
+.hero-tooltip {
+  animation: hero-tip 1.9s var(--ease-out-expo) forwards;
+}
+@keyframes hero-tip {
+  0% {
+    opacity: 0;
+    transform: translateX(-4px);
+    filter: blur(4px);
+  }
+  12% {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+  80% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* Canvas imagery is neutralized so the live orange overlays read clearly */
+.hero-media {
+  /* footage and imagery keep their original colours */
+}
+
+/* Image frame: a crop of the 954×528 image covers the canvas at any size */
+.hero-img-frame {
+  --hero-s: max(100cqw / 440, 100cqh / 380);
+  position: absolute;
+  width: calc(954 * var(--hero-s));
+  height: calc(528 * var(--hero-s));
+  left: calc(50cqw - 734 * var(--hero-s));
+  top: calc(50cqh - 268 * var(--hero-s));
+}
+
+/* ------------------------------------------------------------------ */
+/* Annotation overlays (permitted orange use)                           */
+/* ------------------------------------------------------------------ */
+
+.hero-mask {
+  opacity: 0;
+  clip-path: circle(0% at var(--cx) var(--cy));
+  transition:
+    clip-path 420ms var(--ease-out-expo),
+    opacity 220ms ease-out;
+}
+.hero-mask[data-on="true"] {
+  opacity: 1;
+  clip-path: circle(var(--r) at var(--cx) var(--cy));
+}
+.hero-mask-shape {
+  fill: var(--orange);
+  fill-opacity: 0.2;
+  stroke: var(--orange);
+  stroke-width: 1.5;
+  stroke-linejoin: round;
+}
+.hero-mask-shape[data-selected="true"] {
+  fill-opacity: 0.25;
+}
+.hero-mask[data-on="true"] .hero-mask-shape {
+  animation: hero-mask-settle 900ms ease-out;
+}
+@keyframes hero-mask-settle {
+  from {
+    fill-opacity: 0.55;
+  }
+}
+
+.hero-point,
+.hero-handle {
+  opacity: 0;
+  transform: scale(0.4);
+  transition:
+    opacity 250ms ease-out,
+    transform 300ms var(--ease-out-expo);
+}
+.hero-point[data-on="true"],
+.hero-handle[data-on="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+.hero-chip {
+  opacity: 0;
+  filter: blur(4px);
+  transform-origin: 0 100%;
+  transform: translateY(calc(-100% - 5px)) scale(0.8);
+  transition:
+    opacity 300ms ease-out,
+    filter 300ms ease-out,
+    transform 400ms var(--ease-out-expo);
+}
+.hero-chip[data-on="true"] {
+  opacity: 1;
+  filter: none;
+  transform: translateY(calc(-100% - 5px));
+}
+
+.hero-fade,
+.hero-track-box {
+  opacity: 0;
+  transition: opacity 300ms ease-out;
+}
+.hero-fade[data-on="true"],
+.hero-track-box[data-on="true"] {
+  opacity: 1;
+}
+
+.hero-view {
+  opacity: 0;
+  filter: blur(8px);
+  transition:
+    opacity 500ms var(--ease-out-expo),
+    filter 500ms var(--ease-out-expo);
+}
+.hero-view[data-on="true"] {
+  opacity: 1;
+  filter: none;
+}
+
+/* Audio regions sweep in left → right with the playhead */
+.hero-region {
+  opacity: 0;
+  clip-path: inset(-24px 100% -2px -2px);
+  transition:
+    clip-path var(--sweep, 800ms) linear,
+    opacity 200ms ease-out;
+}
+.hero-region[data-on="true"] {
+  opacity: 1;
+  clip-path: inset(-24px -64px -2px -2px);
+}
+
+.hero-audio-played {
+  clip-path: inset(0 100% 0 0);
+}
+.hero-audio-playhead {
+  left: 0%;
+  opacity: 0;
+}
+.hero-audio-played[data-on="true"] {
+  animation: hero-played 7s linear forwards;
+}
+.hero-audio-playhead[data-on="true"] {
+  opacity: 1;
+  animation: hero-playhead 7s linear forwards;
+}
+.hero-audio-played[data-paused="true"],
+.hero-audio-playhead[data-paused="true"] {
+  animation-play-state: paused;
+}
+@keyframes hero-played {
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes hero-playhead {
+  to {
+    left: 100%;
+  }
+}
+
+/* Transcript typing */
+.hero-line {
+  opacity: 0;
+  transition: opacity 200ms ease-out;
+}
+.hero-line[data-on="true"] {
+  opacity: 1;
+}
+.hero-type {
+  clip-path: inset(0 100% 0 0);
+}
+.hero-line[data-on="true"] .hero-type {
+  animation: hero-type 1.5s steps(var(--chars, 40)) forwards;
+}
+@keyframes hero-type {
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+
+/* Floating panels (AI tools, tracker status) */
+.hero-popover {
+  opacity: 0;
+  filter: blur(6px);
+  transform: translateY(-4px) scale(0.98);
+  transform-origin: top left;
+  transition:
+    opacity 300ms ease-out,
+    filter 300ms ease-out,
+    transform 400ms var(--ease-out-expo);
+}
+.hero-popover[data-on="true"] {
+  opacity: 1;
+  filter: none;
+  transform: none;
+}
+
+.hero-shimmer {
+  background: linear-gradient(90deg, rgba(26, 26, 26, 0.35) 0%, #1a1a1a 50%, rgba(26, 26, 26, 0.35) 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: hero-shimmer 2.2s linear infinite;
+}
+@keyframes hero-shimmer {
+  from {
+    background-position: 200% 0;
+  }
+  to {
+    background-position: -200% 0;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/* Scripted cursor                                                     */
+/* ------------------------------------------------------------------ */
+
+.hero-cursor {
+  opacity: 0;
+  translate: -3px -2px;
+  transition: opacity 300ms ease-out;
+}
+.hero-cursor[data-visible="true"] {
+  opacity: 1;
+}
+.hero-cursor-glide {
+  transition:
+    opacity 300ms ease-out,
+    left 950ms cubic-bezier(0.65, 0, 0.35, 1),
+    top 950ms cubic-bezier(0.65, 0, 0.35, 1);
+}
+.hero-cursor-chase {
+  transition:
+    opacity 300ms ease-out,
+    left 160ms linear,
+    top 160ms linear;
+}
+.hero-cursor-ripple {
+  position: absolute;
+  left: -9px;
+  top: -10px;
+  width: 24px;
+  height: 24px;
+  border-radius: 9999px;
+  border: 1.5px solid rgba(255, 255, 255, 0.85);
+  animation: hero-ripple 650ms ease-out forwards;
+}
+@keyframes hero-ripple {
+  from {
+    transform: scale(0.3);
+    opacity: 1;
+  }
+  to {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+.hero-cursor-badge {
+  opacity: 0;
+  transform: scale(0.6);
+  transition:
+    opacity 250ms ease-out,
+    transform 300ms var(--ease-out-expo);
+}
+.hero-cursor-badge[data-on="true"] {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-light::before,
+  .hero-shimmer {
+    animation: none !important;
+  }
+  .hero-ws-window {
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .hero-rot > * {
+    filter: none;
+  }
+}
+
+/* Selector progress hairline */
+.ws-progress {
+  animation: ws-progress linear forwards;
+}
+@keyframes ws-progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+/* The hero workspace UI is white; the scenes read these tokens. */
+.ws-light {
+  --color-ink: #1a1a1a;
+  --color-ink-muted: rgba(26, 26, 26, 0.62);
+  --color-ink-faint: rgba(26, 26, 26, 0.42);
+  --color-raised: #ffffff;
+  --color-sunken: #f7f6f4;
+  --color-line: rgba(26, 26, 26, 0.1);
+}

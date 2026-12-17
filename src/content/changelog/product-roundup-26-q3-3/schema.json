@@ -1,0 +1,49 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-3#article",
+      "headline": "Product Roundup 26.Q3.3",
+      "description": "September CVAT updates include audio annotation support, faster rotated-shape drawing, server-level webhooks, improved CVAT Online network performance, and automatic backing cloud storage for eligible new video tasks.",
+      "url": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-3",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-3"
+      },
+      "datePublished": "2026-09-30",
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/changelog/product-roundup-26-q3-3/header.webp",
+      "articleSection": "Monthly Digest",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Changelog",
+          "item": "https://www.cvat.ai/resources/changelog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Product Roundup 26.Q3.3",
+          "item": "https://www.cvat.ai/resources/changelog/product-roundup-26-q3-3"
+        }
+      ]
+    }
+  ]
+}

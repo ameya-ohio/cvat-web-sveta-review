@@ -1,0 +1,27 @@
+{
+  "title": "Quality control of Image annotation in CVAT",
+  "html_title": "CVAT Quality Control Guide | QA Best Practices | CVAT Blog",
+  "meta_description": "Master quality control for image annotation in CVAT. Learn verification methods and best practices for accuracy.",
+  "slug": "quality-control-of-image-annotation-in-cvat",
+  "path": "/resources/blog/quality-control-of-image-annotation-in-cvat",
+  "canonical_url": "https://www.cvat.ai/resources/blog/quality-control-of-image-annotation-in-cvat",
+  "author": "CVAT Team",
+  "publish_date": "2023-07-20",
+  "modified_date": "2025-06-19",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/quality-control-of-image-annotation-in-cvat/header.jpg",
+  "hero_image_alt": "Quality control of Image annotation in CVAT",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "Quality control of Image annotation in CVAT",
+      "url": "https://www.cvat.ai/resources/blog/quality-control-of-image-annotation-in-cvat"
+    }
+  ],
+  "source": "webflow-migration"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Keep Overlapping Annotations Organized with New Layer Controls",
+  "card_title": "Keep Overlapping Annotations Organized with New Layer Controls",
+  "html_title": "Keep Overlapping Annotations Organized with New Layer Controls | CVAT Changelog",
+  "meta_description": "We have completely overhauled CVAT’s layer workflows to give you total control over dense annotation layouts.",
+  "slug": "2026-06-17",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/2026-06-17",
+  "date": "2026-06-17",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/2026-06-17/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/2026-06-17/header.webp",
+  "source": "webflow-migration"
+}

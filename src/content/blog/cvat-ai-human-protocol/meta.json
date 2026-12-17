@@ -1,0 +1,27 @@
+{
+  "title": "CVAT & HUMAN Protocol: A New Dawn in Visual Data Annotation",
+  "html_title": "CVAT & HUMAN Protocol Guide | CVAT Blog",
+  "meta_description": "Discover the power of CVAT.ai and HUMAN Protocol integration. Learn to optimize your annotation workflow with decentralized solutions.",
+  "slug": "cvat-ai-human-protocol",
+  "path": "/resources/blog/cvat-ai-human-protocol",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-ai-human-protocol",
+  "author": "CVAT Team",
+  "publish_date": "2023-11-15",
+  "modified_date": "2026-03-30",
+  "category": "Company News",
+  "hero_image": "/assets/blog/cvat-ai-human-protocol/header.webp",
+  "hero_image_alt": "CVAT & HUMAN Protocol: A New Dawn in Visual Data Annotation",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Company News",
+      "url": "https://www.cvat.ai/resources/blog-category/company-news"
+    },
+    {
+      "name": "CVAT & HUMAN Protocol: A New Dawn in Visual Data Annotation",
+      "url": "https://www.cvat.ai/resources/blog/cvat-ai-human-protocol"
+    }
+  ],
+  "source": "webflow-migration"
+}

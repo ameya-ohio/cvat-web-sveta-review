@@ -1,0 +1,27 @@
+{
+  "title": "CVAT.ai vs. DataLoop: Which one to choose?",
+  "html_title": "CVAT vs DataLoop 2024 | Platform Comparison | CVAT Blog",
+  "meta_description": "Compare CVAT.ai and DataLoop features, pricing, and capabilities. Make an informed choice for your data annotation needs.",
+  "slug": "cvat-ai-vs-dataloop-which-one-to-choose",
+  "path": "/resources/blog/cvat-ai-vs-dataloop-which-one-to-choose",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-ai-vs-dataloop-which-one-to-choose",
+  "author": "CVAT Team",
+  "publish_date": "2024-05-20",
+  "modified_date": "2026-03-30",
+  "category": "Industry Insights",
+  "hero_image": "/assets/blog/cvat-ai-vs-dataloop-which-one-to-choose/header.webp",
+  "hero_image_alt": "CVAT.ai vs. DataLoop: Which one to choose?",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Industry Insights",
+      "url": "https://www.cvat.ai/resources/blog-category/industry-insights-reviews"
+    },
+    {
+      "name": "CVAT.ai vs. DataLoop: Which one to choose?",
+      "url": "https://www.cvat.ai/resources/blog/cvat-ai-vs-dataloop-which-one-to-choose"
+    }
+  ],
+  "source": "webflow-migration"
+}

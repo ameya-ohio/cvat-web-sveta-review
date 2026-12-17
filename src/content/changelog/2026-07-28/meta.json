@@ -1,0 +1,21 @@
+{
+  "title": "Run Auto-Labeling Only Where You Need It with Region of Interest",
+  "card_title": "Run Auto-Labeling Only Where You Need It with Region of Interest",
+  "html_title": "Run Auto-Labeling Only Where You Need It with Region of Interest | CVAT Changelog",
+  "meta_description": "Region of Interest lets you define a specific rectangular area of an image where a model should be applied. Instead of running automatic annotation on the entire frame, you can select only the area you want the model to process. CVAT will then apply the selected detector or interactor inside that region.",
+  "slug": "2026-07-28",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/2026-07-28",
+  "date": "2026-07-28",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/2026-07-28/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/2026-07-28/header.webp",
+  "source": "webflow-migration"
+}

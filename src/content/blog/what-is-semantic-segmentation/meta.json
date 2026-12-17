@@ -1,0 +1,26 @@
+{
+  "title": "What is Semantic Segmentation & How Does it Work?",
+  "html_title": "What is Semantic Segmentation & How Does it Work? | CVAT Blog",
+  "meta_description": "Find out what semantic segmentation is, how it works, and why it’s a critical technique for computer vision applications.",
+  "slug": "what-is-semantic-segmentation",
+  "path": "/resources/blog/what-is-semantic-segmentation",
+  "canonical_url": "https://www.cvat.ai/resources/blog/what-is-semantic-segmentation",
+  "author": "CVAT Team",
+  "publish_date": "2026-06-25",
+  "category": "Annotation 101",
+  "hero_image": "/assets/blog/what-is-semantic-segmentation/header.webp",
+  "hero_image_alt": "What is Semantic Segmentation & How Does it Work?",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Annotation 101",
+      "url": "https://www.cvat.ai/resources/blog-category/annotation-101"
+    },
+    {
+      "name": "What is Semantic Segmentation & How Does it Work?",
+      "url": "https://www.cvat.ai/resources/blog/what-is-semantic-segmentation"
+    }
+  ],
+  "source": "webflow-migration"
+}

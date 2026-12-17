@@ -1,0 +1,199 @@
+{
+  "path": "/sales",
+  "html_title": "Talk to Sales | CVAT",
+  "meta_description": "Request a quote for CVAT Enterprise or our professional data annotation services.",
+  "canonical_url": "https://www.cvat.ai/sales",
+  "og_image": "/assets/pages/sales/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 1,
+          "text": "Talk to our Sales team"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/sales/capa-1-1.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Request a quote for CVAT Enterprise  \nDiscover the value of CVAT’s self-hosted version for your enterprise and explore our custom plans and pricing."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/sales/group-396.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Order labeling services  \nExplore CVAT professional annotation services, its pricing, and get a custom quote based on your data volume, complexity and timeline."
+        },
+        {
+          "t": "p",
+          "md": "Technical issues or product questions?  \n[Contact support](/support)"
+        },
+        {
+          "t": "p",
+          "md": "**Trusted by leading AI teams**"
+        },
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-fernride-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/vimaan-1.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-kombai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/gendo-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-epam-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-purdue-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-vivint-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-diligent-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-dragonflyai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-arboair-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-mir-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-tbmaestro-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-tecnalia-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/sales/logo-uicmed-home.svg",
+              "alt": "",
+              "icon": false
+            }
+          ]
+        },
+        {
+          "t": "form",
+          "id": "wf-form-Talk-to-Sales",
+          "fields": [
+            {
+              "name": "First-Name",
+              "type": "text",
+              "label": "First Name",
+              "required": true,
+              "placeholder": "John"
+            },
+            {
+              "name": "Last-Name",
+              "type": "text",
+              "label": "Last Name",
+              "required": true,
+              "placeholder": "Smith"
+            },
+            {
+              "name": "Work-Email",
+              "type": "email",
+              "label": "Work Email",
+              "required": true,
+              "placeholder": "john@company.com"
+            },
+            {
+              "name": "Phone-Number",
+              "type": "tel",
+              "label": "Phone Number",
+              "required": false,
+              "placeholder": "+(xxx) xxx-xxxx"
+            },
+            {
+              "name": "Company-Website",
+              "type": "text",
+              "label": "Company's Website",
+              "required": true,
+              "placeholder": "company.com"
+            },
+            {
+              "name": "What-brings-you-here",
+              "type": "radio",
+              "label": "What product or service are you interested in?",
+              "required": true,
+              "options": [
+                "CVAT Enterprise",
+                "Labeling Services",
+                "CVAT Online"
+              ]
+            },
+            {
+              "name": "Request",
+              "type": "textarea",
+              "label": "How can we help?",
+              "required": true,
+              "placeholder": "Tell us about your company's needs"
+            }
+          ],
+          "submit": "Send message",
+          "success": "Thank you for your request! We will contact you shortly.",
+          "note": "By submitting the form you accept CVAT's [Privacy Policy](/privacy).\n\nWe will use your info only to follow up on your request –  \nno spam, we promise."
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

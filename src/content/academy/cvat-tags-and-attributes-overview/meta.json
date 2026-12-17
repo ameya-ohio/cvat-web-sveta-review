@@ -1,0 +1,16 @@
+{
+  "title": "Tags & Attributes in CVAT (Overview)",
+  "html_title": "Tags & Attributes in CVAT (Overview) | CVAT Academy",
+  "meta_description": "Learn how tags and attributes work in CVAT, when to use them, and how they add structured metadata to annotations.",
+  "slug": "cvat-tags-and-attributes-overview",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-tags-and-attributes-overview",
+  "lecture": 9,
+  "lecture_title": "Tags & Attributes in CVAT",
+  "order": 21,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/CgjeX4jTl6Y?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-tags-and-attributes-overview/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

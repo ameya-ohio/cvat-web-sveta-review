@@ -1,0 +1,46 @@
+{
+  "title": "UIC Urology brings real-time anatomy recognition to the robotic OR with CVAT Online",
+  "html_title": "UIC Urology brings real-time anatomy recognition to the robotic OR with CVAT Online | CVAT Case Studies",
+  "meta_description": "Learn how UIC's Department of Urology uses CVAT Online to annotate surgical video to train an AI that identifies anatomy on the surgeon's console and helps them maintain orientation during live robotic procedures.",
+  "slug": "uic-urology",
+  "canonical_url": "https://www.cvat.ai/case-study/uic-urology",
+  "customer": "The University of Illinois Chicago Department of Urology",
+  "about": "The University of Illinois Chicago Department of Urology is a nationally recognized academic urology program and one of the earliest adopters of the single-port (SP) robotic system. The department runs a dedicated fellowship in minimally invasive urology and conducts research in AI-enabled surgical guidance and robotic technique.",
+  "website": "https://urology.uic.edu",
+  "headquarters": "Chicago, Illinois, USA",
+  "flag": "/assets/case-studies/uic-urology/flag.svg",
+  "industry": [
+    "Medical AI",
+    "Robotics Surgery"
+  ],
+  "use_case": "Real-time anatomy recognition during robotic urological procedures",
+  "stack": [
+    "CVAT Online (Team plan)",
+    "Segment Anything Model 2",
+    "YOLO",
+    "U-Net",
+    "Da Vinci SP Robot (Intuitive)",
+    "TilePro"
+  ],
+  "logo": "/assets/case-studies/uic-urology/logo.svg",
+  "conversation": {
+    "name": "Luca Morgantini",
+    "role": "MD Resident, Department of Urology",
+    "photo": "/assets/case-studies/uic-urology/person.webp"
+  },
+  "quote": {
+    "text": "CVAT is central to our annotation pipeline for two reasons: SAM-powered labeling that saves critical time for busy surgeons, and multi-user access that enables seamless collaboration for researchers across continents.",
+    "by": "Luca Morgantini",
+    "role": "MD Resident, Department of Urology"
+  },
+  "challenge": "Annotating surgical video requires surgeons who have been at the console and understand the anatomy first-hand. Those surgeons have full clinical schedules and little time for labeling. Manual contouring of anatomical structures frame by frame is too slow to build a usable training dataset at research scale.",
+  "solution": "CVAT Online's SAM integration generates automatic segmentations for each frame, letting expert annotators focus on review and correction rather than manual contouring. Multi-user project access enables faculty, residents, and collaborators across institutions to contribute to the same dataset simultaneously.",
+  "impact": "Over 1,500 annotated surgical frames, a working anatomy-recognition prototype deployed via the SP console's TilePro feature, and a published manuscript — with a planned study to validate real-time AI guidance for medical student anatomy training.",
+  "categories": [
+    "medical-ai"
+  ],
+  "hero_image": "/assets/case-studies/uic-urology/header.webp",
+  "hero_width": 1672,
+  "hero_height": 941,
+  "source": "webflow-migration"
+}

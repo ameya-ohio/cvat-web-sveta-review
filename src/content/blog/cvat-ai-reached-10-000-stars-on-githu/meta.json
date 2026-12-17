@@ -1,0 +1,27 @@
+{
+  "title": "CVAT reached 10,000 Stars on GitHub. Yahoo!",
+  "html_title": "CVAT Hits 10K Stars on GitHub | CVAT Blog",
+  "meta_description": "Celebrate CVAT.ai's GitHub success with 10,000 stars. Explore our open-source journey and community contributions to computer vision.",
+  "slug": "cvat-ai-reached-10-000-stars-on-githu",
+  "path": "/resources/blog/cvat-ai-reached-10-000-stars-on-githu",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-ai-reached-10-000-stars-on-githu",
+  "author": "CVAT Team",
+  "publish_date": "2023-09-05",
+  "modified_date": "2026-04-09",
+  "category": "Company News",
+  "hero_image": "/assets/blog/cvat-ai-reached-10-000-stars-on-githu/header.webp",
+  "hero_image_alt": "CVAT reached 10,000 Stars on GitHub. Yahoo!",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "breadcrumbs": [
+    {
+      "name": "Company News",
+      "url": "https://www.cvat.ai/resources/blog-category/company-news"
+    },
+    {
+      "name": "CVAT reached 10,000 Stars on GitHub. Yahoo!",
+      "url": "https://www.cvat.ai/resources/blog/cvat-ai-reached-10-000-stars-on-githu"
+    }
+  ],
+  "source": "webflow-migration"
+}

@@ -1,0 +1,15 @@
+{
+  "title": "Data Confidentiality in Annotation: Importance, Risks, and Best Practices",
+  "html_title": "Data Confidentiality in Annotation: Rules, Risks, and Best Practices | CVAT Academy",
+  "meta_description": "Understand need-to-know access, limiting distribution, and NDAs, plus why confidentiality matters when labeling sensitive data.",
+  "slug": "labeling-data-confidentiality",
+  "canonical_url": "https://www.cvat.ai/academy/labeling-data-confidentiality",
+  "lecture": 3,
+  "lecture_title": "Data Confidentiality in Annotation",
+  "order": 3,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/labeling-data-confidentiality/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

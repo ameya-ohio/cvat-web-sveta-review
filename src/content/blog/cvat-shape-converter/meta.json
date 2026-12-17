@@ -1,0 +1,27 @@
+{
+  "title": "CVAT.ai Annotation Actions: Perform Bulk Actions on Filtered Shapes",
+  "html_title": "CVAT Bulk Actions Guide | Annotation Tips | CVAT Blog",
+  "meta_description": "Master CVAT.ai's bulk annotation features. Learn how to efficiently manage and modify multiple annotations for increased productivity.",
+  "slug": "cvat-shape-converter",
+  "path": "/resources/blog/cvat-shape-converter",
+  "canonical_url": "https://www.cvat.ai/resources/blog/cvat-shape-converter",
+  "author": "CVAT Team",
+  "publish_date": "2024-02-28",
+  "modified_date": "2025-04-16",
+  "category": "Labeling Guides",
+  "hero_image": "/assets/blog/cvat-shape-converter/header.jpg",
+  "hero_image_alt": "CVAT.ai Annotation Actions: Perform Bulk Actions on Filtered Shapes",
+  "hero_width": 1128,
+  "hero_height": 1260,
+  "breadcrumbs": [
+    {
+      "name": "Labeling Guides",
+      "url": "https://www.cvat.ai/resources/blog-category/guides"
+    },
+    {
+      "name": "CVAT.ai Annotation Actions: Perform Bulk Actions on Filtered Shapes",
+      "url": "https://www.cvat.ai/resources/blog/cvat-shape-converter"
+    }
+  ],
+  "source": "webflow-migration"
+}

@@ -1,0 +1,21 @@
+{
+  "title": "Export Project, Task, and Job Metadata as CSV",
+  "card_title": "Export Project, Task, and Job Metadata as CSV",
+  "html_title": "Export Project, Task, and Job Metadata as CSV | CVAT Changelog",
+  "meta_description": "We’ve added a practical new export option to CVAT: users can now export metadata from the Projects, Tasks, and Jobs pages in the Dashboard as a CSV file.",
+  "slug": "2026-04-01",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/2026-04-01",
+  "date": "2026-03-31",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "/assets/changelog/2026-04-01/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/2026-04-01/header.webp",
+  "source": "webflow-migration"
+}

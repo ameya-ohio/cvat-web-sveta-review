@@ -1,0 +1,16 @@
+{
+  "title": "Getting Started with CVAT Online (Part 1)",
+  "html_title": "Introduction to CVAT Data Annotation Platform (Part 1) | CVAT Academy",
+  "meta_description": "In this video, we’ll explore the main dashboard and its key components, how to create and organize projects and tasks, how to upload datasets, and see how to assign annotators to specific jobs and track their progress.",
+  "slug": "cvat-overview-tutorial-part-1",
+  "canonical_url": "https://www.cvat.ai/academy/cvat-overview-tutorial-part-1",
+  "lecture": 4,
+  "lecture_title": "Getting Started with CVAT",
+  "order": 5,
+  "kind": "video",
+  "video": "https://www.youtube.com/embed/Rm0t1KwFmBw?list=PL0to7Ng4PuubCa-4T0xZ9WRwlHDsEZCYd",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/cvat-overview-tutorial-part-1/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

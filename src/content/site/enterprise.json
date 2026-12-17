@@ -1,0 +1,1153 @@
+{
+  "path": "/enterprise",
+  "html_title": "Self-Hosted Data Annotation Platform for Enterprises | CVAT",
+  "meta_description": "Self-hosted and scalable data annotation platform for enterprise AI and machine learning teams. GDPR, CCPA, HIPAA compliant.",
+  "canonical_url": "https://www.cvat.ai/enterprise",
+  "og_image": "/assets/pages/enterprise/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "eyebrow",
+          "text": "CVAT ENTERPRISE"
+        },
+        {
+          "t": "h",
+          "level": 1,
+          "text": "Self-Hosted and Scalable Data Annotation Platform for Enterprise AI Teams"
+        },
+        {
+          "t": "p",
+          "md": "Annotate images, videos, audio and 3D data within your private infrastructure. Scale across teams, integrate with your ML stack, and establish a robust labeling pipeline without vendor lock-in."
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Talk to sales",
+              "href": "https://www.cvat.ai/sales#enterprise"
+            },
+            {
+              "label": "Compare Enterprise editions",
+              "href": "/enterprise/#flexible-plans"
+            }
+          ]
+        },
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/frame-648-1.svg",
+              "alt": "",
+              "icon": false
+            }
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/mask-group.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Secure deployment in your VPC or on-prem"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/mask-group-1.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "GDPR, CCPA, HIPAA compliant"
+        },
+        {
+          "t": "p",
+          "md": "Built-in auto-annotation with state-of-the-art and custom deep learning models"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/github-build-and-ship-software-on-a-single-collaborative-platform-1.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Backed by a global open-source community, MIT-licensed"
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-fernride-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/vimaan-1.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-kombai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/gendo-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-epam-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-purdue-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-vivint-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-diligent-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-dragonflyai-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-arboair-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-mir-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-tbmaestro-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-tecnalia-home.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/logo-uicmed-home.svg",
+              "alt": "",
+              "icon": false
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "md": "A full-fledged, enterprise-ready data annotation suite"
+        },
+        {
+          "t": "p",
+          "md": "CVAT Enterprise is designed for teams that prioritize control, scalability, and predictable operations in their annotation stack. It offers a full suite of annotation tools for high-throughput labeling workflows on your infrastructure."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-880.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Flexible deployment and scaling.  \nDeploy CVAT in your VPC or on-premises, including air-gapped environments. Comes with dedicated setup support and guidance for multi-instance configurations."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/group-489.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Secure access control and authentication. Secure your annotation platform with Single Sign-On (SSO), LDAP integration, and SSL support. Control access with granular permissions and maintain compliance with enterprise security standards."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/group-473.jpg",
+          "alt": "",
+          "width": 453,
+          "icon": false,
+          "w": 906,
+          "h": 800
+        },
+        {
+          "t": "p",
+          "md": "Automated annotation, built-in. Save time on manual labeling with built-in deep learning models for detection, segmentation, and tracking. Connect models from popular model hubs, or integrate custom models via AI Agents."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-851-1.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Quality control and verification. Ensure annotation accuracy with automatic quality checks and verification workflows. Catch errors early and maintain consistent labeling standards across your team."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-851.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Analytics and reporting. Track team performance and annotation quality with detailed analytics and customizable reports. Monitor annotator productivity, task progress, and quality metrics to improve your labeling workflows."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-865.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Extendable workflows and integrations. Connect CVAT to your pipelines via the REST API or Python SDK. Customize workflows and white-label the UI to match your internal tools and brand identity."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/group-492.webp",
+          "alt": "",
+          "icon": false,
+          "w": 906,
+          "h": 800
+        },
+        {
+          "t": "p",
+          "md": "Dedicated support and SLAs. Get priority support from a dedicated engineer with 24-hour response SLAs. Includes onboarding assistance and development hours for troubleshooting and custom configuration."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/group-491.webp",
+          "alt": "",
+          "icon": false,
+          "w": 906,
+          "h": 800
+        },
+        {
+          "t": "p",
+          "md": "Open-source foundation, no vendor lock-in. Built on top of CVAT's open-source platform, CVAT Enterprise gives you full control over your annotation infrastructure. Migrate, modify, or extend your setup without any dependencies."
+        },
+        {
+          "t": "p",
+          "md": "Flexible deployment and infrastructure control"
+        },
+        {
+          "t": "p",
+          "md": "Get full control over where and how your data is processed without relying on third-party platforms.",
+          "lead": false
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Private & Isolated Deployments"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Run CVAT wherever your policies require, with zero data exposure."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/enterprise/frame-864-1.webp",
+                "alt": "",
+                "icon": false,
+                "w": 1250,
+                "h": 790
+              },
+              {
+                "t": "p",
+                "md": "Deployment in your VPC or on-premises"
+              },
+              {
+                "t": "p",
+                "md": "Full support for air-gapped environments"
+              },
+              {
+                "t": "p",
+                "md": "Compatible with enterprise-grade networking and identity systems"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Infrastructure Scalability"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Scale compute and workflows using your infrastructure."
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/enterprise/frame-867.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Kubernetes-native deployments"
+              },
+              {
+                "t": "p",
+                "md": "GPU acceleration for large workloads"
+              },
+              {
+                "t": "p",
+                "md": "Automation via SDK and CLI"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "md": "Secure access control and auditability"
+        },
+        {
+          "t": "p",
+          "md": "Open-source tools often fall short of the security and audit requirements of large organizations. CVAT Enterprise provides centralized authentication, fine-grained access controls, and full audit transparency."
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "img",
+                "src": "/assets/pages/enterprise/frame-855.webp",
+                "alt": "",
+                "icon": false,
+                "w": 1310,
+                "h": 790
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Authentication & Role Management"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Control who can access what, and how."
+              },
+              {
+                "t": "p",
+                "md": "SSO integration (OIDC and SAML)"
+              },
+              {
+                "t": "p",
+                "md": "Flexible role-based access control (RBAC)"
+              },
+              {
+                "t": "p",
+                "md": "Object-level permission settings"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Audit & Least-Privilege Access"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Ensure full traceability and enforce internal compliance standards."
+              },
+              {
+                "t": "p",
+                "md": "Action and audit logs"
+              },
+              {
+                "t": "p",
+                "md": "Least-privilege access policy support"
+              },
+              {
+                "t": "p",
+                "md": "Admin-level visibility into user activity"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/enterprise/frame-855-1.webp",
+                "alt": "",
+                "icon": false,
+                "w": 1310,
+                "h": 790
+              }
+            ]
+          ]
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/group-497-1.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Automated annotation with AI/ML models"
+        },
+        {
+          "t": "p",
+          "md": "Annotation is only one part of a larger pipeline, so it needs to be fast and accurate. CVAT Enterprise accelerates labeling with flexible model integration, from foundation models to your own custom solutions."
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "p",
+                "md": "**Foundation model support**  \nBuilt-in Sеgment Anything Model integration for interactive segmentation and object tracking out of the box."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "**Model hub connections  \n**Connect models from Hugging Face and Roboflow to leverage pre-trained detection, classification, and segmentation models."
+              }
+            ],
+            [
+              {
+                "t": "p",
+                "md": "**Custom model integration**  \nDeploy your own models via AI Agents and Nuclio for complete control over your annotation automation."
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "md": "Seamless integration into your ML stack"
+        },
+        {
+          "t": "p",
+          "md": "Use CVAT as a standalone tool or as part of a larger AI ecosystem. Connect through APIs and webhooks to automate critical stages of the annotation workflow without disrupting your existing stack."
+        },
+        {
+          "t": "logos",
+          "items": [
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/app-icon.svg",
+              "alt": "",
+              "icon": false
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/rectangle-472.png",
+              "alt": "",
+              "icon": false,
+              "w": 400,
+              "h": 168
+            },
+            {
+              "t": "img",
+              "src": "/assets/pages/enterprise/rectangle-473.png",
+              "alt": "",
+              "icon": false,
+              "w": 400,
+              "h": 168
+            }
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "APIs and Automation Hooks"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/enterprise/frame-865-2.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Connect CVAT to your systems and pipelines programmatically."
+              },
+              {
+                "t": "p",
+                "md": "REST API and Python SDK"
+              },
+              {
+                "t": "p",
+                "md": "Webhook support for real-time events"
+              },
+              {
+                "t": "p",
+                "md": "Batch import and export workflows"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "White-Labeling and Branding"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/enterprise/frame-806.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Make CVAT look and feel like your product with a fully branded interface, including your logo, color palette, and layout."
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Workflow and Storage Integration"
+              },
+              {
+                "t": "img",
+                "src": "/assets/pages/enterprise/frame-866.svg",
+                "alt": "",
+                "icon": false
+              },
+              {
+                "t": "p",
+                "md": "Fit CVAT into your broader ML and MLOps environment."
+              },
+              {
+                "t": "p",
+                "md": "Integration with cloud and local storage"
+              },
+              {
+                "t": "p",
+                "md": "Support for CI/CD workflows and orchestration tools"
+              },
+              {
+                "t": "p",
+                "md": "Easy adoption into existing DevOps setups"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "md": "Priority support and hands-on training"
+        },
+        {
+          "t": "p",
+          "md": "Growing teams need more than community forums. CVAT Enterprise delivers dedicated support channels, direct access to core experts, and hands-on training to accelerate your annotation workflows."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-815.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Email, live chat, and phone support"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-815-1.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Private help desk for critical issues with security updates"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-815-2.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Direct access to core team and labeling managers"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-815-3.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Assigned support engineer with 100 included development hours"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-815-4.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Start with fully open-source Community edition under MIT license"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-815-5.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Deploy locally without contacting sales or procurement"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-815-7.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Experiment and validate before scaling to Enterprise"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/frame-815-6.svg",
+          "alt": "",
+          "icon": false
+        },
+        {
+          "t": "p",
+          "md": "Easily migrate to a full Enterprise suit when ready"
+        },
+        {
+          "t": "p",
+          "md": "Open-source foundation, no vendor lock-in"
+        },
+        {
+          "t": "p",
+          "md": "Most annotation platforms lock you into sales cycles and proprietary systems. CVAT's open-core model lets you experiment immediately, prove value to stakeholders, and scale to Enterprise without vendor lock-in."
+        },
+        {
+          "t": "p",
+          "md": "Flexible plans for enterprise teams"
+        },
+        {
+          "t": "p",
+          "md": "Choose the right plan for your workflow—from self-managed deployments to fully supported enterprise setups.",
+          "lead": false
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "View full feature list",
+              "href": "/pricing/enterprise"
+            }
+          ]
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "CVAT Community"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Free, self-hosted open-source edition."
+              },
+              {
+                "t": "p",
+                "md": "**What\\`s included:**"
+              },
+              {
+                "t": "p",
+                "md": "Full manual annotation toolkit"
+              },
+              {
+                "t": "p",
+                "md": "Automatic annotation with custom  \nmodels via CLI"
+              },
+              {
+                "t": "p",
+                "md": "API and SDK for integrations and automation"
+              },
+              {
+                "t": "p",
+                "md": "Basic analytics"
+              },
+              {
+                "t": "p",
+                "md": "Community-based support (Discord, GitHub)"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "CVAT Enterprise, Basic"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Single-instance deployment with essential support for critical issues."
+              },
+              {
+                "t": "p",
+                "md": "**Everything in Community, plus:**"
+              },
+              {
+                "t": "p",
+                "md": "Built-in integration with SAM2 for video tracking"
+              },
+              {
+                "t": "p",
+                "md": "Automatic annotation with custom models via annotation agents"
+              },
+              {
+                "t": "p",
+                "md": "Limited white labeling (logo only), optional feature customization (under separate agreement)"
+              },
+              {
+                "t": "p",
+                "md": "SSO, RBAC, audit logs, preview blurring, advanced analytics"
+              },
+              {
+                "t": "p",
+                "md": "1 private CVAT Enterprise instance"
+              },
+              {
+                "t": "p",
+                "md": "One-time deployment support"
+              },
+              {
+                "t": "p",
+                "md": "Email support with 24h SLA"
+              },
+              {
+                "t": "p",
+                "md": "Security updates and reports"
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "CVAT Enterprise, Premium"
+              },
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Advanced deployment, customization, and priority support."
+              },
+              {
+                "t": "p",
+                "md": "**Everything in Basic, plus:**"
+              },
+              {
+                "t": "p",
+                "md": "Full white labeling and feature customization (100 dev hours, dedicated engineer)"
+              },
+              {
+                "t": "p",
+                "md": "Up to 3 CVAT Enterprise instances (e.g., dev / staging / prod)"
+              },
+              {
+                "t": "p",
+                "md": "On-demand and complex deployment support (VPN, proxy, private cloud, etc.)"
+              },
+              {
+                "t": "p",
+                "md": "Private helpdesk and critical issue support"
+              },
+              {
+                "t": "p",
+                "md": "Live chat and expert access"
+              },
+              {
+                "t": "p",
+                "md": "Onboarding and training services"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "p",
+          "md": "Additional services"
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Extend your team or accelerate your transition to CVAT Enterprise with expert support."
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/group-2-10.png",
+          "alt": "",
+          "icon": false,
+          "w": 706,
+          "h": 102
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Professional Labeling Services"
+        },
+        {
+          "t": "p",
+          "md": "Need annotated data fast? Our team of trained annotators delivers high-quality datasets for computer vision projects of any scale."
+        },
+        {
+          "t": "p",
+          "md": "Industry-trained teams with QA workflows"
+        },
+        {
+          "t": "p",
+          "md": "Available for one-time projects or ongoing work"
+        },
+        {
+          "t": "p",
+          "md": "Fully integrated with CVAT infrastructure"
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Learn more",
+              "href": "/annotation-services"
+            }
+          ]
+        },
+        {
+          "t": "h",
+          "level": 3,
+          "text": "Migration from CVAT Community"
+        },
+        {
+          "t": "img",
+          "src": "/assets/pages/enterprise/group-2-10.png",
+          "alt": "",
+          "icon": false,
+          "w": 706,
+          "h": 102
+        },
+        {
+          "t": "p",
+          "md": "Switching from the Community version?  \nWe make it easy."
+        },
+        {
+          "t": "p",
+          "md": "Assistance with data conversion and job setup"
+        },
+        {
+          "t": "p",
+          "md": "Custom scripts and validation to ensure smooth transitions"
+        },
+        {
+          "t": "p",
+          "md": "Hands-on support from the CVAT team"
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Talk to sales",
+              "href": "https://www.cvat.ai/sales#enterprise"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "md": "Explore CVAT products"
+        },
+        {
+          "t": "p",
+          "md": "Still not sure if CVAT Enterprise is right for your team? See how it stacks up against our other products.",
+          "lead": false
+        },
+        {
+          "t": "table",
+          "columns": [
+            "CVAT Enterprise",
+            "CVAT Online, Team",
+            "CVAT Community"
+          ],
+          "rows": [
+            {
+              "feature": "Number of Users",
+              "values": [
+                "On demand (fee applies)",
+                "Up to 50",
+                "Unlimited"
+              ]
+            },
+            {
+              "feature": "Manual Labeling Tools",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "SAM2 for Images",
+              "values": [
+                "✓",
+                "✓",
+                "—"
+              ]
+            },
+            {
+              "feature": "SAM2 for Videos",
+              "values": [
+                "✓",
+                "via AI agents",
+                "—"
+              ]
+            },
+            {
+              "feature": "YOLOv3-YOLOv11",
+              "values": [
+                "via AI agents",
+                "via AI agents",
+                "—"
+              ]
+            },
+            {
+              "feature": "Models from Hugging Face, Roboflow",
+              "values": [
+                "✓",
+                "✓",
+                "—"
+              ]
+            },
+            {
+              "feature": "Custom AI Models",
+              "values": [
+                "via AI agents, CLI, Nuclio",
+                "via AI agents, CLI, Nuclio",
+                "via CLI"
+              ]
+            },
+            {
+              "feature": "Access Control & Activity Logs",
+              "values": [
+                "✓",
+                "✓",
+                "—"
+              ]
+            },
+            {
+              "feature": "QA & Analytics",
+              "values": [
+                "✓",
+                "✓",
+                "—"
+              ]
+            },
+            {
+              "feature": "Integrations",
+              "values": [
+                "via API",
+                "via API",
+                "via API"
+              ]
+            },
+            {
+              "feature": "Customization & White Labeling",
+              "values": [
+                "✓",
+                "—",
+                "—"
+              ]
+            },
+            {
+              "feature": "Deployment",
+              "values": [
+                "Self-hosted",
+                "Hosted by CVAT with AWS",
+                "Self-hosted"
+              ]
+            },
+            {
+              "feature": "Support",
+              "values": [
+                "Dedicated Manager",
+                "Helpdesk",
+                "Discord, GitHub"
+              ]
+            },
+            {
+              "feature": "License",
+              "values": [
+                "Commercial",
+                "Commercial, from $33/month",
+                "Free, MIT license"
+              ]
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "md": "Supercharge your ML pipeline with CVAT Enterprise"
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Talk to sales",
+              "href": "https://www.cvat.ai/sales#enterprise"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "md": "/ 1"
+        },
+        {
+          "t": "p",
+          "md": "Data annotation platform trusted by leading computer vision and AI teams"
+        },
+        {
+          "t": "p",
+          "md": "/ 2"
+        },
+        {
+          "t": "p",
+          "md": "Deploy it on-prem, in VPC, or fully air-gapped"
+        },
+        {
+          "t": "p",
+          "md": "/ 3"
+        },
+        {
+          "t": "p",
+          "md": "Enforce SSO, RBAC, and audit logging for full control"
+        },
+        {
+          "t": "p",
+          "md": "/ 4"
+        },
+        {
+          "t": "p",
+          "md": "Use standalone or as part of your ML/MLOps stack"
+        },
+        {
+          "t": "faq",
+          "items": [
+            {
+              "q": "Can you deploy Enterprise edition fully offline and on‑prem?",
+              "a": "Yes. We support closed‑network, air‑gapped deployments with no external connectivity. This is often required in government, defense, and industrial settings."
+            },
+            {
+              "q": "What security features are included?",
+              "a": "Enterprise edition includes SSO (OIDC/SAML), granular RBAC (Role-Based Access Control), audit logs (system/management events ), and action logging (user operations) for compliance."
+            },
+            {
+              "q": "How does CVAT Enterprise ensure data privacy and regulatory compliance?",
+              "a": "CVAT Enterprise is self-hosted, meaning all data stays within your infrastructure. This allows you to maintain compliance with GDPR, CCPA, HIPAA (if configured appropriately), and other regulatory frameworks since no annotation data is transmitted outside your controlled environment."
+            },
+            {
+              "q": "How do you handle customer data and model training concerns?",
+              "a": "Enterprise customers self‑host. Data never leaves their environment, we don’t have access to any customer data. We never use any data to train any models. Customers maintain complete control."
+            },
+            {
+              "q": "Does your organization have ISO 27001 or SOC 2 certification?",
+              "a": "We currently do not hold these certifications. Customers typically mitigate by running Enterprise Edition on‑prem or within their VPC and validating compliance internally."
+            },
+            {
+              "q": "What is the difference between Community and Enterprise editions?",
+              "a": "Community edition provides basic annotation capabilities with manual QA only, no automated quality assurance, no Single Sign-On (SSO), no Segment-Anything Model (SAM) integration, and no built-in AI agent integrations or advanced reporting."
+            },
+            {
+              "q": "What is the difference between CVAT Online and Enterprise editions?",
+              "a": "**Online:** SaaS helpdesk, no customizations.  \n**Enterprise:** Support tailored to private deployment; premium includes engineering resources and feature work."
+            },
+            {
+              "q": "What’s included in Premium Enterprise?",
+              "a": "● Up to 3 instances (dev/stage/prod).  \n  \n● 100 dev hours for features/integrations.  \n  \n● Dedicated engineer and priority SLA."
+            },
+            {
+              "q": "Can we deploy both Online and Enterprise at the same time?",
+              "a": "Yes. Some customers use Online for less sensitive work and Enterprise for private data."
+            },
+            {
+              "q": "Do you support external storage (S3, Azure, etc.)?",
+              "a": "Yes, both Enterprise and Online integrate with external cloud storage."
+            },
+            {
+              "q": "How do you typically engage during deployment?",
+              "a": "**● Guided self‑management (common):** Customer engineer deploys with our instructions; we assist with setup, upgrades, and troubleshooting.  \n  \n● **Full‑service deployment:** We deploy directly inside the customer’s environment.  \n  \n● **Managed service with access (rare):** Customer grants us admin access; uncommon for security reasons."
+            },
+            {
+              "q": "What does Enterprise support include?",
+              "a": "**Enterprise Basic:** **Dedicated support for critical issues** – includes 24-hour email support with an SLA (response within 24h) and a private helpdesk channel for urgent matters. CVAT engineers will also assist with standard maintenance (if they have access to your instance) and provide security updates/reports to ensure your self-hosted deployment stays secure.  \n  \n**Enterprise Premium:Priority support** – you receive a **dedicated support engineer** assigned to your account, with live-chat and even phone support for critical issues. Premium clients also get up to **100 hours/year of consulting or training** from CVAT experts (e.g. onboarding sessions, feature integrations help). In short, Premium offers the highest level of personalized support and fastest response SLA."
+            },
+            {
+              "q": "What hardware resources are required?",
+              "a": "Since requirements vary by use case, we provide deployment sizing recommendations based on your specific data volumes, annotation types, and expected concurrency. This ensures you get the right balance of performance and cost efficiency.  \n  \nCVAT Enterprise is designed to be **flexible and scalable**, so the hardware requirements depend on how you plan to use it.  \n  \n● **Core Platform:** Enterprise Edition runs on **Kubernetes**, which allows you to scale resources dynamically as your workload grows.  \n  \n● **GPU Acceleration:** If you plan to use **AI-powered features** such as auto-annotation or model integrations, we recommend servers equipped with **NVIDIA GPUs**. GPU acceleration significantly speeds up annotation workflows.  \n  \n● **Scaling with Workload:** Hardware needs scale with the **size of your datasets**, the **number of concurrent users**, and how intensively AI models are used. For light use cases, a smaller CPU-only cluster may be sufficient, while enterprise-wide deployments often benefit from multi-GPU nodes."
+            },
+            {
+              "q": "Can we migrate data from Community to Enterprise?",
+              "a": "Yes. We provide migration support to ensure a smooth transition."
+            },
+            {
+              "q": "Can you provide a demo?",
+              "a": "We don’t provide a general demo, since every dataset and use case is unique, and a one-size-fits-all demo doesn’t reflect the value CVAT can bring to your workflow.  \n  \nIf you’d like to explore the platform on your own, you can try our free Community Edition – it includes the core annotation features and will give you a good sense of the interface and capabilities.  \n  \nIf you’d like something more tailored, we’d be happy to show you how CVAT works directly with your dataset and your requirements. This way, the demonstration will be relevant to your data privacy needs, team size, and annotation goals."
+            },
+            {
+              "q": "How does the purchase process work?",
+              "a": "a. Contact sales  \nb. Complete procurement and security questionnaires.  \nc. Agree on support tier and deployment model.  \nd. Deploy with our guidance."
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

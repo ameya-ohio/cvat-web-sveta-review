@@ -1,0 +1,19 @@
+{
+  "title": "Built-in data annotation instructions in CVAT",
+  "card_title": "Built-in data annotation instructions in CVAT",
+  "html_title": "CVAT Annotation Guidelines | CVAT Changelog",
+  "meta_description": "Create effective annotation instructions in CVAT. Learn to set up clear guidelines for consistent team labeling and quality standards.",
+  "slug": "built-in-data-annotation-instructions-in-cvat",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/built-in-data-annotation-instructions-in-cvat",
+  "date": "2023-07-05",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise",
+    "CVAT Community"
+  ],
+  "hero_image": "",
+  "thumbnail": "",
+  "source": "webflow-migration"
+}

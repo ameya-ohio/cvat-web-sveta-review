@@ -1,0 +1,420 @@
+{
+  "path": "/pricing/enterprise",
+  "html_title": "CVAT Enterprise Pricing | CVAT",
+  "meta_description": "Explore CVAT's Enterprise plan for a managed, private instance with premium features like SSO, LDAP, and unlimited usage.",
+  "canonical_url": "https://www.cvat.ai/pricing/enterprise",
+  "og_image": "/assets/pages/pricing-enterprise/cvat.webp",
+  "sections": [
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "h",
+          "level": 1,
+          "text": "Flexible plans for enterprise teams"
+        },
+        {
+          "t": "cards",
+          "items": [
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Community"
+              },
+              {
+                "t": "p",
+                "md": "Free, self-hosted open-source edition."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Get started",
+                    "href": "https://docs.cvat.ai/docs/administration/basics/installation/"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Enterprise Basic"
+              },
+              {
+                "t": "p",
+                "md": "Single-instance deployment with essential support for critical issues."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Contact sales",
+                    "href": "/sales"
+                  }
+                ]
+              }
+            ],
+            [
+              {
+                "t": "h",
+                "level": 3,
+                "text": "Enterprise Premium"
+              },
+              {
+                "t": "p",
+                "md": "Advanced deployment, customization, and priority expert support."
+              },
+              {
+                "t": "buttons",
+                "items": [
+                  {
+                    "label": "Contact sales",
+                    "href": "/sales"
+                  }
+                ]
+              }
+            ]
+          ]
+        },
+        {
+          "t": "table",
+          "columns": [
+            "Community",
+            "Enterprise Basic",
+            "Enterprise Premium"
+          ],
+          "rows": [
+            {
+              "group": "Features"
+            },
+            {
+              "feature": "Feature boost",
+              "note": "Custom feature development for CVAT. For more details, see [Feature Request](https://www.cvat.ai/resources/blog/request-features).",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Image, video, 3D point clouds, audio",
+              "note": "Image and video annotation [supporting all formats](https://docs.cvat.ai/docs/getting_started/overview/#supported-formats) and [all annotation tools](https://docs.cvat.ai/docs/getting_started/overview/#annotation-tools).",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Team collaboration",
+              "note": "[Invite users to join your organization](https://docs.cvat.ai/docs/manual/advanced/organization/#invite-members-into-organization) within CVAT to collaborate on the project.",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Projects & tasks",
+              "note": "Create and clarify a limited number of projects and add as many tasks as needed.",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Manual annotator assignment",
+              "note": "Assign annotators and reviewers to specific tasks or jobs.",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Cloud storage integration",
+              "note": "CVAT supports integration with cloud storages like AWS S3, Azure Blob Storage, and Google Cloud Storage.",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "API access",
+              "note": "CVAT provides API access, allowing developers to integrate and automate workflows programmatically.",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Data import/export",
+              "note": "Upload datasets for annotation and download the annotated datasets for use in training your models.",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Manual verification and QA",
+              "note": "Allocate reviewers to assess the accuracy of annotations.",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Automatic verification and QA",
+              "note": "Automatically verify annotation quality using a [Ground Truth](https://docs.cvat.ai/docs/manual/advanced/analytics-and-monitoring/auto-qa/) job.",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Analytics and reports",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "SSO support",
+              "note": "Single sign-on (SSO) allows users to access multiple applications with just one set of credentials. CVAT supports SAML and OIDC.",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "LDAP support",
+              "note": "Lightweight Directory Access Protocol (LDAP) is a protocol used to manage directory information over IP networks. It facilitates user management by centralizing data such as credentials and emails, ensuring consistency and scalability across organizations of all sizes.",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Integration with Hugging Face and Roboflow",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Blurring images for task previews",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "SAM 2 & SAM 3 for images",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "SAM 2 for videos",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "AI agents",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "group": "Deployment",
+              "note": "The service price does not cover hardware costs."
+            },
+            {
+              "feature": "Private CVAT Enterprise instances",
+              "values": [
+                "—",
+                "1",
+                "Up to 3 Usually dev/staging/prod"
+              ]
+            },
+            {
+              "feature": "Deployment",
+              "note": "Typical deployment assisted by CVAT.ai engineers if private instance access is unavailable for the CVAT.ai team.",
+              "values": [
+                "—",
+                "One-time",
+                "On demand"
+              ]
+            },
+            {
+              "feature": "Complex deployment",
+              "note": "Complex deployment in the customer’s enterprise environment (VPN, proxy, IDM, private cloud infrastructure, limited access to Amazon Elastic Container Registry, etc)",
+              "values": [
+                "—",
+                "—",
+                "On demand"
+              ]
+            },
+            {
+              "feature": "Customisation & modifications",
+              "note": "Enterprise version with custom alterations approved by the CVAT.ai team.",
+              "values": [
+                "—",
+                "—",
+                "On demand, extra fee"
+              ]
+            },
+            {
+              "group": "Support",
+              "note": "Full support if CVAT engineers have access to the required IT infrastructure. The client provides working accounts for CVAT support engineers."
+            },
+            {
+              "feature": "Email support with 24-hour SLA",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Security updates and reports",
+              "note": "Our engineers will handle all security updates and provide you with reports. You can be sure that your data is secure.",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Private helpdesk support",
+              "note": "Private helpdesk channel to answer questions and resolve only critical issues. An issue is critical if no workaround can be provided.",
+              "values": [
+                "—",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Live chat support for critical issues",
+              "note": "Additional support channels include phone support, chat support, and dedicated support contacts.",
+              "values": [
+                "—",
+                "—",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Access to experts",
+              "note": "Access to specialized, highly trained support engineers or technical experts who can provide more in-depth assistance and improvements.",
+              "values": [
+                "—",
+                "—",
+                "✓"
+              ]
+            },
+            {
+              "group": "Training and consultation"
+            },
+            {
+              "feature": "Public channels",
+              "note": "Documentation, Youtube Channel, Discord, etc.",
+              "values": [
+                "✓",
+                "✓",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Professional and Training Services",
+              "note": "Up to 100 hours annually with CVAT annotation experts.",
+              "values": [
+                "—",
+                "—",
+                "✓"
+              ]
+            },
+            {
+              "feature": "Onboarding",
+              "values": [
+                "—",
+                "—",
+                "✓"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tone": "plain",
+      "blocks": [
+        {
+          "t": "p",
+          "md": "Supercharge your ML pipeline with CVAT Enterprise"
+        },
+        {
+          "t": "buttons",
+          "items": [
+            {
+              "label": "Contact sales",
+              "href": "https://www.cvat.ai/sales#enterprise"
+            }
+          ]
+        },
+        {
+          "t": "p",
+          "md": "/1"
+        },
+        {
+          "t": "p",
+          "md": "Data annotation platform trusted by leading computer vision and AI teams"
+        },
+        {
+          "t": "p",
+          "md": "/2"
+        },
+        {
+          "t": "p",
+          "md": "Deploy it on-prem, in VPC, or fully air-gapped"
+        },
+        {
+          "t": "p",
+          "md": "/3"
+        },
+        {
+          "t": "p",
+          "md": "Enforce SSO, RBAC, and audit logging for full control"
+        },
+        {
+          "t": "p",
+          "md": "/4"
+        },
+        {
+          "t": "p",
+          "md": "Use standalone or as part of your ML/MLOps stack"
+        }
+      ]
+    }
+  ],
+  "source": "webflow-migration"
+}

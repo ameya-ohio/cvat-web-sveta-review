@@ -1,0 +1,53 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "@id": "https://www.cvat.ai/case-study/prometronics#article",
+      "headline": "ProMetronics builds an end-to-end asbestos detection pipeline with CVAT Online",
+      "description": "Discover how ProMetronics uses CVAT Online to power automated fiber detection and transform accredited laboratory inspections across Europe.",
+      "url": "https://www.cvat.ai/case-study/prometronics",
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://www.cvat.ai/case-study/prometronics"
+      },
+      "author": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "publisher": {
+        "@id": "https://www.cvat.ai/#organization"
+      },
+      "image": "https://www.cvat.ai/assets/case-studies/prometronics/header.webp",
+      "about": {
+        "@type": "Organization",
+        "name": "ProMetronics GmbH",
+        "url": "https://prometronics.com"
+      },
+      "articleSection": "Case Studies",
+      "inLanguage": "en"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.cvat.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Case Studies",
+          "item": "https://www.cvat.ai/resources/case-studies"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "ProMetronics GmbH",
+          "item": "https://www.cvat.ai/case-study/prometronics"
+        }
+      ]
+    }
+  ]
+}

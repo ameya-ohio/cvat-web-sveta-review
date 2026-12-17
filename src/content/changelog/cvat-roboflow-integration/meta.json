@@ -1,0 +1,20 @@
+{
+  "title": "Effortlessly Annotate Videos and Images with CVAT.ai and Roboflow Integration!",
+  "card_title": "Effortlessly Annotate Videos and Images with CVAT.ai and Roboflow Integration!",
+  "html_title": "CVAT & Roboflow Guide | Easy Annotation | CVAT Changelog",
+  "meta_description": "Speed up annotation with CVAT's Roboflow integration. Learn to use pre-trained models for efficient data labeling.",
+  "slug": "cvat-roboflow-integration",
+  "canonical_url": "https://www.cvat.ai/resources/changelog/cvat-roboflow-integration",
+  "date": "2023-09-21",
+  "category": "Feature Highlight",
+  "category_slug": "feature-highlights",
+  "available_in": [
+    "CVAT Online",
+    "CVAT Enterprise"
+  ],
+  "hero_image": "/assets/changelog/cvat-roboflow-integration/header.webp",
+  "hero_width": 1158,
+  "hero_height": 654,
+  "thumbnail": "/assets/changelog/cvat-roboflow-integration/header.webp",
+  "source": "webflow-migration"
+}

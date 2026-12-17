@@ -1,0 +1,15 @@
+{
+  "title": "Bounding Box Annotation in CVAT: Basics & Tips",
+  "html_title": "Bounding Box Annotation in CVAT: Basics & Tips | CVAT Academy",
+  "meta_description": "Learn how bounding boxes work, when to use them, and how to place tight, consistent boxes for object detection datasets.",
+  "slug": "bounding-box-annotation",
+  "canonical_url": "https://www.cvat.ai/academy/bounding-box-annotation",
+  "lecture": 5,
+  "lecture_title": "Bounding Boxes in CVAT",
+  "order": 7,
+  "kind": "article",
+  "source": "webflow-migration",
+  "thumbnail": "/assets/academy/bounding-box-annotation/thumb.webp",
+  "thumbnail_width": 1920,
+  "thumbnail_height": 1080
+}

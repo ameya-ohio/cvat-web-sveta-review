@@ -1,0 +1,103 @@
+{
+  "title": "Videos",
+  "html_title": "Data Labeling Tutorials, Webinars & Product Walkthroughs | CVAT",
+  "meta_description": "Watch video tutorials, feature highlights, demos, and webinars on data annotation and labeling with the CVAT annotation platform.",
+  "items": [
+    {
+      "title": "How to Migrate Your Data Labeling Projects from Azure Machine Learning Studio to CVAT",
+      "category": "Tutorials",
+      "date": "June 26, 2026",
+      "url": "https://www.youtube.com/watch?v=UX2IwLFDUSQ&t=9s",
+      "embed": "https://www.youtube.com/embed/UX2IwLFDUSQ",
+      "thumbnail": "/assets/videos/how-to-migrate-your-data-labeling-projects-from-azure-machine-learning-studio-to-cvat.webp"
+    },
+    {
+      "title": "How to Keep Overlapping Annotations Organized with Layers in CVAT",
+      "category": "Tutorials",
+      "date": "June 19, 2026",
+      "url": "https://www.youtube.com/watch?v=iAk_BktKtTk",
+      "embed": "https://www.youtube.com/embed/iAk_BktKtTk",
+      "thumbnail": "/assets/videos/keep-overlapping-annotations-organized-with-layers-youtube.webp"
+    },
+    {
+      "title": "Instant Object Segmentation with SAM 3 and Text Prompts",
+      "category": "Tutorials",
+      "date": "March 26, 2026",
+      "url": "https://www.youtube.com/watch?v=SJ9XkufqU9Y",
+      "embed": "https://www.youtube.com/embed/SJ9XkufqU9Y",
+      "thumbnail": "/assets/videos/sam-3-with-text-prompts-cover.webp"
+    },
+    {
+      "title": "How to Automatically Label Image Datasets with 🤗 Hugging Face Transformers in CVAT",
+      "category": "Tutorials",
+      "date": "January 16, 2026",
+      "url": "https://www.youtube.com/watch?v=ZM43C-a384c",
+      "embed": "https://www.youtube.com/embed/ZM43C-a384c",
+      "thumbnail": "/assets/videos/nw-21.webp"
+    },
+    {
+      "title": "How to Auto-Annotate Data with Ultralytics YOLO via AI Agents",
+      "category": "Tutorials",
+      "date": "October 20, 2025",
+      "url": "https://www.youtube.com/watch?v=PCyJGBLKptw",
+      "embed": "https://www.youtube.com/embed/PCyJGBLKptw",
+      "thumbnail": "/assets/videos/nw-20.webp"
+    },
+    {
+      "title": "How to Auto-Annotate a Video with SAM2 via AI Agents",
+      "category": "Tutorials",
+      "date": "August 27, 2025",
+      "url": "https://www.youtube.com/watch?v=E7Xw0jg7ZHE",
+      "embed": "https://www.youtube.com/embed/E7Xw0jg7ZHE",
+      "thumbnail": "/assets/videos/nw-18.webp"
+    },
+    {
+      "title": "How to Use CVAT Analytics for Projects and Tasks Evaluation",
+      "category": "Tutorials",
+      "date": "July 30, 2025",
+      "url": "https://www.youtube.com/watch?v=hLOSTcqFUIs",
+      "embed": "https://www.youtube.com/embed/hLOSTcqFUIs",
+      "thumbnail": "/assets/videos/3-1.webp"
+    },
+    {
+      "title": "AI-Powered Video Annotation with CVAT + SAM 2",
+      "category": "Tutorials",
+      "date": "May 22, 2025",
+      "url": "https://www.youtube.com/watch?v=o9PAUVIenw8",
+      "embed": "https://www.youtube.com/embed/o9PAUVIenw8",
+      "thumbnail": "/assets/videos/cvat-sam2-tracking.webp"
+    },
+    {
+      "title": "How to Subscribe, Change, or Renew Your Subscription",
+      "category": "Tutorials",
+      "date": "January 18, 2024",
+      "url": "https://www.youtube.com/watch?v=AMPtbmqZKNY",
+      "embed": "https://www.youtube.com/embed/AMPtbmqZKNY",
+      "thumbnail": "/assets/videos/37.webp"
+    },
+    {
+      "title": "Slice and Join tools",
+      "category": "Tutorials",
+      "date": "December 21, 2023",
+      "url": "https://www.youtube.com/watch?v=BubIDOunXNc",
+      "embed": "https://www.youtube.com/embed/BubIDOunXNc",
+      "thumbnail": "/assets/videos/36.webp"
+    },
+    {
+      "title": "Automatic Annotation with Skeletons",
+      "category": "Tutorials",
+      "date": "December 13, 2023",
+      "url": "https://www.youtube.com/watch?v=8t69QWZ2HVg",
+      "embed": "https://www.youtube.com/embed/8t69QWZ2HVg",
+      "thumbnail": "/assets/videos/34.webp"
+    },
+    {
+      "title": "Organization Roles in CVAT",
+      "category": "Tutorials",
+      "date": "November 23, 2023",
+      "url": "https://www.youtube.com/watch?v=BdXDm6HcPYM",
+      "embed": "https://www.youtube.com/embed/BdXDm6HcPYM",
+      "thumbnail": "/assets/videos/32.webp"
+    }
+  ]
+}
